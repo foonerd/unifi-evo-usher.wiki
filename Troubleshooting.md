@@ -1,6 +1,8 @@
 # Troubleshooting
 
-Every message the usher's pages can show, what it means and what to do. The usher says no in words: the message under a pane is the first place to look, and it names the cause. Messages that begin with a small letter come from the usher's own parts or from the controller, as they said them.
+Every message the usher's pages can show, what it means and what to do. The usher says no in words: the message under a pane is the first place to look, and it names the cause.
+
+The messages are listed here in English. A page that speaks another language says them in that language: [[Languages]]. Where a message ends in brackets, what stands in them is the usher's own detail, or the controller's as the controller said it, and is in English whatever the page speaks. A message that begins with a small letter is such a detail standing by itself.
 
 ## The top of the page
 
@@ -52,18 +54,19 @@ The right end of the bar says how the page stands with the usher.
 
 | Message | What to do |
 | --- | --- |
-| a controller is spoken to over https only | The address must begin with `https://`. |
-| not an address (...) | The address does not read as one. On a console it is `https://`, the console's name or address, then `/proxy/network/integration`. |
-| *host*:*port* did not shake hands: ... | Nothing at that address speaks HTTPS to the usher: a wrong name, a wrong port, or the controller is not reached from the unit. |
-| Nobody vouches for this certificate. Compare the fingerprint with the controller's own before going on. | Not an error: compare, then tick the box. See [[The-controller]]. |
-| a key is needed | Type the key. |
-| the controller refused the key; ... | The key is wrong, was withdrawn on the controller, or is for another controller. Make one under Settings, Control Plane, Integrations. |
-| the controller was not reached: ... | The controller is away, or the network between it and the unit is. What was set stays; vouchers held on the unit are still handed out. |
-| the controller answered *status*: ... | The controller refused the request and said why; the words after the colon are its own. |
-| the controller's answer is not what its API describes: ... | The controller answered in a shape the usher does not know, usually a version it was not yet tried with. The message says where it differs and names the fields, never what stands in them, so it can be passed on as it is: [report it](https://github.com/foonerd/unifi-evo-usher/issues) with the controller's version. |
+| A controller is reached over https only. | The address must begin with `https://`. |
+| That is not an address a controller can be reached at. (...) | The address does not read as one. On a console it is `https://`, the console's name or address, then `/proxy/network/integration`. |
+| Nothing at that address answered as a controller does. (...) | Nothing at that address speaks HTTPS to the usher: a wrong name, a wrong port, or the controller is not reached from the unit. |
+| No certificate authority confirms this certificate. Compare the fingerprint with the one the controller shows before going on. | Not an error: compare, then tick the box. See [[The-controller]]. |
+| Type the key. | The field for the key was left empty. |
+| The controller refused the key. (...) | The key is wrong, was withdrawn on the controller, or is for another controller. Make one under Settings, Control Plane, Integrations. |
+| The controller could not be reached. (...) | The controller is away, or the network between it and the unit is. What was set stays; vouchers set aside on the unit are still handed out. |
+| The controller refused. (the controller answered *status*: ...) | The controller refused the request and said why; the words after the colon are its own. |
+| The controller failed on its side. (...) | The controller answered with an error of its own. Try again; if it stays, the controller's own log says more. |
+| The controller answered in a way the usher cannot read. (...) | The controller answered in a shape the usher does not know, usually a version it was not yet tried with. What stands in the brackets says where it differs and names the fields, never what stands in them, so it can be passed on as it is: [report it](https://github.com/foonerd/unifi-evo-usher/issues) with the controller's version. |
 | It does not answer. / Not known while it does not answer. | Shown for the version and the sites while the controller cannot be reached. **Ask again** when it is back. |
-| no controller is set | A page asked for something of the controller before one was set. Set it on the Controller page. |
-| the setting was not kept: ... | The unit could not write it down. The reason follows; a full or read-only disk is the usual one. |
+| No controller is set. An administrator sets one under Controller. | A page asked for something of the controller before one was set. Set it on the Controller page. |
+| The change could not be written down, and was not made. | The unit could not write it down; a full or read-only disk is the usual reason. The service's log says which: `journalctl -u evo`. |
 
 ## The network
 
@@ -71,12 +74,12 @@ The right end of the bar says how the page stands with the usher.
 | --- | --- |
 | The controller has no site. | The controller named no site. Look at the Controller page, which lists the sites. |
 | This site has no wireless network. | Make the guests' Wi-Fi on the controller, then **Ask again**. |
-| No network is chosen. A voucher then names none to the guest. | Choose one. Until then no voucher is handed out. |
+| No network is chosen. A voucher then tells the guest no network to join. | Choose one. Until then no voucher is handed out. |
 | The controller no longer has this network. | It was removed on the controller. Choose another. |
 | This network is switched off. | Switch it on at the controller, or choose another. |
 | The controller asks for no voucher on this network. ... | The network lets guests on without one. On the controller, set its application to Hotspot with a captive portal, or choose a network that has it. |
-| the site has no such wireless network | The network was removed between the listing and the choice. **Ask again**. |
-| the choice was not kept: ... | The unit could not write it down; the reason follows. |
+| The site has no such wireless network. | The network was removed between the listing and the choice. **Ask again**. |
+| The change could not be written down, and was not made. | The unit could not write the choice down. The service's log says why: `journalctl -u evo`. |
 
 ## Voucher types
 
@@ -88,36 +91,36 @@ The right end of the bar says how the page stands with the usher.
 | Devices to choose from: 2 or more. | A type whose devices are chosen allows at least 2. |
 | *Field*: megabits per second, as 7.2; empty for no limit. | A speed limit is a number. |
 | There is a voucher type *name* already. Edit that one, or use another name. | A type is known by its name. |
-| a counter offers 24 voucher types at most | Delete one that is no longer needed. |
-| '*name*' is the default voucher type and cannot be deleted; make another type the default first | Press **Make default** on another type, then delete. The same is said for disabling the default, and for giving it days or devices to choose. |
-| '*name*' has days or devices to choose, and the default is issued as it stands | Only a type with nothing to choose can be the default. |
-| '*name*' is disabled, and the default is one that is enabled | Enable it first. |
-| the voucher types were not kept: ... | The unit could not write them down; the reason follows. |
+| No more voucher types can be kept. Delete one first. | The usher keeps 24 types at most. Delete one that is no longer needed. |
+| *name* is the default voucher type and cannot be deleted. Make another type the default first. | Press **Make default** on another type, then delete. The same is said for disabling the default, and for giving it days or devices to choose. |
+| *name* has days or devices to choose, and the default is given out as it stands. | Only a type with nothing to choose can be the default. |
+| *name* is disabled, and the default is a type that is enabled. | Enable it first. |
+| The change could not be written down, and was not made. | The unit could not write the types down. The service's log says why: `journalctl -u evo`. |
 
 ## The counter
 
 | Message | What to do |
 | --- | --- |
 | No voucher type is enabled for the front desk. An administrator defines and enables them under Voucher types. | Add a type, or enable one. |
-| no wireless network is chosen for vouchers | Choose one on the Network page. |
-| there is no voucher type '*name*' | The type was deleted from another browser while this page showed it. The buttons follow by themselves. |
+| No wireless network is chosen for vouchers. An administrator chooses one under Network. | Choose one on the Network page. |
+| There is no such voucher type any more. | The type was deleted from another browser while this page showed it. The buttons follow by themselves. |
 | *Field*: a whole number from 1 to *most*. | Days or devices outside what the type allows. |
-| '*name*' is issued for 1 to *N* days: say for how many | The same, said by the usher itself. |
-| the controller was not reached: ... | With no voucher held for the type, one has to be made, and the controller is away. Nothing was handed out. |
-| *limit* must be within ... | A limit of the type is one the controller would refuse. The usher refuses it in words before anything is sent; edit the type. |
+| Say for how many days: from 1 up to what the voucher type allows. | The same, said by the usher itself; and likewise for devices. |
+| The controller could not be asked just now. (the controller was not reached: ...) | With no voucher set aside for the type, one has to be made, and the controller is away. Nothing was handed out. |
+| This could not be done on the controller. (*limit* must be within ...) | A limit of the type is one the controller would refuse. The usher refuses it before anything is sent; edit the type. |
 | access.controller minted nothing to hand out: ... | The controller answered without a voucher. Try again; if it stays, the controller's own log says more. |
 
 ## Vouchers
 
 | Message | What to do |
 | --- | --- |
-| the voucher type '*name*' is kept on other terms than this voucher's | The voucher's note names a type you have, and its terms differ. Edit the type to the voucher's terms, or leave the voucher unassigned. |
-| the voucher type '*name*' has days or devices to choose, and no voucher is held for such a type | Vouchers are held only for types with nothing to choose. |
-| the voucher has expired / the voucher is in use already | Only a voucher no guest has used can be assigned. |
-| the voucher was handed out here before | It is a guest's already. |
-| the controller does not say how long the voucher lasts | The voucher cannot be matched to a type. |
-| the controller has no such voucher on that site | It was revoked elsewhere meanwhile. **Ask again**. |
-| One voucher assigned for hand-out is no longer good on the controller: revoked, used or expired. | **Take it back**, so that it is not handed to a guest. |
+| A voucher type of the same name is kept on other terms than this voucher's. | The voucher's note names a type you have, and its terms differ. Edit the type to the voucher's terms, or leave the voucher as it is. |
+| The voucher type of this voucher has days or devices to choose, and no voucher is set aside for such a type. | Vouchers are set aside only for types with nothing to choose. |
+| The voucher has expired. / The voucher is in use already. | Only a voucher no guest has used can be set aside. |
+| The voucher was handed out here before. | It is a guest's already. |
+| The controller does not say how long the voucher lasts. | The voucher cannot be matched to a type. |
+| The controller has no such voucher on that site. | It was revoked elsewhere meanwhile. **Ask again**. |
+| One voucher that was set aside can no longer be used: it was revoked or used, or has expired, on the controller. | **Take it back**, so that it is not handed to a guest. |
 | The newest 100 of *N* are shown. | Not an error: the controller has more than the page lists. |
 
 ## The site
@@ -133,12 +136,23 @@ The right end of the bar says how the page stands with the usher.
 
 The rest are on [[The-site]].
 
-## A pane that is not drawn
+## A pane that is not shown
 
 | Message | What it means |
 | --- | --- |
-| Not drawn: ... | The usher refused that pane to the page; the reason follows. |
-| Nothing here draws *name*. It comes with a widget pack. | The usher's pages on the unit are incomplete. Install the package again. |
+| *name* does not belong on this page. / *name* does not fit on this page. | The usher's own parts do not agree on where that pane stands. On a unit installed from a package this is not seen. |
+| Nothing here can show *name*. / *name* could not be shown. | The usher's pages on the unit are incomplete. Install the package again. |
+
+## The language
+
+| What is seen | What to do |
+| --- | --- |
+| A page in a language you did not expect | Pick yours in the list of languages in the bar. What is picked is kept in that browser. |
+| Every screen should speak one language, and some speak another | On the page **Site**, set the language and untick **Use each browser's own language where the usher speaks it**. A person who picks another in the bar still gets it. |
+| The language is not what the Compose file says | It was saved on the page Site since, and what is saved there stands. Change it on the page. |
+| Part of a message is in English on a page that is not | What stands in brackets is the usher's own detail, or the controller's own words, and is in English. A text a language has no words for yet is said in English too. |
+
+[[Languages]] says the rest.
 
 ## On the unit
 

@@ -1,16 +1,17 @@
 # The site
 
-The page **Site** says what the place the usher serves is called, gives it a logo, and sets the time zone it keeps. An administrator sets them once. The usher keeps them, and every page, every form and every guest is shown the same.
+The page **Site** says what the place the usher serves is called, gives it a logo, and sets the time zone it keeps and the language it speaks. An administrator sets them once. The usher keeps them, and every page, every form and every guest is shown the same.
 
-<p align="center"><img src="images/site.png" width="900" alt="The page Site: the name and the time zone in one form; under it the logo as it stands on a dark page and on a light one, a file to choose, and the buttons Save the logo and Remove the logo. The bar wears the logo and the name"></p>
+<p align="center"><img src="images/site.png" width="900" alt="The page Site: the name, the time zone and the language in one form; under it the logo as it stands on a dark page and on a light one, a file to choose, and the buttons Save the logo and Remove the logo. The bar wears the logo and the name"></p>
 
 | | Where it shows |
 | --- | --- |
 | The name | In the bar, in the browser's tab, on the forms a unit is set up and signed in to by, and above a voucher shown to a guest. |
 | The logo | Where the usher's own mark stands, in the bar and on those forms; and above a voucher shown to a guest. |
 | The time zone | In every time the pages show: when a voucher was made, when it was handed out, the day a person was added. |
+| The language | In every text of the pages, for everyone who has picked no language of their own: [[Languages]]. |
 
-Each is set by itself. A unit with no name goes by the usher's own, "Usher"; one with no logo wears the usher's mark; one with no time zone shows a time as each browser keeps it.
+Each is set by itself. A unit with no name goes by the usher's own, "Usher"; one with no logo wears the usher's mark; one with no time zone shows a time as each browser keeps it; one that was given no language speaks English.
 
 ## The name
 
@@ -32,6 +33,21 @@ Choose it in **Time zone** and press **Save**. The list is the one your browser 
 Set the zone of the place the vouchers are handed out at. Whoever looks at the list of vouchers from elsewhere then reads the times the front desk reads.
 
 Two browsers can call one zone by two names, as `Asia/Kolkata` and `Asia/Calcutta`. The usher keeps the name that was chosen, and a browser that lists the zone under the other name shows the kept one at the end of its list.
+
+## The language
+
+Choose it in **Language** and press **Save**. The list is of the languages the usher speaks, each under its own name.
+
+<p align="center"><img src="images/language-site.png" width="900" alt="The page Site with the field Language, set to Deutsch, and under it the box Use each browser's own language where the usher speaks it, ticked"></p>
+
+Under the list is a box, **Use each browser's own language where the usher speaks it**, ticked on a new unit.
+
+| The box | What a page speaks |
+| --- | --- |
+| Ticked | The browser's own language where the usher speaks it, and the site's language where it does not. A guests' desk with a German browser is spoken to in German, the one beside it in English. |
+| Not ticked | The site's language, on every browser. |
+
+Either way, a person who picks a language in the bar gets that one on that browser. A page whose language changes by what was saved opens anew in it at once. [[Languages]] has the whole of it.
 
 ## The logo
 
@@ -61,29 +77,30 @@ The form a person signs in by wears the logo and the name, and so does the form 
 
 <p align="center"><img src="images/site-sign-in.png" width="760" alt="The form to sign in, wearing the site's logo and name"></p>
 
-So the name and the logo are told to anyone who can reach the unit, signed in or not. Put nothing in them that is not for everyone who can reach the unit to see. Nothing else of the site is told to a caller who has not signed in, and nobody who has not signed in changes any of it: [[Who-may-ask]].
+So the name and the logo are told to anyone who can reach the unit, signed in or not, and so is the language the site speaks. Put nothing in them that is not for everyone who can reach the unit to see. Nothing else of the site is told to a caller who has not signed in, and nobody who has not signed in changes any of it: [[Who-may-ask]].
 
 ## Given where the unit is started
 
-A unit can be given its name and its time zone before anyone has opened it, so that the form it is set up by wears the name already.
+A unit can be given its name, its time zone and its language before anyone has opened it, so that the form it is set up by wears the name already, in that language.
 
 | Where | How |
 | --- | --- |
-| In Docker | `USHER_SITE_NAME` and `USHER_TIME_ZONE` in the `.env` beside the Compose file: [[In-Docker]]. |
-| From a package | `sudo systemctl edit evo`, then the lines `[Service]`, `Environment="USHER_SITE_NAME=Parish Hall"` and `Environment=USHER_TIME_ZONE=Europe/Warsaw`, then `sudo systemctl restart evo`. The service's own file shows both as comments. |
+| In Docker | `USHER_SITE_NAME`, `USHER_TIME_ZONE` and `USHER_LANGUAGE` in the `.env` beside the Compose file: [[In-Docker]]. |
+| From a package | `sudo systemctl edit evo`, then the lines `[Service]`, `Environment="USHER_SITE_NAME=Parish Hall"`, `Environment=USHER_TIME_ZONE=Europe/Warsaw` and `Environment=USHER_LANGUAGE=de`, then `sudo systemctl restart evo`. The service's own file shows all three as comments. |
 
 They are the first values and no more. A unit goes by them until an administrator presses **Save** on the page; from then on what was saved stands, and a restart with other values changes nothing. While a unit still goes by them, the page says so: "These were given to the unit where it was started. What is saved here takes their place, and stays through a restart."
 
-A value that is no name or no time zone is left out, and the unit starts without it. There is no variable for the logo: it is chosen on the page.
+A value that is no name, no time zone or no language is left out, and the unit starts without it. A language is given by its tag, `en` for English and `de` for German. There is no variable for the logo: it is chosen on the page.
 
 ## What the page can say
 
 | Message | What it means |
 | --- | --- |
-| Saved. | The name and the time zone are kept. |
+| Saved. | The name, the time zone and the language are kept. |
 | A site's name is 64 characters at most; this one has *n*. | Shorten it. The field itself takes no more than 64. |
 | A site's name is plain text on one line. | The name held a line break or a character that is none. |
 | *name* is not the name of a time zone. One is written as Europe/Warsaw. | What was sent is not written as a time zone's name is. The list on the page offers none like it. |
+| *name* is not a language as one is named. One is named as en, de or pt-BR. | What was sent is not written as a language's tag is. The list on the page offers none like it. |
 | This file is not a PNG picture. A logo is a PNG file. | The file is of another kind, whatever it is called. Save the logo as a PNG. |
 | This file is *n* KiB. A logo is 256 KiB at most. | Make the picture smaller, or save it with fewer colours. |
 | This picture is *w* by *h* pixels. A logo is 1024 by 512 pixels at most. | Make the picture smaller. |
@@ -97,6 +114,6 @@ Every refusal leaves the site as it was.
 
 ## Where it is kept
 
-On the unit, with everything else it keeps, for the usher's own account alone: the name and the time zone in `/var/lib/evo/plugins/org.evoframework.usher.site/state/site.json`, and the logo beside it as `logo.png`, the file as it was given. They are part of what the unit keeps, and go where that goes: into a backup, on to a new machine.
+On the unit, with everything else it keeps, for the usher's own account alone: the name, the time zone and the language in `/var/lib/evo/plugins/org.evoframework.usher.site/state/site.json`, and the logo beside it as `logo.png`, the file as it was given. They are part of what the unit keeps, and go where that goes: into a backup, on to a new machine.
 
 The pages, the forms and the counter all ask one place for them, as a part of the usher of its own: [[How-it-works]].

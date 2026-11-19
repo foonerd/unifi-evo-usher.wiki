@@ -23,6 +23,7 @@ Once, for a site
 - [[The-network]]
 - [[Voucher-types]]
 - [[The-site]]
+- [[Languages]]
 
 On a site's network
 
@@ -36,4 +37,5 @@ Under the bonnet
 
 - [[How-it-works]]
 - [[Who-may-ask]]
+- [[Translating]]
 - [[Troubleshooting]]

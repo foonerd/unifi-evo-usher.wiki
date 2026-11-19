@@ -1,6 +1,6 @@
 # The network
 
-The **Network** page chooses the Wi-Fi network vouchers are for: the one a voucher names to the guest, and the one the square on the screen joins.
+The **Network** page chooses the Wi-Fi network vouchers are for: the one a voucher tells the guest to join, and the one the square on the screen joins.
 
 <p align="center"><img src="images/network.png" width="900" alt="The controller's Wi-Fi networks, each with what the controller says of it, and the guests' network chosen"></p>
 
@@ -18,7 +18,7 @@ The usher lists every Wi-Fi network of the controller's site, each with what the
 | a hotspot | The controller says it is a hotspot, and not whether it asks for a voucher. |
 | switched off | The network is disabled on the controller. |
 
-Choose one and the choice is kept. The line under the list says it back: "A voucher names **Guests** to the guest."
+Choose one and the choice is kept. The line under the list says it back: "A voucher tells the guest to join **Guests**."
 
 ## Which network to choose
 
@@ -26,7 +26,7 @@ Choose the network your guests join, and make it one that asks for a voucher. On
 
 > The controller asks for no voucher on this network. On the controller, a wireless network asks for one once its application is Hotspot, with a captive portal.
 
-A voucher still works on every network of the site that asks for one. The controller holds a voucher to no single network; the choice here is what the guest is told, nothing more.
+A voucher still works on every network of the site that asks for one. The controller ties a voucher to no single network; the choice here is what the guest is told, nothing more.
 
 ## The square a phone reads
 
@@ -38,7 +38,7 @@ How a network is joined is kept with the choice. If you change the network on th
 
 ## While none is chosen
 
-No voucher is handed out, and none is made on the controller: there would be nothing to tell the guest. The counter says "no wireless network is chosen for vouchers".
+No voucher is handed out, and none is made on the controller: there would be nothing to tell the guest. The counter says "No wireless network is chosen for vouchers. An administrator chooses one under Network."
 
 ## What the page can say
 
@@ -46,7 +46,7 @@ No voucher is handed out, and none is made on the controller: there would be not
 | --- | --- |
 | The controller has no site. | The controller named no site to the usher. [[The-controller]] shows the sites it names; look there first. |
 | This site has no wireless network. | Make the guests' Wi-Fi on the controller, then **Ask again**. |
-| No network is chosen. A voucher then names none to the guest. | Choose one. |
+| No network is chosen. A voucher then tells the guest no network to join. | Choose one. |
 | The controller no longer has this network. | The chosen network was removed on the controller. Choose another. |
 | This network is switched off. | Switch it on at the controller, or choose another. |
 

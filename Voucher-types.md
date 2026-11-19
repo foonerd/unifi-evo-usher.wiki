@@ -42,10 +42,10 @@ Each type in the list shows what a voucher of it gives, and has:
 | | |
 | --- | --- |
 | **Enabled** | The switch for the front desk. A disabled type stays defined, with everything it says, and is not offered at the counter. Use it for a type that is only wanted at certain times. |
-| **Default**, or **Make default** | One type is the default: the type a point of issue with a single button issues. So the default has nothing to choose, and is enabled. The first such type you add becomes the default; **Make default** moves the mark. |
+| **Default**, or **Make default** | One type is the default: the type a desk with a single button gives out. So the default has nothing to choose, and is enabled. The first such type you add becomes the default; **Make default** moves the mark. |
 | **Up**, **Down** | The order. The types stand at the counter in the order of this list; a type added later stands last until you move it. |
 | **Edit** | Opens the form filled in. Everything can be changed but the name: for another name, add a type and delete this one. |
-| **Delete** | Removes the type. Vouchers already issued on it stay what they are. |
+| **Delete** | Removes the type. Vouchers already issued as it stay as they are. |
 
 The list is worked with the keyboard as with a pointer: Tab goes through a row's controls, the space bar works the switch, and after a change you are still where you were.
 
@@ -53,7 +53,7 @@ The list is worked with the keyboard as with a pointer: Tab goes through a row's
 
 The default is not deleted, disabled or given a choice while another type could be the default. The page says so, in these words:
 
-> 'Day guest' is the default voucher type and cannot be deleted; make another type the default first
+> Day guest is the default voucher type and cannot be deleted. Make another type the default first.
 
 Make another type the default, then do what you meant to. Where no other type could take its place, the change is made and there is no default until a type can be one again.
 
@@ -67,10 +67,10 @@ Make another type the default, then do what you meant to. Where no other type co
 | Devices to choose from: 2 or more. | A type whose devices are chosen allows 2 or more. |
 | *Field*: megabits per second, as 7.2; empty for no limit. | A speed limit, as a number. |
 | There is a voucher type *name* already. Edit that one, or use another name. | Names are unique. |
-| a counter offers 24 voucher types at most | Delete one that is no longer needed. |
-| '*name*' has days or devices to choose, and the default is issued as it stands | Only a type with nothing to choose can be the default. |
-| '*name*' is disabled, and the default is one that is enabled | Enable it first. |
+| No more voucher types can be kept. Delete one first. | The usher keeps 24 types at most. Delete one that is no longer needed. |
+| *name* has days or devices to choose, and the default is given out as it stands. | Only a type with nothing to choose can be the default. |
+| *name* is disabled, and the default is a type that is enabled. | Enable it first. |
 
-A limit the controller itself would refuse is refused by the controller when the first voucher of the type is made, and the counter says so in the controller's words.
+A limit the controller itself would refuse is refused by the controller when the first voucher of the type is made, and the counter says so, with the controller's own words after it.
 
 Everything on this page is kept on the unit and survives a restart.

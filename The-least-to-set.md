@@ -21,7 +21,7 @@ What is left to you is who sets the unit up, good passwords, what the unit keeps
 | Treat `/var/lib/evo` as a secret | It holds the controller's key and the keys the unit is believed by. Whoever has it has the unit. | The guide |
 | Set the unit up yourself, before anyone it is not meant for can reach it | At the ordinary level whoever opens a new unit first sets it up. Where that cannot be arranged, run it at the extended level, where setting it up takes the unit's code: [[The-two-levels]]. | **Proven**, at both levels |
 | Give each person a name of their own, and have two administrators | One who forgot a password is helped by the other; one who leaves is removed without the others noticing. [[People]]. | **Proven** by a test |
-| Put nothing in the site's name or logo that is not for everyone who can reach the unit | Both are shown on the form people sign in by, before anyone has signed in. Nothing else of the site is. [[The-site]]. | **Proven** by a test |
+| Put nothing in the site's name or logo that is not for everyone who can reach the unit | Both are shown on the form people sign in by, before anyone has signed in, in the language the site speaks. Nothing else of the site is told. [[The-site]]. | **Proven** by a test |
 | Sign out on a shared computer, and tick nothing there | A browser that is closed is signed out; one that was asked to keep you signed in is not, for thirty days. [[Signing-in]]. | **Proven** by a test |
 
 ## The network

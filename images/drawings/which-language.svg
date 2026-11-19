@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-labelledby="t d">
+<title id="t">Which language a screen speaks</title>
+<desc id="d">Four things are asked in turn, and the first that names a language the usher speaks decides: what the person picked on that browser, the browser's own language where the site follows browsers, the site's language, and English.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0e14"/><stop offset="1" stop-color="#0e1c2b"/></linearGradient>
+  <radialGradient id="glow" cx="0.85" cy="0.05" r="0.7"><stop offset="0" stop-color="#5cc8ff" stop-opacity="0.16"/><stop offset="1" stop-color="#5cc8ff" stop-opacity="0"/></radialGradient>
+  <marker id="arrowq" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#aeb6c4"/></marker>
+  <marker id="arrowok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7ddc9a"/></marker>
+</defs>
+<style>
+  text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif; fill: #f2f2f5; }
+  .h1 { font-size: 34px; font-weight: 700; }
+  .h2 { font-size: 21px; font-weight: 700; }
+  .p { font-size: 16px; fill: #aeb6c4; }
+  .s { font-size: 14px; fill: #aeb6c4; }
+  .b { font-size: 16px; font-weight: 600; }
+  .n { font-size: 30px; font-weight: 700; fill: #5cc8ff; }
+  .quiet { stroke: #aeb6c4; stroke-width: 2; fill: none; stroke-dasharray: 6 6; }
+  .ok { stroke: #7ddc9a; stroke-width: 2.5; fill: none; }
+  .oktext { fill: #7ddc9a; font-size: 15px; font-weight: 700; }
+  .qtext { fill: #aeb6c4; font-size: 14px; }
+</style>
+<rect width="1200" height="600" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="600" rx="22" fill="url(#glow)"/>
+<text class="h1" x="56" y="74">Which language a screen speaks</text>
+<text class="p" x="56" y="104">Asked in this order as a page is opened. The first that names a language the usher speaks decides.</text>
+
+<rect x="56" y="150" width="250" height="230" rx="16" fill="#121821" stroke="#5cc8ff" stroke-width="2.5"/>
+<text class="n" x="78" y="196">1</text>
+<text class="h2" x="78" y="232">Picked here</text>
+<text class="p" x="78" y="262">What a person chose</text>
+<text class="p" x="78" y="286">in the list of languages</text>
+<text class="p" x="78" y="310">on this browser.</text>
+<text class="s" x="78" y="350">Kept in the browser.</text>
+
+<rect x="336" y="150" width="250" height="230" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
+<text class="n" x="358" y="196">2</text>
+<text class="h2" x="358" y="232">The browser's own</text>
+<text class="p" x="358" y="262">The first of the browser's</text>
+<text class="p" x="358" y="286">languages the usher</text>
+<text class="p" x="358" y="310">speaks: de for de-AT.</text>
+<text class="s" x="358" y="350">Only where the site says so.</text>
+
+<rect x="616" y="150" width="250" height="230" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
+<text class="n" x="638" y="196">3</text>
+<text class="h2" x="638" y="232">The site's</text>
+<text class="p" x="638" y="262">Saved on the page Site,</text>
+<text class="p" x="638" y="286">or given the unit where</text>
+<text class="p" x="638" y="310">it is started.</text>
+<text class="s" x="638" y="350">USHER_LANGUAGE</text>
+
+<rect x="896" y="150" width="250" height="230" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
+<text class="n" x="918" y="196">4</text>
+<text class="h2" x="918" y="232">English</text>
+<text class="p" x="918" y="262">Where nothing before</text>
+<text class="p" x="918" y="286">names a language the</text>
+<text class="p" x="918" y="310">usher speaks.</text>
+
+<path class="quiet" d="M306 265H330" marker-end="url(#arrowq)"/>
+<path class="quiet" d="M586 265H610" marker-end="url(#arrowq)"/>
+<path class="quiet" d="M866 265H890" marker-end="url(#arrowq)"/>
+
+<path class="ok" d="M181 380V452" marker-end="url(#arrowok)"/>
+<path class="ok" d="M461 380V452" marker-end="url(#arrowok)"/>
+<path class="ok" d="M741 380V452" marker-end="url(#arrowok)"/>
+<path class="ok" d="M1021 380V452" marker-end="url(#arrowok)"/>
+<rect x="56" y="458" width="1090" height="64" rx="16" fill="#121821" stroke="#7ddc9a" stroke-width="2"/>
+<text class="b" x="78" y="486">The page, in that language</text>
+<text class="s" x="78" y="508">every text, every refusal; numbers and times as the language writes them; a text it has no words for yet, in English</text>
+<text class="oktext" x="1124" y="486" text-anchor="end">spoken</text>
+
+<text class="b" x="56" y="566">One language for every screen: set the site's, and untick "Use each browser's own language where the usher speaks it".</text>
+</svg>

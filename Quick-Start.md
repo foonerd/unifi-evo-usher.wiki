@@ -31,11 +31,11 @@ Whoever opens a new usher first sets it up, so open it yourself straight after i
 
 ## 3. Set the controller
 
-Open **Controller** in the menu. Type the address of the controller's API (on a console that is `https://`, the console's name or address, then `/proxy/network/integration`) and press **Look at what stands there**. The usher shakes hands with the controller and sends it nothing yet.
+Open **Controller** in the menu. Type the address of the controller's API (on a console that is `https://`, the console's name or address, then `/proxy/network/integration`) and press **Check the address**. The usher connects to the controller and sends it nothing yet.
 
 <p align="center"><img src="images/controller-key.png" width="900" alt="The controller's certificate fingerprint, a box to tick once it is compared, and the field for the key"></p>
 
-A console's own certificate is signed by nobody, so the usher shows its fingerprint. Compare it with the controller's own, tick the box, type the key and press **Set**. The key goes to the usher and stays there. [[The-controller]] says how to compare, and what each refusal means.
+No certificate authority confirms a console's own certificate, so the usher shows its fingerprint. Compare it with the controller's own, tick the box, type the key and press **Set**. The key goes to the usher and stays there. [[The-controller]] says how to compare, and what each refusal means.
 
 ## 4. Choose the network
 
@@ -43,7 +43,7 @@ Open **Network**. The usher lists the controller's Wi-Fi networks; choose the on
 
 <p align="center"><img src="images/network.png" width="900" alt="The controller's Wi-Fi networks, with the guests' network chosen"></p>
 
-This is the network a voucher names to the guest, and the one the square on the screen joins. While none is chosen, no voucher is handed out. More on [[The-network]].
+This is the network a voucher tells the guest to join, and the one the square on the screen joins. While none is chosen, no voucher is handed out. More on [[The-network]].
 
 ## 5. Add a voucher type
 

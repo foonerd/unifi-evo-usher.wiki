@@ -6,7 +6,7 @@ The **Counter** is the page for the front desk: one button for each voucher type
 
 ## One press
 
-Each button is a voucher type, with what a voucher of it gives written under its name: "1 day; one device", "2 hours; one device; 1 held". The buttons stand in the order the administrator put them in, and the default type is marked **Default**.
+Each button is a voucher type, with what a voucher of it gives written under its name: "1 day; one device", "2 hours; one device; 1 set aside". The buttons stand in the order the administrator put them in, and the default type is marked **Default**.
 
 Press the type the guest is to have. The voucher appears below:
 
@@ -16,7 +16,7 @@ Press the type the guest is to have. The voucher appears below:
 | The square | A code a phone's camera reads to join the network. Shown where the network is joined without a passphrase. |
 | For the network | The Wi-Fi network the guest joins. |
 | Type, Lasts, Lets in, Limits | What this voucher gives. Its time runs from its first use. |
-| From | "those held on this unit", or "the controller, minted now". See below. |
+| From | "those set aside on this unit", or "the controller, made just now". See below. |
 
 **Done** clears the voucher from the screen. The page is then ready for the next guest.
 
@@ -43,11 +43,11 @@ What to tell the guest:
 
 A site that has a logo or a name of its own shows them above the voucher, so that the guest sees whose network it is: [[The-site]].
 
-## Held, or made now
+## Set aside, or made now
 
-A voucher can be assigned ahead, on [[Vouchers]], and is then held on the unit for its type. A button says how many are held ("1 held"). A held voucher is handed out before a new one is made, the oldest first, and is handed out while the controller cannot be reached.
+A voucher can be set aside ahead, on [[Vouchers]], and is then kept on the unit for its type. A button says how many are ("1 set aside"). A voucher that was set aside is handed out before a new one is made, the oldest first, and is handed out while the controller cannot be reached.
 
-With none held, the usher has the controller make one there and then. That takes the controller, so it can fail when the controller is away: the counter then says so, and nothing was handed out.
+With none set aside, the usher has the controller make one there and then. That takes the controller, so it can fail when the controller is away: the counter then says so, and nothing was handed out.
 
 A type that asks for days or devices is always made now, for what was chosen.
 
@@ -62,9 +62,9 @@ On a phone or a small tablet the menu folds into a **Menu** button; pressed, it 
 | Message | What it means |
 | --- | --- |
 | No voucher type is enabled for the front desk. An administrator defines and enables them under Voucher types. | There is nothing to press yet. See [[Voucher-types]]. |
-| no wireless network is chosen for vouchers | Choose one on [[The-network]]. |
-| no controller is set | Set one on [[The-controller]]. |
-| the controller was not reached: ... | The controller is away, or the network between is. Vouchers held on the unit are still handed out. |
+| No wireless network is chosen for vouchers. An administrator chooses one under Network. | Choose one on [[The-network]]. |
+| The controller could not be asked just now. (the controller was not reached: ...) | The controller is away, or the network between is. Vouchers set aside on the unit are still handed out. |
+| This could not be done on the controller. (...) | The controller's side refused, and what stands in the brackets says why, in the usher's own English words. Look at [[The-controller]]. |
 | *Field*: a whole number from 1 to *most*. | Days or devices outside what the type allows. |
 
-The rest are on [[Troubleshooting]]. Every voucher handed out is written down by the usher: which, of which type, when, and whether it was held or made now. The list on [[Vouchers]] shows it.
+The rest are on [[Troubleshooting]]. Every voucher handed out is written down by the usher: which, of which type, when, and whether it was one set aside or made now. The list on [[Vouchers]] shows it.

@@ -1,6 +1,6 @@
 # Usher
 
-This wiki describes unifi-evo-usher 0.3.16, as it stands on the main branch of [the repository](https://github.com/foonerd/unifi-evo-usher). What changed and when is in the [changelog](https://github.com/foonerd/unifi-evo-usher/blob/main/CHANGELOG.md).
+This wiki describes unifi-evo-usher 0.3.17, as it stands on the main branch of [the repository](https://github.com/foonerd/unifi-evo-usher). What changed and when is in the [changelog](https://github.com/foonerd/unifi-evo-usher/blob/main/CHANGELOG.md).
 
 The usher hands a guest a Wi-Fi voucher where the guest stands. A hotel's reception, an office's front desk or a venue's information point presses one button; the usher gets a voucher from the site's UniFi controller, shows the code, and shows a square the guest's phone reads to join the network. The controller's key stays in the usher. Nobody at the desk logs in to the controller, and nobody has to know how a voucher is made.
 
@@ -20,7 +20,7 @@ It is one program on a small machine of its own, a Raspberry Pi or any Linux mac
 | --- | --- |
 | hand vouchers to guests | [[The-counter]]: one press, what the screen then shows, and what to tell the guest. |
 | set one up | [[Quick-Start]]: from nothing to the first voucher on the screen. Then [[Installing]] for what a unit is made of, and [[Setting-up]] for the first time it is opened. |
-| look after one | [[Voucher-types]], [[Vouchers]], [[The-site]] for its name, logo and time zone, [[People]] for who can sign in, [[A-forgotten-password]] and, when something says no, [[Troubleshooting]]. |
+| look after one | [[Voucher-types]], [[Vouchers]], [[The-site]] for its name, logo, time zone and language, [[Languages]] for which language a page speaks, [[People]] for who can sign in, [[A-forgotten-password]] and, when something says no, [[Troubleshooting]]. |
 | plan a site | [[How-it-works]] and [[Who-may-ask]]: what talks to what, what is kept where, and who is let in. [[The-two-levels]] for how strict a unit is. Then [[In-Docker]], [[Behind-a-proxy]], [[Certificates]], [[On-a-Synology]] and [[The-least-to-set]] for putting it on the site's network. |
 
 ## The pages of the usher
@@ -32,11 +32,11 @@ The usher has seven pages, and each has a page here.
 | Page here | The usher's page | What it is for |
 | --- | --- | --- |
 | [[The-controller]] | Controller | The UniFi controller vouchers are made on: its address and its key. |
-| [[The-network]] | Network | The Wi-Fi network a voucher names to the guest. |
+| [[The-network]] | Network | The Wi-Fi network a voucher tells the guest to join. |
 | [[Voucher-types]] | Voucher types | What the front desk can hand out: how long, how many devices, what limits, in which order. |
 | [[The-counter]] | Counter | Handing a guest a voucher. |
-| [[Vouchers]] | Vouchers | Every voucher the controller has, and the ones this unit holds ready. |
-| [[The-site]] | Site | What the place is called, its logo, and the time zone it keeps. |
+| [[Vouchers]] | Vouchers | Every voucher the controller has, and the ones this unit keeps ready. |
+| [[The-site]] | Site | What the place is called, its logo, the time zone it keeps and the language it speaks. |
 | [[People]] | People | Who can sign in: adding a person, a new password, removing one. |
 
 ## What it does today
@@ -45,9 +45,10 @@ The usher has seven pages, and each has a page here.
 - Keeps the voucher types an administrator defines: days and devices fixed, or chosen for each voucher up to a number; data and speed limits; one type the default; each enabled for the front desk or not; in an order the administrator sets.
 - Hands out a voucher at one press, and shows it large, alone on the screen, for the guest.
 - Shows the square a phone joins the network from, where the network is joined without a passphrase.
-- Holds vouchers assigned ahead on the unit and hands those out first, also while the controller cannot be reached.
+- Keeps vouchers that were set aside ahead on the unit and hands those out first, also while the controller cannot be reached.
 - Writes every hand-out down: which voucher, of which type, when.
 - Wears a site's own name and logo, in the bar, on the form people sign in by and above the guest's voucher, and shows every time in the time zone the site keeps. An administrator sets them on one page; a unit in a container can be given the name and the time zone from its first start.
+- Speaks English and German: to each browser in its own language, or to all in the site's, as the administrator says, and in whichever a person picks on a screen. What it refuses, it says in that language too. [[Translating]] says how a language is added.
 - Lets people in by a name and a password they can remember, which a password manager can keep. Whoever opens a new unit first sets it up; an administrator adds the others, each under their own name.
 - Answers only who has signed in. Anyone else gets the form to sign in and nothing else, on the unit's own network as from outside it.
 - Runs at one of two levels of security, the administrator's choice: the ordinary one, or an extended one that asks more.
