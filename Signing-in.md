@@ -12,6 +12,8 @@ The usher answers people who have signed in, and nobody else. Signing in takes a
 
 A usher that nobody has set up yet shows another form instead: [[Setting-up]].
 
+Where the site has a name or a logo of its own, the form wears them in the place of the usher's: [[The-site]].
+
 ## How long you stay signed in
 
 | | |

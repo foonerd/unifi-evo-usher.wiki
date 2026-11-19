@@ -33,10 +33,14 @@ Everything that differs from one site to the next is a variable, and all but the
 | `USHER_NAME` | every file | What the container is called on the machine, and what the unit calls itself. | `usher` |
 | `USHER_ADDRESS` | `compose.yaml` | The address the pages are published on; `127.0.0.1` for a unit that only a proxy on the same machine reaches. | Every address. |
 | `USHER_PORT` | `compose.yaml` | The port the pages are published on. | `8443` |
+| `USHER_SITE_NAME` | every file | What the place the unit serves is called, until a name is saved on the page Site. | The unit has no name of its own, and goes by the usher's. |
+| `USHER_TIME_ZONE` | every file | The time zone the place keeps, by its name, as `Europe/Warsaw`, until one is saved on the page Site. | Each page shows a time as its own browser keeps it. |
 | `USHER_CODE` | `extended.yaml` | The file with the unit's code: see below. | `./unit-code` |
 | `SITE_CERT`, `SITE_KEY` | the proxy examples | The site's certificate and its key: [[Behind-a-proxy]]. | `./site.crt`, `./site.key` |
 | `USHER_AUTHORITY` | the proxy examples | The unit's own authority, as it was taken from the unit. | `./unit-ca.crt` |
 | `SITE_ADDRESS`, `SITE_PORT` | the proxy examples | The address and the port the proxy is published on. | Every address, `443` |
+
+`USHER_SITE_NAME` and `USHER_TIME_ZONE` are the first values and no more: a unit goes by them until an administrator saves a name and a time zone on the page Site, and by what was saved from then on, whatever the file says. [[The-site]] has the whole of it. **Proven**: the proof starts every unit with both, finds the name told before anyone has signed in, and sets others as an administrator; the unit by itself is then started again with the first ones still given, and goes by what was set.
 
 A value given in the shell goes before the `.env`, so `USHER_VERSION=<version> docker compose up -d --wait` starts a unit with no `.env` at all (**from the documentation** of Compose). Every command of Compose reads the Compose file, though, and the file names no version by itself. With no `.env`, the version is given to each of them, `docker compose cp` and `docker compose logs` among them, or once with `export USHER_VERSION=<version>`.
 
@@ -47,6 +51,7 @@ A value given in the shell goes before the `.env`, so `USHER_VERSION=<version> d
 | `container_name`, `hostname` | What the container is called on the machine, and what the unit calls itself: `usher`, unless `USHER_NAME` says another. With a name of its own, one unit is run from the file, not several. |
 | `restart: unless-stopped` | The unit is started again when it ends by itself and when the machine starts, and is left alone once it was stopped by hand. |
 | `USHER_SECURITY: standard` | The ordinary level of security, said in so many words. The extended one is below. |
+| `USHER_SITE_NAME`, `USHER_TIME_ZONE` | What the place is called and the time zone it keeps, from the unit's first start, so that the form it is set up by wears the name already. Empty unless the `.env` says them. |
 | `read_only: true` | The unit cannot write to its own file system. |
 | `cap_drop: ALL` | It holds no capability. |
 | `security_opt: no-new-privileges:true` | It cannot gain a privilege. |
@@ -130,8 +135,8 @@ A newer version is run by naming it in `USHER_VERSION` and `docker compose up -d
 
 ## What there is no setting for yet
 
-- **The time zone.** The unit keeps time in UTC, and each browser shows times in its own zone. The image carries no zone data, so a `TZ` variable changes nothing (**run by hand**: a unit given one wrote its log in UTC as before). The Compose files have none.
 - **The language.** The pages are in English.
+- **The time zone of the unit's own log.** The site's time zone is what the pages show a time in: [[The-site]]. The unit's log is written in UTC whatever is set. The image carries no zone data, so a `TZ` variable changes nothing (**run by hand**: a unit given one wrote its log in UTC as before). The Compose files have none.
 
 ## Next
 

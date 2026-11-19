@@ -14,6 +14,7 @@ A request that comes without a pass the usher takes is refused at the door, befo
 | --- | --- |
 | The usher's pages | Served. They are the files a browser needs to show the form, and hold no voucher and no setting. Nothing can be written to them. |
 | Whether the unit is set up, and how strict it is | Told. The form asks it, so as to show the right one. |
+| What the site is called, and its logo | Told. The form wears them. [[The-site]]. |
 | Setting the unit up | Open while the unit has nobody, and to nobody after that. At the extended level it takes the unit's code as well. |
 | Signing in | Open. It takes a name and a password. |
 | Which set of pages is in use | Told. The first page asks it, so as to open the right one. |
@@ -24,6 +25,7 @@ A request that comes without a pass the usher takes is refused at the door, befo
 | Handing out a voucher, assigning one, reading what was handed out | Refused. |
 | The vouchers held, and how many there are | Refused. |
 | The people: who there is, adding one, a new password, removing one | Refused. |
+| The site: its time zone, and setting its name, its time zone or its logo | Refused. |
 | Every other operation of the program underneath, read or written | Refused. |
 | The line over which a page hears what happens | Refused. |
 

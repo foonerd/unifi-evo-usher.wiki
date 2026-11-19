@@ -32,7 +32,7 @@ The usher's pages are then at `https://<the unit>:8443/`, on every address of th
 | `/opt/evo/catalogue/default.toml` | The usher's catalogue. |
 | `/etc/evo/evo.toml` | The configuration. It is yours to change, and is kept when a newer package comes. |
 | `evo.service` | The service. It runs the program as the account `evo`, from when the machine starts. |
-| `/var/lib/evo/` | What the usher keeps: the controller and its key, the voucher types, the vouchers held, the record of hand-outs, the people who sign in, and its own certificate authority. |
+| `/var/lib/evo/` | What the usher keeps: the controller and its key, the voucher types, the vouchers held, the record of hand-outs, the site's name, logo and time zone, the people who sign in, and its own certificate authority. |
 | `/run/evo/` | The usher's own socket, while the service runs; at the extended level also the unit's code. |
 
 An RPM puts the licences under `/usr/share/licenses/evo-usher-steward/`; a Debian package under `/usr/share/doc/evo-usher-steward/`.

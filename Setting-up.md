@@ -11,6 +11,8 @@ A new usher has nobody. Whoever opens it first sets it up: they choose the name 
 3. Type a password, and the same password again.
 4. Press **Set up**. The form closes, the usher's pages are in front of you, and your name stands at the right end of the bar with **Sign out** beside it.
 
+A unit that was given a name where it was started wears it on this form already, so that you see which unit you are setting up: [[The-site]].
+
 There is no code to read and no key to copy. The next time, and in every other browser, the same address asks you to sign in: [[Signing-in]].
 
 <p align="center"><img src="images/coming-in.png" width="900" alt="A new usher is set up once, by whoever opens it first. From then on people sign in with a name and a password, and stay signed in until the session ends"></p>

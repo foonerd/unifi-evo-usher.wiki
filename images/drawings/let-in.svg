@@ -62,7 +62,7 @@
 <text class="notext" x="1122" y="334" text-anchor="end">refused, 401</text>
 <rect x="712" y="463" width="432" height="64" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
 <text class="b" x="734" y="491">Everything</text>
-<text class="s" x="734" y="513">counter, vouchers, types, network, controller, people</text>
+<text class="s" x="734" y="513">counter, vouchers, types, network, controller, site, people</text>
 <text class="oktext" x="1122" y="491" text-anchor="end">answered</text>
 <path class="quiet" d="M356 265H464" marker-end="url(#arrowq)"/>
 <path class="ok" d="M600 182H706" marker-end="url(#arrowok)"/>

@@ -4,6 +4,8 @@ The page **People**, the last in the menu, lists everyone who can sign in to the
 
 <p align="center"><img src="images/people.png" width="900" alt="The page People: Anna, marked as you, and Ben, with the buttons Set a new password and Remove; under them Add a person and Change my password"></p>
 
+Each row says since which day the person can sign in; the day is the site's, where the site keeps a time zone: [[The-site]].
+
 Everyone on the page is an administrator: each signs in with a name and a password of their own, and can do everything on the usher's pages. Give each person their own name. Two people who share one cannot be told apart, and cannot be taken off the usher one at a time.
 
 ## Add a person

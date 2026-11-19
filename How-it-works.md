@@ -35,6 +35,7 @@ The usher is the [evo framework](https://github.com/foonerd/evo-core)'s steward 
 | The controller's side | Holds the address and the key. Looks at a controller before it is believed, makes vouchers, lists them, revokes them, and lists the site's Wi-Fi networks. Keeps your choice of network. |
 | The counter | Keeps the voucher types, their order, which are enabled and which is the default. Hands out a voucher, and writes each hand-out down. |
 | The stock | Holds the vouchers assigned ahead, by type, and gives each out once, the oldest first. |
+| The site | Keeps what the place is called, its logo and the time zone it keeps. The bar, the forms and the counter all ask it, so that all show the same. |
 | The pages | What the browser is served: the menu, and a pane for each of the above. |
 
 The counter knows no controller and no stock: it asks for a voucher that is held, and with none held asks for one to be made. That is why a voucher is still handed out while the controller is away, as long as one is held.
@@ -52,6 +53,7 @@ Everything is on the unit, under `/var/lib/evo/`, readable by the usher's own ac
 | The vouchers held | Code and identifier of each, by type. |
 | The record of hand-outs | Which voucher, of which type, when, held or made then. The newest ten thousand. |
 | The people who sign in, each with a hash of their password, and who is signed in | |
+| The site's name, its time zone and its logo | The logo as the PNG file it was given. [[The-site]]. |
 | Its own certificate authority | What the usher's HTTPS certificate is signed by. |
 
 [[Installing]] says what removing a package does to it.

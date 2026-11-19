@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 692" width="1200" height="692" role="img" aria-labelledby="t d">
 <title id="t">The usher's screens</title>
-<desc id="d">Set up once: Controller, then Network, then Voucher types. Every day: Counter. When needed: Vouchers, and People.</desc>
+<desc id="d">Set up once: Controller, then Network, then Voucher types; and Site, for what the place is called. Every day: Counter. When needed: Vouchers, and People.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0e14"/><stop offset="1" stop-color="#0e1c2b"/></linearGradient>
   <radialGradient id="glow" cx="0.85" cy="0.05" r="0.7"><stop offset="0" stop-color="#5cc8ff" stop-opacity="0.16"/><stop offset="1" stop-color="#5cc8ff" stop-opacity="0"/></radialGradient>
@@ -22,36 +22,42 @@
   .quiet { stroke: #aeb6c4; stroke-width: 2; fill: none; stroke-dasharray: 6 6; }
   .num { font-size: 15px; font-weight: 700; fill: #06121c; }
 </style>
-<rect width="1200" height="600" rx="22" fill="url(#bg)"/>
-<rect width="1200" height="600" rx="22" fill="url(#glow)"/>
+<rect width="1200" height="692" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="692" rx="22" fill="url(#glow)"/>
 <text class="h1" x="56" y="74">The screens</text>
-<text class="p" x="56" y="104">Six pages in the menu. Three are set up once, one is used all day.</text>
+<text class="p" x="56" y="104">Seven pages in the menu. Four are set up once, one is used all day.</text>
 <text class="tag" x="56" y="152" fill="#aeb6c4">SET UP ONCE</text>
-<rect x="56" y="168" width="340" height="112" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
-<text class="h2" x="80" y="208">Controller</text>
-<text class="b" x="80" y="236" fill="#5cc8ff" style="fill:#5cc8ff">Where vouchers are made</text>
-<text class="p" x="80" y="266">Its address, and its key.</text>
-<rect x="56" y="304" width="340" height="112" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
-<text class="h2" x="80" y="344">Network</text>
-<text class="b" x="80" y="372" fill="#5cc8ff" style="fill:#5cc8ff">The network vouchers are for</text>
-<text class="p" x="80" y="402">One of the controller's Wi-Fi names.</text>
-<rect x="56" y="440" width="340" height="112" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
-<text class="h2" x="80" y="480">Voucher types</text>
-<text class="b" x="80" y="508" fill="#5cc8ff" style="fill:#5cc8ff">Defined by the administrator</text>
-<text class="p" x="80" y="538">Days, devices, limits, order.</text>
-<path class="line" d="M226 280V298" marker-end="url(#arrow)"/><path class="line" d="M226 416V434" marker-end="url(#arrow)"/>
+<rect x="56" y="168" width="340" height="104" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
+<text class="h2" x="80" y="206">Controller</text>
+<text class="b" x="80" y="232" fill="#5cc8ff" style="fill:#5cc8ff">Where vouchers are made</text>
+<text class="p" x="80" y="258">Its address, and its key.</text>
+<rect x="56" y="292" width="340" height="104" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
+<text class="h2" x="80" y="330">Network</text>
+<text class="b" x="80" y="356" fill="#5cc8ff" style="fill:#5cc8ff">The network vouchers are for</text>
+<text class="p" x="80" y="382">One of the controller's Wi-Fi names.</text>
+<rect x="56" y="416" width="340" height="104" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
+<text class="h2" x="80" y="454">Voucher types</text>
+<text class="b" x="80" y="480" fill="#5cc8ff" style="fill:#5cc8ff">Defined by the administrator</text>
+<text class="p" x="80" y="506">Days, devices, limits, order.</text>
+<path class="line" d="M226 272V287" marker-end="url(#arrow)"/><path class="line" d="M226 396V411" marker-end="url(#arrow)"/>
+<rect x="56" y="540" width="340" height="104" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
+<text class="h2" x="80" y="578">Site</text>
+<text class="b" x="80" y="604" fill="#5cc8ff" style="fill:#5cc8ff">What this place is called</text>
+<text class="p" x="80" y="630">Its name, its logo, its time zone.</text>
 <text class="tag" x="452" y="152" fill="#5cc8ff">EVERY DAY</text>
-<rect x="452" y="168" width="340" height="384" rx="16" fill="#121821" stroke="#5cc8ff" stroke-width="2.5"/>
+<rect x="452" y="168" width="340" height="476" rx="16" fill="#121821" stroke="#5cc8ff" stroke-width="2.5"/>
 <text class="h2" x="476" y="208">Counter</text>
 <text class="b" x="476" y="236" fill="#5cc8ff" style="fill:#5cc8ff">Hand a guest a voucher</text>
 <text class="p" x="476" y="266">One button for each enabled type.</text>
 <text class="p" x="476" y="290">A type with days or devices to</text>
 <text class="p" x="476" y="314">choose asks for them first.</text>
 <text class="p" x="476" y="338">The voucher is shown large, and</text>
-<text class="p" x="476" y="362">alone on the screen for the guest.</text>
-<path class="line" d="M396 496H446" marker-end="url(#arrow)"/>
+<text class="p" x="476" y="362">alone on the screen for the guest,</text>
+<text class="p" x="476" y="386">under the site's logo and name.</text>
+<path class="line" d="M396 468H446" marker-end="url(#arrow)"/>
+<path class="quiet" d="M396 592H446" marker-end="url(#arrowq)"/>
 <text class="tag" x="848" y="152" fill="#aeb6c4">WHEN NEEDED</text>
-<rect x="848" y="168" width="296" height="212" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
+<rect x="848" y="168" width="296" height="236" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
 <text class="h2" x="872" y="208">Vouchers</text>
 <text class="b" x="872" y="236" fill="#5cc8ff" style="fill:#5cc8ff">What the controller has</text>
 <text class="p" x="872" y="266">Every voucher, used or not.</text>
@@ -59,10 +65,11 @@
 <text class="p" x="872" y="314">Take one back.</text>
 <text class="p" x="872" y="338">Revoke one.</text>
 <text class="p" x="872" y="362">What this unit holds.</text>
-<path class="quiet" d="M792 274H842" marker-end="url(#arrowq)" marker-start="url(#arrowq)"/>
-<rect x="848" y="396" width="296" height="156" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
-<text class="h2" x="872" y="436">People</text>
-<text class="b" x="872" y="464" fill="#5cc8ff" style="fill:#5cc8ff">Who can sign in</text>
-<text class="p" x="872" y="494">Add a person, set a new</text>
-<text class="p" x="872" y="518">password, remove one.</text>
+<path class="quiet" d="M792 286H842" marker-end="url(#arrowq)" marker-start="url(#arrowq)"/>
+<rect x="848" y="424" width="296" height="220" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
+<text class="h2" x="872" y="464">People</text>
+<text class="b" x="872" y="492" fill="#5cc8ff" style="fill:#5cc8ff">Who can sign in</text>
+<text class="p" x="872" y="522">Add a person, set a new</text>
+<text class="p" x="872" y="546">password, remove one.</text>
+<text class="p" x="872" y="570">Change your own password.</text>
 </svg>

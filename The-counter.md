@@ -41,6 +41,8 @@ What to tell the guest:
 
 **Done** closes it.
 
+A site that has a logo or a name of its own shows them above the voucher, so that the guest sees whose network it is: [[The-site]].
+
 ## Held, or made now
 
 A voucher can be assigned ahead, on [[Vouchers]], and is then held on the unit for its type. A button says how many are held ("1 held"). A held voucher is handed out before a new one is made, the oldest first, and is handed out while the controller cannot be reached.

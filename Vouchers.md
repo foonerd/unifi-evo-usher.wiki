@@ -59,6 +59,6 @@ With none held it says so, and the counter has a new voucher made at each press.
 
 <p align="center"><img src="images/vouchers.png" width="900" alt="The list after two hand-outs: two vouchers marked handed out, with the moment"></p>
 
-Every voucher the usher hands out is written down on the unit: which voucher, of which type, when, and whether it was held or made at that moment. The list shows it on the voucher's line, "handed out" with the moment, until the guest uses the voucher. A voucher that was handed out is not offered for assigning again.
+Every voucher the usher hands out is written down on the unit: which voucher, of which type, when, and whether it was held or made at that moment. The moments on this page, when a voucher was made and when it was handed out, are shown in the time zone the site keeps, where it keeps one: [[The-site]]. The list shows it on the voucher's line, "handed out" with the moment, until the guest uses the voucher. A voucher that was handed out is not offered for assigning again.
 
 The record is kept through a restart, and keeps the newest ten thousand hand-outs.

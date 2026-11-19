@@ -66,3 +66,5 @@ The code is the voucher. **Show to the guest** puts it alone on the screen, larg
 The guest joins the network, and types the code where the network asks for it. The voucher's time runs from that first use.
 
 That is the whole round. [[The-counter]] is the page for whoever stands at the desk.
+
+To have the usher wear the place's own name and logo, and show its times in the place's time zone: [[The-site]].

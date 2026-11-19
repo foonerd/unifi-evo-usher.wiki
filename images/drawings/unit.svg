@@ -55,8 +55,8 @@
 <rect x="56" y="520" width="6" height="92" rx="3" fill="#7ee0a1"/>
 <text class="mono" x="84" y="549">/var/lib/evo/</text>
 <text class="tag" x="1120" y="548" text-anchor="end" fill="#7ee0a1">WHAT IT KEEPS</text>
-<text class="p" x="84" y="574">What the usher keeps: the controller and its key, the voucher types,</text>
-<text class="p" x="84" y="598">the vouchers held, the record of hand-outs, the people who sign in, its own certificate authority.</text>
+<text class="p" x="84" y="574">What the usher keeps: the controller and its key, the voucher types, the vouchers held,</text>
+<text class="p" x="84" y="598">the record of hand-outs, the site's name and logo, the people who sign in, its own authority.</text>
 <rect class="card" x="56" y="622" width="1088" height="66" rx="12"/>
 <rect x="56" y="622" width="6" height="66" rx="3" fill="#f5c16c"/>
 <text class="mono" x="84" y="651">/run/evo/</text>

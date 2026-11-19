@@ -120,6 +120,19 @@ The right end of the bar says how the page stands with the usher.
 | One voucher assigned for hand-out is no longer good on the controller: revoked, used or expired. | **Take it back**, so that it is not handed to a guest. |
 | The newest 100 of *N* are shown. | Not an error: the controller has more than the page lists. |
 
+## The site
+
+| Message | What to do |
+| --- | --- |
+| This file is not a PNG picture. A logo is a PNG file. | Save the logo as a PNG; a file of another kind is not one for being called `.png`. |
+| This file is *n* KiB. A logo is 256 KiB at most. / This picture is *w* by *h* pixels. A logo is 1024 by 512 pixels at most. | Make the picture smaller. |
+| This PNG file is cut short or damaged, and cannot be a logo. | Save it anew from the program it was made in. |
+| The logo is lost on the dark page, or on the light one | Look at both pictures on the page before saving: a logo with a clear ground stands on both. |
+| A time is followed by letters, as `CET` or `GMT+1` | The site keeps another time zone than your browser, and the page says which zone the time is in. |
+| The name or the time zone is not what the Compose file says | They were saved on the page since, and what is saved there stands. Change them on the page. |
+
+The rest are on [[The-site]].
+
 ## A pane that is not drawn
 
 | Message | What it means |
