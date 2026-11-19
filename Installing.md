@@ -19,11 +19,11 @@ Installing does three things, and a browser can be opened straight after:
 2. It makes the account `evo`, which the usher runs as.
 3. It starts the service, `evo.service`, and sets it to start with the machine.
 
-The usher's pages are then at `https://<the unit>:8443/`, on every address of the machine. The next step is [[Pairing-a-browser]]. Before a unit goes on a site's network, read [[The-least-to-set]].
+The usher's pages are then at `https://<the unit>:8443/`, on every address of the machine. The next step is [[Setting-up]]: whoever opens the pages first sets the usher up, with a name and a password. Before a unit goes on a site's network, read [[The-least-to-set]].
 
 ## What is where
 
-<p align="center"><img src="images/unit.png" width="900" alt="The files of a unit: the program, the face and the catalogue under /opt/evo, the configuration under /etc/evo, what the usher keeps under /var/lib/evo, the pairing code under /run/evo"></p>
+<p align="center"><img src="images/unit.png" width="900" alt="The files of a unit: the program, the face and the catalogue under /opt/evo, the configuration under /etc/evo, what the usher keeps under /var/lib/evo, its own socket under /run/evo"></p>
 
 | On the unit | What it is |
 | --- | --- |
@@ -32,8 +32,8 @@ The usher's pages are then at `https://<the unit>:8443/`, on every address of th
 | `/opt/evo/catalogue/default.toml` | The usher's catalogue. |
 | `/etc/evo/evo.toml` | The configuration. It is yours to change, and is kept when a newer package comes. |
 | `evo.service` | The service. It runs the program as the account `evo`, from when the machine starts. |
-| `/var/lib/evo/` | What the usher keeps: the controller and its key, the voucher types, the vouchers held, the record of hand-outs, the browsers paired, and its own certificate authority. |
-| `/run/evo/` | The pairing code and the usher's own socket, while the service runs. |
+| `/var/lib/evo/` | What the usher keeps: the controller and its key, the voucher types, the vouchers held, the record of hand-outs, the people who sign in, and its own certificate authority. |
+| `/run/evo/` | The usher's own socket, while the service runs; at the extended level also the unit's code. |
 
 An RPM puts the licences under `/usr/share/licenses/evo-usher-steward/`; a Debian package under `/usr/share/doc/evo-usher-steward/`.
 
@@ -53,7 +53,7 @@ sudo systemctl restart evo
 journalctl -u evo
 ```
 
-Every start makes a new pairing code. Browsers that are paired stay paired; a restart is how the next browser gets a code. What the usher keeps is kept through a restart: the controller, the network, the voucher types and their order, the vouchers held, the record.
+What the usher keeps is kept through a restart: the people, and who is signed in; the controller, the network, the voucher types and their order, the vouchers held, the record.
 
 ## A newer package
 
@@ -64,10 +64,10 @@ Install it the same way, over the old one. Where the service runs it is started 
 | | Debian package | RPM |
 | --- | --- | --- |
 | Remove | `sudo apt-get remove evo-usher-steward` stops the service and takes the program away. What the usher kept stays. | `sudo dnf remove evo-usher-steward` stops the service and takes the program away. What the usher kept stays, with the account, and a configuration you changed stays as `.rpmsave`. |
-| Remove everything | `sudo apt-get purge evo-usher-steward` also removes `/etc/evo` and `/var/lib/evo`: the controller's key, the voucher types, the vouchers held, the record, the pairings. | An RPM is never purged. Remove `/var/lib/evo` and what is left of `/etc/evo` by hand. |
+| Remove everything | `sudo apt-get purge evo-usher-steward` also removes `/etc/evo` and `/var/lib/evo`: the controller's key, the voucher types, the vouchers held, the record, the people. | An RPM is never purged. Remove `/var/lib/evo` and what is left of `/etc/evo` by hand. |
 
 What is removed with `/var/lib/evo` is gone for good. The vouchers themselves are the controller's and stay there.
 
 ## How this is proven
 
-Every push to the repository installs both packages on machines made for it, on both architectures, and proves the unit as installed: started by the system, the pages served, a caller who presents nothing refused and no pass made for one, a browser paired with the code the unit made, voucher types defined and still there after a restart, a clean stop, and what removing leaves. The script is `scripts/prove-unit.sh` in the repository.
+Every push to the repository installs both packages on machines made for it, on both architectures, and proves the unit as installed: started by the system, the pages served, a caller who has not signed in refused and no pass made for one, the unit set up and signed in to with a name and a password, voucher types defined and still there after a restart, the unit run at the extended level and set up with its code, a clean stop, and what removing leaves. The script is `scripts/prove-unit.sh` in the repository.

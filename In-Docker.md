@@ -11,13 +11,13 @@ What is said on this page is marked with where it comes from, as the repository'
 Beside `packaging/docker/compose.yaml`, from the guide (**proven**):
 
 ```sh
-od -An -N6 -tx1 /dev/urandom | tr -d ' \n' > pairing-code
-chmod 644 pairing-code
 USHER_VERSION=<version> docker compose up -d
 docker compose cp usher:/var/lib/evo/state/https/ca.crt ./unit-ca.crt
 ```
 
-The first line makes a pairing code, the third starts the unit, the fourth takes the unit's authority out of it. The usher's pages are then at `https://localhost:8443/`, believed by `unit-ca.crt`. The next step is [[Pairing-a-browser]], with the code in the file `pairing-code`.
+The first line starts the unit, the second takes the unit's authority out of it. The usher's pages are then at `https://localhost:8443/`, believed by `unit-ca.crt`.
+
+Nobody has set the unit up yet: whoever opens its pages first does, with a name and a password. Do it straight away, before the unit is reachable by anyone it is not meant for: [[Setting-up]].
 
 A release of the repository publishes the image as `ghcr.io/foonerd/unifi-evo-usher:<version>`, for `amd64` and `arm64`, under the version and no other tag: a unit runs the version it is told to. Which versions are released is on the repository's [releases page](https://github.com/foonerd/unifi-evo-usher/releases); a version that is not there has no published image yet. From a checkout of the repository, `scripts/image.sh --here` keeps the image on your own machine as `unifi-evo-usher:<version>`, and `USHER_IMAGE` names it.
 
@@ -31,7 +31,6 @@ The variables the Compose file reads, as its own header lists them:
 | `USHER_IMAGE` | The image, where it is not `ghcr.io/foonerd/unifi-evo-usher`. |
 | `USHER_ADDRESS` | The address the pages are published on. Every address unless one is named; `127.0.0.1` for a unit that only a proxy on the same machine reaches. |
 | `USHER_PORT` | The port it is published on, 8443 unless another is named. |
-| `USHER_PAIRING_CODE` | The file with the pairing code, `./pairing-code` unless another is named. |
 
 ## What the file sets, and why
 
@@ -41,22 +40,40 @@ The variables the Compose file reads, as its own header lists them:
 | `cap_drop: ALL` | It holds no capability. |
 | `security_opt: no-new-privileges:true` | It cannot gain a privilege. |
 | nothing: the image's own account, numbered 10001, is the one it runs as | It does not run as root. |
-| `volumes: kept:/var/lib/evo` | What the unit keeps: the controller's address and key, the unit's authority, the voucher types, the vouchers held, the record of hand-outs, the browsers paired. |
-| `secrets: pairing_code` | The pairing code, given as a file. |
+| `volumes: kept:/var/lib/evo` | What the unit keeps: the controller's address and key, the unit's authority, the voucher types, the vouchers held, the record of hand-outs, the people who sign in. |
 | `tmpfs: /run/evo` | The unit's own socket, kept in memory. |
 
 The usher needs none of what is taken away. **Proven**: the proof looks at the running container for each of the four, and then uses the unit.
 
-## The pairing code in a container
+## The extended level in a container
 
-A unit in a container makes no pairing code of its own. It is given one in a file, which the account 10001 must be able to read, and takes the code from the file every time it starts.
+The Compose file runs the unit at the ordinary level of security. For the extended one, [`packaging/docker/extended.yaml`](https://github.com/foonerd/unifi-evo-usher/blob/main/packaging/docker/extended.yaml) is named after it (**proven**):
 
-| You want to | Do |
+```sh
+od -An -N6 -tx1 /dev/urandom | tr -d ' \n' > unit-code
+chmod 644 unit-code
+USHER_VERSION=<version> docker compose -f compose.yaml -f extended.yaml up -d
+```
+
+The first line makes the unit's code, which setting the unit up then takes beside a name and a password. A unit in a container makes no code of its own and has nowhere to show one, so it is given the code in a file, which the account 10001 must be able to read. `USHER_CODE` names the file where it is not `./unit-code`.
+
+| In `extended.yaml` | What it is for |
 | --- | --- |
-| pair the first browser | Type the code that is in the file. |
-| pair another browser | `docker compose restart usher`: the code in the file then pairs the next browser. Browsers already paired stay as they are. |
-| try again after a wrong code | The same: a wrong guess spends the code until the next start. |
-| change the code | Put a new one into the file, then restart. Do so when the old one was seen by anyone it was not meant for. |
+| `USHER_SECURITY: extended` | The level. |
+| `secrets: unit_code` | The unit's code, given as a file. |
+
+The same file goes after the Compose file of a unit behind a proxy. What the level changes is on [[The-two-levels]].
+
+## A lost password in a container
+
+The image has no shell. When every password is lost, a file that holds nobody is put in the place of the unit's people, and the unit is set up anew (**proven**):
+
+```sh
+echo '[]' > people.json
+docker compose cp people.json usher:/var/lib/evo/state/usher/people.json
+```
+
+[[A-forgotten-password]] says what that does and what it leaves.
 
 ## What it keeps
 

@@ -6,10 +6,11 @@ What is said on this page is marked with where it comes from, as the repository'
 
 ## What protects a unit by itself
 
-- **Pairing is the one way in.** A caller who presents no pass the usher takes gets the usher's pages and may pair; every other request is refused, from whatever address it comes. **Proven**: a test asks every operation there is, without a pass and with a forged one. [[Who-may-ask]] has the whole of it.
-- **Use 0.3.12 or later.** Earlier versions answered callers who were never paired. Replace a unit of an earlier version, and keep it off any network you do not trust until you have.
+- **Signing in is the one way in.** A caller who has not signed in gets the usher's pages and the form to sign in; every other request is refused, from whatever address it comes. **Proven**: a test asks every operation there is, without a pass, with a forged one, and with one that is no person's. [[Who-may-ask]] has the whole of it.
+- **A password is kept as a hash.** Nobody reads one back out of the unit, and five wrong tries in a row hold a name for a quarter of an hour.
+- **Use 0.3.12 or later.** Earlier versions answered callers who had no business with the unit. Replace a unit of an earlier version, and keep it off any network you do not trust until you have.
 
-What is left to you is the pairing code, what the unit keeps, and who can reach the unit at all.
+What is left to you is who sets the unit up, good passwords, what the unit keeps, and who can reach the unit at all.
 
 ## The unit
 
@@ -18,13 +19,15 @@ What is left to you is the pairing code, what the unit keeps, and who can reach 
 | From a package: nothing | The service runs as an account of its own, without privilege and without a capability, and sees the machine's files read-only apart from what it keeps. | **Proven** by `scripts/prove-unit.sh` on an installed unit |
 | In a container: run the Compose file as it is | The image's own account, `cap_drop: ALL`, `no-new-privileges`, `read_only: true`. | **Proven** |
 | Treat `/var/lib/evo` as a secret | It holds the controller's key and the keys the unit is believed by. Whoever has it has the unit. | The guide |
-| Keep the pairing code to the unit and its administrator | It is the one thing a caller needs no pass for. On a package it is readable by root and the usher's account only, and new at every start. In a container it is a file you give: replace it once it has been used where others could see it. | **Proven** for the package; the guide for the container |
+| Set the unit up yourself, before anyone it is not meant for can reach it | At the ordinary level whoever opens a new unit first sets it up. Where that cannot be arranged, run it at the extended level, where setting it up takes the unit's code: [[The-two-levels]]. | **Proven**, at both levels |
+| Give each person a name of their own, and have two administrators | One who forgot a password is helped by the other; one who leaves is removed without the others noticing. [[People]]. | **Proven** by a test |
+| Sign out on a shared computer, and tick nothing there | A browser that is closed is signed out; one that was asked to keep you signed in is not, for thirty days. [[Signing-in]]. | **Proven** by a test |
 
 ## The network
 
 | Do | Why | Rests on |
 | --- | --- | --- |
-| Do not publish the unit's port to a network that is not the administrators' | A wrong guess at the pairing code spends it until the unit is started again; nobody who has no business with the unit should be able to make one. | The guide |
+| Do not publish the unit's port to a network that is not the administrators' | Whoever reaches the unit can try passwords, and can hold a name for a quarter of an hour with five wrong ones; nobody who has no business with the unit should be able to. | The guide |
 | Behind a proxy, publish the proxy alone | The examples publish no port of the unit's. | **Proven** |
 | Alone in a container, name the one address in `USHER_ADDRESS` | The unit is then published there and nowhere else. | The Compose file |
 | At the proxy, let only the networks the usher is used from reach it | As above. | The guide |

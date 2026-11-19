@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="t d">
 <title id="t">What is installed where on a unit</title>
-<desc id="d">The program, the face and the catalogue under /opt/evo; the configuration under /etc/evo; what the usher keeps under /var/lib/evo; the socket and the pairing code under /run/evo; the face on port 8443.</desc>
+<desc id="d">The program, the face and the catalogue under /opt/evo; the configuration under /etc/evo; what the usher keeps under /var/lib/evo; the socket, and at the extended level the unit's code, under /run/evo; the face on port 8443.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0e14"/><stop offset="1" stop-color="#0e1c2b"/></linearGradient>
   <radialGradient id="glow" cx="0.85" cy="0.05" r="0.7"><stop offset="0" stop-color="#5cc8ff" stop-opacity="0.16"/><stop offset="1" stop-color="#5cc8ff" stop-opacity="0"/></radialGradient>
@@ -56,12 +56,12 @@
 <text class="mono" x="84" y="549">/var/lib/evo/</text>
 <text class="tag" x="1120" y="548" text-anchor="end" fill="#7ee0a1">WHAT IT KEEPS</text>
 <text class="p" x="84" y="574">What the usher keeps: the controller and its key, the voucher types,</text>
-<text class="p" x="84" y="598">the vouchers held, the record of hand-outs, the browsers paired, its own certificate authority.</text>
+<text class="p" x="84" y="598">the vouchers held, the record of hand-outs, the people who sign in, its own certificate authority.</text>
 <rect class="card" x="56" y="622" width="1088" height="66" rx="12"/>
 <rect x="56" y="622" width="6" height="66" rx="3" fill="#f5c16c"/>
-<text class="mono" x="84" y="651">/run/evo/pairing-code</text>
+<text class="mono" x="84" y="651">/run/evo/</text>
 <text class="tag" x="1120" y="650" text-anchor="end" fill="#f5c16c">WHILE IT RUNS</text>
-<text class="p" x="84" y="676">The pairing code, new at every start. Gone when the service stops.</text>
+<text class="p" x="84" y="676">The usher's own socket; at the extended level the unit's code, new at every start. Gone when it stops.</text>
 <text class="b" x="56" y="726">The face is at https://&lt;the unit&gt;:8443/</text>
 <text class="s" x="56" y="752">The paths are the evo framework's own. What the usher keeps stays when the package is removed.</text>
 </svg>

@@ -10,23 +10,43 @@ The right end of the bar says how the page stands with the usher.
 | --- | --- |
 | Joined to the steward. | The page hears the usher. What one browser changes, the others see at once. |
 | Asking the steward. | The page has just opened and has not been answered yet. |
-| Not paired. | The pairing dialog was left with **Not now**. Press **Pair this browser** on the page. |
+| Not signed in. | The form to set up or to sign in stands in front of the page. Fill it in. |
+| Signed in. | Shown for a moment, until the page hears the usher. |
 | The steward does not answer. Trying again. | The line to the unit dropped. The page takes it up again by itself; nothing needs to be done while the unit is running. |
 | The steward does not answer. | The unit was not reached at all: it is off, the service is stopped (`systemctl status evo` on the unit), or the network is in the way. |
 | The steward has nothing stocked that has a face. | The usher runs, and has nothing to show. On a unit installed from a package this is not seen; it means the usher's own parts were not started with it. |
 
 "The steward" is the usher's program, by the name the evo framework gives it.
 
-## Pairing
+## Setting up and signing in
 
 | Message | What to do |
 | --- | --- |
-| No code is typed. Nothing was sent. | Type the pairing code. |
-| The steward takes no such code. A code is spent by its first use, right or wrong; the unit takes it again when it is next started. | The code was wrong or was used before. On the unit: `sudo systemctl restart evo`, then `sudo cat /run/evo/pairing-code` for the new one. |
-| This browser is not paired with the unit. The steward answers a paired browser only. | The pairing dialog was left without pairing. Press **Pair this browser** and type the code. |
-| a bearer is asked for: pair this browser with the unit's pairing code | Shown under a pane: the page asked the usher for something without a pass the usher takes, and the dialog was left with **Not now**. Pair the browser. |
-| The browser warns about the certificate | The usher's certificate is signed by an authority of its own and names the unit `localhost`. See [[Pairing-a-browser]] and [[Certificates]]. |
-| The dialog comes back in a browser that was paired | The usher no longer knows the browser: for example the browser's stored data for the unit was cleared, or `/var/lib/evo` was removed on the unit. Pair again. |
+| The form **Set up this usher** is shown | Nobody has set this usher up yet. Whoever fills it in is its first administrator: [[Setting-up]]. On a unit you set up before, it means the list of people was taken away on the unit: [[A-forgotten-password]]. |
+| Type your name. / Type a password. / Type your name and your password. | A field was left empty. Nothing was sent. |
+| The two passwords are not the same. Type them again. | The second password does not match the first. |
+| A password is 15 characters at least; this one has *n*. A few words in a row are easy to remember and long enough. | Choose a longer one. At the extended level it says 16. |
+| A password is not the name itself. | Choose another. |
+| The name or the password is wrong. | One of the two is not right; the usher does not say which. Names are not told apart by capital letters, passwords are. |
+| Too many wrong tries. Wait *n* minutes and try again. | Five wrong passwords in a row were typed for this name, by you or by someone else. Wait, or have another administrator set a new password for you, which lifts the hold. |
+| This usher is set up already. Sign in. | Someone else set it up while the form was open. |
+| That is not the unit's code. It is read on the unit itself. | Only at the extended level. On a unit installed from a package: `sudo cat /run/evo/unit-code`. In a container it is the code in the file given to it. [[The-two-levels]]. |
+| This usher has no code to be set up with. It is given one when it is started. | Only at the extended level, in a container that was given no file with a code: [[In-Docker]]. |
+| The usher cannot let anyone in just now. Try again in a moment. | The usher is still starting. If it stays, look at the service's log: `journalctl -u evo`. |
+| The form to sign in comes back while you work | The session has ended: its time is up, a new password was set for you, or you were removed. Sign in again; the page under the form is as you left it. |
+| The form to sign in comes back after every restart of the browser | That is how it is meant: tick **Keep me signed in on this device** on a browser that is yours alone. [[Signing-in]]. |
+| The password is lost | [[A-forgotten-password]]. |
+| The browser warns about the certificate | The usher's certificate is signed by an authority of its own and names the unit `localhost`. See [[Signing-in]] and [[Certificates]]. |
+| The unit does not start after its level was set | `USHER_SECURITY` is `standard` or `extended`; anything else stops the start, and the service's log says so: `journalctl -u evo`. |
+
+## People
+
+| Message | What to do |
+| --- | --- |
+| There is a person called *name* already. | Names are not told apart by capital letters. Choose another. |
+| The password you have now is not that one. | In **Change my password**: type the password you signed in with. |
+| *name* is the only administrator, and stays until there is another. | Add another person first. |
+| The change could not be written down, and was not made. | The unit could not write to its disk: it is full, or what the usher keeps is not the usher's to write to. |
 
 ## The controller
 

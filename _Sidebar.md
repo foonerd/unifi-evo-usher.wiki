@@ -3,14 +3,21 @@
 - [[Home]]
 - [[Quick-Start]]
 - [[Installing]]
-- [[Pairing-a-browser]]
+
+Coming in
+
+- [[Setting-up]]
+- [[Signing-in]]
+- [[People]]
+- [[The-two-levels]]
+- [[A-forgotten-password]]
 
 Every day
 
 - [[The-counter]]
 - [[Vouchers]]
 
-Setting up
+Once, for a site
 
 - [[The-controller]]
 - [[The-network]]

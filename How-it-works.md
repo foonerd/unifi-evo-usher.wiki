@@ -2,13 +2,13 @@
 
 For whoever plans a site: the pieces, what talks to what, what the usher keeps, and what it never has.
 
-<p align="center"><img src="images/talks.png" width="900" alt="A paired browser speaks HTTPS to the usher on port 8443; the usher speaks HTTPS to the UniFi controller with its key; the guest's phone joins the Wi-Fi and types the code into the network's own page"></p>
+<p align="center"><img src="images/talks.png" width="900" alt="A browser someone has signed in at speaks HTTPS to the usher on port 8443; the usher speaks HTTPS to the UniFi controller with its key; the guest's phone joins the Wi-Fi and types the code into the network's own page"></p>
 
 ## The pieces
 
 | Piece | What it is | What it speaks |
 | --- | --- | --- |
-| A browser | The front desk's, or the administrator's. Any browser on any machine that reaches the unit. | HTTPS to the usher, on port 8443, once it is paired. |
+| A browser | The front desk's, or the administrator's. Any browser on any machine that reaches the unit. | HTTPS to the usher, on port 8443, once someone has signed in at it. |
 | The usher | One static program, run as a service on a unit. It serves its own pages, keeps the voucher types and the record, holds vouchers ready, and is the one place that has the controller's key. | HTTPS to the controller's API, with the key. |
 | The UniFi controller | A console, a Cloud Key or your own Network application. It makes vouchers and honours them. | Whatever it speaks to its access points; the usher has no part in it. |
 | The guest's phone | Joins the guest Wi-Fi and types the code into the network's own page. | Wi-Fi. It never speaks to the usher. |
@@ -51,7 +51,7 @@ Everything is on the unit, under `/var/lib/evo/`, readable by the usher's own ac
 | The voucher types | With their order, which are enabled, and the default. |
 | The vouchers held | Code and identifier of each, by type. |
 | The record of hand-outs | Which voucher, of which type, when, held or made then. The newest ten thousand. |
-| The browsers paired | |
+| The people who sign in, each with a hash of their password, and who is signed in | |
 | Its own certificate authority | What the usher's HTTPS certificate is signed by. |
 
 [[Installing]] says what removing a package does to it.
@@ -70,4 +70,4 @@ The usher reads a controller's answers for what it needs: of a voucher its ident
 
 ## Who is let in
 
-Pairing, and nothing else: [[Who-may-ask]].
+Signing in, and nothing else: [[Who-may-ask]].

@@ -12,9 +12,9 @@ In Container Manager: **Project**, **Create**. Give it a name and a folder, and 
 
 Where the project gives no way to set a variable, write the values into the file in the place of `${...}`: the version, and `127.0.0.1` for the address, so that only DSM itself reaches the usher.
 
-## 2. The pairing code
+## 2. Who sets it up
 
-A file `pairing-code` in the project's folder, which the account 10001 can read: a file that others may read. [[In-Docker]] says how the code is made and how it is used.
+Nothing has to be made for it. Once the proxy and the certificate below stand, the usher is opened under the name the site gave it, and whoever opens it first sets it up with a name and a password: [[Setting-up]]. Until then the unit's port is on the loopback address, where only the Synology itself reaches it.
 
 ## 3. What the usher keeps
 
@@ -52,4 +52,4 @@ Synology's documentation does not say whether DSM's proxy checks the certificate
 
 ## Next
 
-Open the name the site gave the usher in a browser, and pair it: [[Pairing-a-browser]]. Then [[The-least-to-set]].
+Open the name the site gave the usher in a browser, and set it up: [[Setting-up]]. Then [[The-least-to-set]].

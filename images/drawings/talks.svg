@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="t d">
 <title id="t">What talks to what</title>
-<desc id="d">A paired browser speaks HTTPS to the usher; the usher speaks HTTPS to the UniFi controller with its key; the guest's phone joins the Wi-Fi and types the code into the network's own page.</desc>
+<desc id="d">A browser someone has signed in at speaks HTTPS to the usher; the usher speaks HTTPS to the UniFi controller with its key; the guest's phone joins the Wi-Fi and types the code into the network's own page.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0e14"/><stop offset="1" stop-color="#0e1c2b"/></linearGradient>
   <radialGradient id="glow" cx="0.85" cy="0.05" r="0.7"><stop offset="0" stop-color="#5cc8ff" stop-opacity="0.16"/><stop offset="1" stop-color="#5cc8ff" stop-opacity="0"/></radialGradient>
@@ -29,8 +29,8 @@
 <rect x="56" y="150" width="270" height="150" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
 <text class="h2" x="78" y="188">A browser</text>
 <text class="p" x="78" y="216">At the front desk, or the</text>
-<text class="p" x="78" y="240">administrator's. Paired once</text>
-<text class="p" x="78" y="264">with a code.</text>
+<text class="p" x="78" y="240">administrator's. Signed in to</text>
+<text class="p" x="78" y="264">with a name and a password.</text>
 <rect x="430" y="150" width="340" height="300" rx="16" fill="#121821" stroke="#5cc8ff" stroke-width="2.5"/>
 <text class="h2" x="452" y="188">The usher</text>
 <text class="p" x="452" y="216">The face it serves the browser.</text>

@@ -22,7 +22,7 @@ Each example is a Compose file with the usher and the proxy, and the proxy's con
 
 ```sh
 cd packaging/proxy/nginx        # or apache, caddy, traefik
-# beside the files pairing-code, site.crt and site.key:
+# beside the files site.crt and site.key:
 USHER_VERSION=<version> docker compose up -d usher
 docker compose cp usher:/var/lib/evo/state/https/ca.crt ./unit-ca.crt
 USHER_VERSION=<version> docker compose up -d
@@ -89,14 +89,15 @@ usher.example.org {
 For each of the four, as it stands in the repository, the proof starts the usher and the proxy and then, through the proxy and believing nothing but the site's certificate:
 
 - loads the usher's pages;
-- asks without a pass, and is refused;
-- pairs a browser with the usher's code, and is answered;
+- asks without having signed in, and is refused;
+- sets the usher up with a name and a password, signs in, and is answered;
+- signs out, and is refused again;
 - hears what happens over the WebSocket;
 - gives the proxy another authority than the usher's, and finds that the proxy then passes nothing on.
 
 ## Who the usher takes a caller for
 
-To the usher, every caller behind a proxy in another container is the proxy: it does not learn the address a caller has (**run by hand**: an address sent on by the proxy changed nothing). It makes no difference to who is let in, which pairing alone decides: [[Who-may-ask]]. Whatever is to depend on where a caller comes from is decided at the proxy.
+To the usher, every caller behind a proxy in another container is the proxy: it does not learn the address a caller has (**run by hand**: an address sent on by the proxy changed nothing). It makes no difference to who is let in, which signing in alone decides: [[Who-may-ask]]. Whatever is to depend on where a caller comes from is decided at the proxy.
 
 A name and password asked by the proxy does not fit in front of the usher: a page sends its pass in the header such a proxy would use.
 
