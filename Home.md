@@ -1,6 +1,6 @@
 # Usher
 
-This wiki describes unifi-evo-usher 0.3.15, as it stands on the main branch of [the repository](https://github.com/foonerd/unifi-evo-usher). What changed and when is in the [changelog](https://github.com/foonerd/unifi-evo-usher/blob/main/CHANGELOG.md).
+This wiki describes unifi-evo-usher 0.3.16, as it stands on the main branch of [the repository](https://github.com/foonerd/unifi-evo-usher). What changed and when is in the [changelog](https://github.com/foonerd/unifi-evo-usher/blob/main/CHANGELOG.md).
 
 The usher hands a guest a Wi-Fi voucher where the guest stands. A hotel's reception, an office's front desk or a venue's information point presses one button; the usher gets a voucher from the site's UniFi controller, shows the code, and shows a square the guest's phone reads to join the network. The controller's key stays in the usher. Nobody at the desk logs in to the controller, and nobody has to know how a voucher is made.
 

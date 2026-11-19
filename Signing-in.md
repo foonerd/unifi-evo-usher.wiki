@@ -50,7 +50,7 @@ The usher says the same thing for a name it does not know and for a wrong passwo
 | The name or the password is wrong. | One of the two is not right. Type them again. |
 | Too many wrong tries. Wait *n* minutes and try again. | Five wrong passwords in a row were typed for this name. Wait, or ask another administrator to set a new password for you: that lifts the hold. |
 | The usher cannot let anyone in just now. Try again in a moment. | The usher is still starting. Try again. |
-| The steward does not answer. | The unit is not reached: it is off, the service is stopped, or the network is in the way. |
+| The usher does not answer. | The unit is not reached: it is off, the service is stopped, or the network is in the way. |
 
 ## The certificate warning
 

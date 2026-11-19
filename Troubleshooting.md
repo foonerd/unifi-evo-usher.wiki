@@ -8,13 +8,13 @@ The right end of the bar says how the page stands with the usher.
 
 | Message | What it means |
 | --- | --- |
-| Joined to the steward. | The page hears the usher. What one browser changes, the others see at once. |
-| Asking the steward. | The page has just opened and has not been answered yet. |
+| Connected | The page hears the usher. What one browser changes, the others see at once. |
+| Connecting... | The page has just opened and has not been answered yet. |
 | Not signed in. | The form to set up or to sign in stands in front of the page. Fill it in. |
 | Signed in. | Shown for a moment, until the page hears the usher. |
-| The steward does not answer. Trying again. | The line to the unit dropped. The page takes it up again by itself; nothing needs to be done while the unit is running. |
-| The steward does not answer. | The unit was not reached at all: it is off, the service is stopped (`systemctl status evo` on the unit), or the network is in the way. |
-| The steward has nothing stocked that has a face. | The usher runs, and has nothing to show. On a unit installed from a package this is not seen; it means the usher's own parts were not started with it. |
+| Connection lost. Trying again. | The line to the unit dropped. The page takes it up again by itself; nothing needs to be done while the unit is running. |
+| The usher does not answer. | The unit was not reached at all: it is off, the service is stopped (`systemctl status evo` on the unit), or the network is in the way. |
+| There is nothing to show yet. | The usher runs, and has nothing to show. On a unit installed from a package this is not seen; it means the usher's own parts were not started with it. |
 
 "The steward" is the usher's program, by the name the evo framework gives it.
 

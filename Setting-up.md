@@ -42,7 +42,7 @@ Where that cannot be arranged, run the unit at the extended level. Setting it up
 | A password is not the name itself. | Choose a password that is not your name. |
 | This usher is set up already. Sign in. | Someone set it up while the form was open. The form to sign in follows. If that was not you or anyone you know, see [[A-forgotten-password]] for how a unit is set up anew. |
 | That is not the unit's code. It is read on the unit itself. | Only at the extended level: [[The-two-levels]]. |
-| The steward does not answer. | The unit is not reached: it is off, the service is stopped, or the network is in the way. |
+| The usher does not answer. | The unit is not reached: it is off, the service is stopped, or the network is in the way. |
 
 The form cannot be put aside: until someone has set the usher up, there is nothing else to show.
 
