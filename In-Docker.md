@@ -19,7 +19,7 @@ docker compose cp usher:/var/lib/evo/state/https/ca.crt ./unit-ca.crt
 
 The first line makes a pairing code, the third starts the unit, the fourth takes the unit's authority out of it. The usher's pages are then at `https://localhost:8443/`, believed by `unit-ca.crt`. The next step is [[Pairing-a-browser]], with the code in the file `pairing-code`.
 
-The image is `ghcr.io/foonerd/unifi-evo-usher:<version>`, for `amd64` and `arm64`. No tag but the version is published: a unit runs the version it is told to. From a checkout of the repository, `scripts/image.sh --here` keeps the image on your own machine as `unifi-evo-usher:<version>`, and `USHER_IMAGE` names it.
+A release of the repository publishes the image as `ghcr.io/foonerd/unifi-evo-usher:<version>`, for `amd64` and `arm64`, under the version and no other tag: a unit runs the version it is told to. Which versions are released is on the repository's [releases page](https://github.com/foonerd/unifi-evo-usher/releases); a version that is not there has no published image yet. From a checkout of the repository, `scripts/image.sh --here` keeps the image on your own machine as `unifi-evo-usher:<version>`, and `USHER_IMAGE` names it.
 
 ## What can be set
 
