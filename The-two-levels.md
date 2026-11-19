@@ -5,7 +5,7 @@ How strict an usher is, is its administrator's choice. There are two levels. A u
 | | The ordinary level, `standard` | The extended level, `extended` |
 | --- | --- | --- |
 | Setting the unit up | A name and a password | A name, a password, and the unit's code |
-| A password | 15 characters or more | 16 characters or more |
+| A password | 12 characters or more | 16 characters or more |
 | Signed in for | Twelve hours | Eight hours |
 | Kept signed in on a device | Thirty days, where the box is ticked | Never: the box is not offered |
 

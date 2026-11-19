@@ -17,7 +17,7 @@ There is no code to read and no key to copy. The next time, and in every other b
 
 ## A good password
 
-A password is 15 characters or more. That is the one rule: no digits, no signs and no capital letters are asked for, and it never has to be changed after a time.
+A password is 12 characters or more. That is the one rule: no digits, no signs and no capital letters are asked for, and it never has to be changed after a time.
 
 A few words in a row that you will remember are long enough, and far easier to type than a jumble: `three small owls sing` is 21 characters. Do not use that one; it is printed here.
 
@@ -36,7 +36,7 @@ Where that cannot be arranged, run the unit at the extended level. Setting it up
 | Type your name. | The name was left empty. |
 | Type a password. | The password was left empty. |
 | The two passwords are not the same. Type them again. | The second field does not match the first. Nothing was sent. |
-| A password is 15 characters at least; this one has *n*. A few words in a row are easy to remember and long enough. | The password is too short. |
+| A password is 12 characters at least; this one has *n*. A few words in a row are easy to remember and long enough. | The password is too short. |
 | A password is not the name itself. | Choose a password that is not your name. |
 | This usher is set up already. Sign in. | Someone set it up while the form was open. The form to sign in follows. If that was not you or anyone you know, see [[A-forgotten-password]] for how a unit is set up anew. |
 | That is not the unit's code. It is read on the unit itself. | Only at the extended level: [[The-two-levels]]. |

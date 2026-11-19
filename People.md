@@ -14,7 +14,7 @@ Everyone on the page is an administrator: each signs in with a name and a passwo
 
 Give them the password yourself, by a way nobody else reads. They change it to one of their own once they have signed in, with **Change my password**.
 
-A password is 15 characters or more, and a few words in a row are enough: [[Setting-up]] says what makes a good one. A name can be up to 64 characters, and no two people have the same name, however its letters are cased.
+A password is 12 characters or more, and a few words in a row are enough: [[Setting-up]] says what makes a good one. A name can be up to 64 characters, and no two people have the same name, however its letters are cased.
 
 ## Set a new password for someone
 
@@ -43,7 +43,7 @@ Every other browser you were signed in at is signed out. The one you made the ch
 | Type their name. | The name was left empty. |
 | Type a password. | The password was left empty. |
 | The two passwords are not the same. Type them again. | The second field does not match the first. Nothing was sent. |
-| A password is 15 characters at least; this one has *n*. A few words in a row are easy to remember and long enough. | The password is too short. |
+| A password is 12 characters at least; this one has *n*. A few words in a row are easy to remember and long enough. | The password is too short. |
 | A password is not the name itself. | Choose a password that is not the person's name. |
 | There is a person called *name* already. | Names are told apart without regard to capital letters. Choose another. |
 | A name is 64 characters at most. | Shorten it. |

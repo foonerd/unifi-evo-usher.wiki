@@ -25,7 +25,7 @@ A new usher has nobody. It shows one form, and nothing else until that is filled
 
 <p align="center"><img src="images/set-up.png" width="760" alt="The form that sets a new usher up: your name, a password, the same password again"></p>
 
-Type your name, a password, and the same password again, and press **Set up**. A password is 15 characters or more, and a few words in a row will do. You are the usher's first administrator, and signed in: your name stands at the right end of the bar.
+Type your name, a password, and the same password again, and press **Set up**. A password is 12 characters or more, and a few words in a row will do. You are the usher's first administrator, and signed in: your name stands at the right end of the bar.
 
 Whoever opens a new usher first sets it up, so open it yourself straight after it is installed. [[Setting-up]] has the rest, [[Signing-in]] is how you get back in tomorrow, and [[People]] is where the others are added.
 

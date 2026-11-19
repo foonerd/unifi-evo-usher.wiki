@@ -25,7 +25,7 @@ The right end of the bar says how the page stands with the usher.
 | The form **Set up this usher** is shown | Nobody has set this usher up yet. Whoever fills it in is its first administrator: [[Setting-up]]. On a unit you set up before, it means the list of people was taken away on the unit: [[A-forgotten-password]]. |
 | Type your name. / Type a password. / Type your name and your password. | A field was left empty. Nothing was sent. |
 | The two passwords are not the same. Type them again. | The second password does not match the first. |
-| A password is 15 characters at least; this one has *n*. A few words in a row are easy to remember and long enough. | Choose a longer one. At the extended level it says 16. |
+| A password is 12 characters at least; this one has *n*. A few words in a row are easy to remember and long enough. | Choose a longer one. At the extended level it says 16. |
 | A password is not the name itself. | Choose another. |
 | The name or the password is wrong. | One of the two is not right; the usher does not say which. Names are not told apart by capital letters, passwords are. |
 | Too many wrong tries. Wait *n* minutes and try again. | Five wrong passwords in a row were typed for this name, by you or by someone else. Wait, or have another administrator set a new password for you, which lifts the hold. |
