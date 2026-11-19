@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" aria-labelledby="t d">
+<title id="t">Guest Wi-Fi with the usher</title>
+<desc id="d">A guest asks at the front desk; one button is pressed; the usher gets a voucher from the UniFi controller; the guest's phone joins the network with the code.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0e14"/><stop offset="1" stop-color="#0e1c2b"/></linearGradient>
+  <radialGradient id="glow" cx="0.85" cy="0.05" r="0.7"><stop offset="0" stop-color="#5cc8ff" stop-opacity="0.16"/><stop offset="1" stop-color="#5cc8ff" stop-opacity="0"/></radialGradient>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5cc8ff"/></marker>
+  <marker id="arrowq" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#aeb6c4"/></marker>
+  <symbol id="mark" viewBox="0 0 32 32"><path fill="#5cc8ff" d="M6 7h20a3 3 0 0 1 3 3v3a3 3 0 0 0 0 6v3a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3v-3a3 3 0 0 0 0-6v-3a3 3 0 0 1 3-3z"/><path fill="none" stroke="#06121c" stroke-width="1.9" stroke-linecap="round" d="M10.34 15.84a8 8 0 0 1 11.32 0M12.82 18.32a4.5 4.5 0 0 1 6.36 0"/><circle fill="#06121c" cx="16" cy="21.5" r="1.5"/></symbol>
+</defs>
+<style>
+  text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif; fill: #f2f2f5; }
+  .h1 { font-size: 34px; font-weight: 700; }
+  .h2 { font-size: 21px; font-weight: 700; }
+  .p { font-size: 16px; fill: #aeb6c4; }
+  .s { font-size: 14px; fill: #aeb6c4; }
+  .b { font-size: 16px; font-weight: 600; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 15px; fill: #f2f2f5; }
+  .tag { font-size: 12.5px; font-weight: 700; letter-spacing: 0.06em; }
+  .card { fill: #121821; stroke: #2a3444; stroke-width: 1.5; }
+  .line { stroke: #5cc8ff; stroke-width: 2.5; fill: none; }
+  .quiet { stroke: #aeb6c4; stroke-width: 2; fill: none; stroke-dasharray: 6 6; }
+  .num { font-size: 15px; font-weight: 700; fill: #06121c; }
+</style>
+<rect width="1200" height="540" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="540" rx="22" fill="url(#glow)"/>
+<use href="#mark" x="56" y="44" width="58" height="58"/>
+<text class="h1" x="128" y="72">Usher</text>
+<text class="p" x="128" y="100">Guest Wi-Fi vouchers for UniFi, handed out where the guest stands.</text>
+<rect class="card" x="60" y="160" width="240" height="236" rx="16"/>
+<text class="h2" x="180" y="338" text-anchor="middle">The guest</text>
+<text class="s" x="180" y="364" text-anchor="middle">asks for Wi-Fi</text>
+<rect class="card" x="340" y="160" width="240" height="236" rx="16"/>
+<text class="h2" x="460" y="338" text-anchor="middle">The front desk</text>
+<text class="s" x="460" y="364" text-anchor="middle">presses one button</text>
+<rect class="card" x="620" y="160" width="240" height="236" rx="16"/>
+<text class="h2" x="740" y="338" text-anchor="middle">The usher</text>
+<text class="s" x="740" y="364" text-anchor="middle">gets a voucher and writes it down</text>
+<rect class="card" x="900" y="160" width="240" height="236" rx="16"/>
+<text class="h2" x="1020" y="338" text-anchor="middle">The UniFi controller</text>
+<text class="s" x="1020" y="364" text-anchor="middle">lets the guest's device on</text>
+<rect x="150" y="192" width="60" height="108" rx="11" fill="none" stroke="#f2f2f5" stroke-width="3"/>
+<rect x="163" y="210" width="34" height="34" rx="3" fill="#f2f2f5"/><rect x="169" y="216" width="9" height="9" fill="#121821"/><rect x="182" y="216" width="9" height="9" fill="#121821"/><rect x="169" y="229" width="9" height="9" fill="#121821"/><rect x="184" y="231" width="5" height="5" fill="#121821"/>
+<rect x="165" y="256" width="30" height="5" rx="2.5" fill="#aeb6c4"/><rect x="165" y="267" width="20" height="5" rx="2.5" fill="#aeb6c4"/>
+<rect x="398" y="196" width="124" height="84" rx="9" fill="none" stroke="#f2f2f5" stroke-width="3"/>
+<rect x="410" y="210" width="46" height="26" rx="5" fill="#5cc8ff"/><rect x="464" y="210" width="46" height="26" rx="5" fill="#2a3444"/>
+<rect x="410" y="246" width="100" height="6" rx="3" fill="#aeb6c4"/><rect x="410" y="258" width="64" height="6" rx="3" fill="#aeb6c4"/>
+<path d="M440 280v14h40v-14M426 298h68" stroke="#f2f2f5" stroke-width="3" fill="none" stroke-linecap="round"/>
+<use href="#mark" x="686" y="184" width="108" height="108"/>
+<circle cx="1020" cy="258" r="34" fill="none" stroke="#f2f2f5" stroke-width="3"/><circle cx="1020" cy="258" r="7" fill="#5cc8ff"/>
+<path d="M990 222a44 44 0 0 1 60 0M1002 234a26 26 0 0 1 36 0" stroke="#5cc8ff" stroke-width="3.5" fill="none" stroke-linecap="round" transform="translate(0 -22)"/>
+<path class="line" d="M304 262H334" marker-end="url(#arrow)"/>
+<circle cx="320" cy="236" r="13" fill="#5cc8ff"/><text class="num" x="320" y="241" text-anchor="middle">1</text>
+<path class="line" d="M584 262H614" marker-end="url(#arrow)"/>
+<circle cx="600" cy="236" r="13" fill="#5cc8ff"/><text class="num" x="600" y="241" text-anchor="middle">2</text>
+<path class="line" d="M864 262H894" marker-end="url(#arrow)"/>
+<circle cx="880" cy="236" r="13" fill="#5cc8ff"/><text class="num" x="880" y="241" text-anchor="middle">3</text>
+<path class="line" d="M740 396V436H180V404" marker-end="url(#arrow)"/>
+<circle cx="460" cy="436" r="13" fill="#5cc8ff"/><text class="num" x="460" y="441" text-anchor="middle">4</text>
+<text class="b" x="460" y="474" text-anchor="middle">a code to type, and a square the phone reads to join</text>
+<text class="s" x="60" y="514">One press at the front desk. The controller's key is kept in the usher, and no screen shows it.</text>
+</svg>

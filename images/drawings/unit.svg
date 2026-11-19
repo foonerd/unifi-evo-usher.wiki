@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="t d">
+<title id="t">What is installed where on a unit</title>
+<desc id="d">The program, the face and the catalogue under /opt/evo; the configuration under /etc/evo; what the usher keeps under /var/lib/evo; the socket and the pairing code under /run/evo; the face on port 8443.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0e14"/><stop offset="1" stop-color="#0e1c2b"/></linearGradient>
+  <radialGradient id="glow" cx="0.85" cy="0.05" r="0.7"><stop offset="0" stop-color="#5cc8ff" stop-opacity="0.16"/><stop offset="1" stop-color="#5cc8ff" stop-opacity="0"/></radialGradient>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5cc8ff"/></marker>
+  <marker id="arrowq" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#aeb6c4"/></marker>
+  <symbol id="mark" viewBox="0 0 32 32"><path fill="#5cc8ff" d="M6 7h20a3 3 0 0 1 3 3v3a3 3 0 0 0 0 6v3a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3v-3a3 3 0 0 0 0-6v-3a3 3 0 0 1 3-3z"/><path fill="none" stroke="#06121c" stroke-width="1.9" stroke-linecap="round" d="M10.34 15.84a8 8 0 0 1 11.32 0M12.82 18.32a4.5 4.5 0 0 1 6.36 0"/><circle fill="#06121c" cx="16" cy="21.5" r="1.5"/></symbol>
+</defs>
+<style>
+  text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif; fill: #f2f2f5; }
+  .h1 { font-size: 34px; font-weight: 700; }
+  .h2 { font-size: 21px; font-weight: 700; }
+  .p { font-size: 16px; fill: #aeb6c4; }
+  .s { font-size: 14px; fill: #aeb6c4; }
+  .b { font-size: 16px; font-weight: 600; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 15px; fill: #f2f2f5; }
+  .tag { font-size: 12.5px; font-weight: 700; letter-spacing: 0.06em; }
+  .card { fill: #121821; stroke: #2a3444; stroke-width: 1.5; }
+  .line { stroke: #5cc8ff; stroke-width: 2.5; fill: none; }
+  .quiet { stroke: #aeb6c4; stroke-width: 2; fill: none; stroke-dasharray: 6 6; }
+  .num { font-size: 15px; font-weight: 700; fill: #06121c; }
+</style>
+<rect width="1200" height="800" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="800" rx="22" fill="url(#glow)"/>
+<text class="h1" x="56" y="74">What is where on a unit</text>
+<text class="p" x="56" y="104">A unit is a machine that runs the usher as a service.</text>
+<rect class="card" x="56" y="140" width="1088" height="66" rx="12"/>
+<rect x="56" y="140" width="6" height="66" rx="3" fill="#aeb6c4"/>
+<text class="mono" x="84" y="169">/opt/evo/bin/evo-usher-steward</text>
+<text class="tag" x="1120" y="168" text-anchor="end" fill="#aeb6c4">THE PACKAGE'S</text>
+<text class="p" x="84" y="194">The program.</text>
+<rect class="card" x="56" y="216" width="1088" height="66" rx="12"/>
+<rect x="56" y="216" width="6" height="66" rx="3" fill="#aeb6c4"/>
+<text class="mono" x="84" y="245">/opt/evo/ui/</text>
+<text class="tag" x="1120" y="244" text-anchor="end" fill="#aeb6c4">THE PACKAGE'S</text>
+<text class="p" x="84" y="270">The face: what the browser is served.</text>
+<rect class="card" x="56" y="292" width="1088" height="66" rx="12"/>
+<rect x="56" y="292" width="6" height="66" rx="3" fill="#aeb6c4"/>
+<text class="mono" x="84" y="321">/opt/evo/catalogue/default.toml</text>
+<text class="tag" x="1120" y="320" text-anchor="end" fill="#aeb6c4">THE PACKAGE'S</text>
+<text class="p" x="84" y="346">The usher's catalogue.</text>
+<rect class="card" x="56" y="368" width="1088" height="66" rx="12"/>
+<rect x="56" y="368" width="6" height="66" rx="3" fill="#aeb6c4"/>
+<text class="mono" x="84" y="397">evo.service</text>
+<text class="tag" x="1120" y="396" text-anchor="end" fill="#aeb6c4">THE PACKAGE'S</text>
+<text class="p" x="84" y="422">The service. It runs the program as the account evo.</text>
+<rect class="card" x="56" y="444" width="1088" height="66" rx="12"/>
+<rect x="56" y="444" width="6" height="66" rx="3" fill="#5cc8ff"/>
+<text class="mono" x="84" y="473">/etc/evo/evo.toml</text>
+<text class="tag" x="1120" y="472" text-anchor="end" fill="#5cc8ff">YOURS TO CHANGE</text>
+<text class="p" x="84" y="498">The configuration. Kept when a newer package comes.</text>
+<rect class="card" x="56" y="520" width="1088" height="92" rx="12"/>
+<rect x="56" y="520" width="6" height="92" rx="3" fill="#7ee0a1"/>
+<text class="mono" x="84" y="549">/var/lib/evo/</text>
+<text class="tag" x="1120" y="548" text-anchor="end" fill="#7ee0a1">WHAT IT KEEPS</text>
+<text class="p" x="84" y="574">What the usher keeps: the controller and its key, the voucher types,</text>
+<text class="p" x="84" y="598">the vouchers held, the record of hand-outs, the browsers paired, its own certificate authority.</text>
+<rect class="card" x="56" y="622" width="1088" height="66" rx="12"/>
+<rect x="56" y="622" width="6" height="66" rx="3" fill="#f5c16c"/>
+<text class="mono" x="84" y="651">/run/evo/pairing-code</text>
+<text class="tag" x="1120" y="650" text-anchor="end" fill="#f5c16c">WHILE IT RUNS</text>
+<text class="p" x="84" y="676">The pairing code, new at every start. Gone when the service stops.</text>
+<text class="b" x="56" y="726">The face is at https://&lt;the unit&gt;:8443/</text>
+<text class="s" x="56" y="752">The paths are the evo framework's own. What the usher keeps stays when the package is removed.</text>
+</svg>
