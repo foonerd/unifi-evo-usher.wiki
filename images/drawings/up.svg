@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="t d">
+<title id="t">Whether a unit in a container is up</title>
+<desc id="d">Docker runs the usher's own program in the container every ten seconds; the program asks the steward on its socket and the HTTPS listener on port 8443, and ends with 0 where both hold and with 1 and one line where one fails; docker compose up --wait, docker compose ps and the proxy of each example go by the answer.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0e14"/><stop offset="1" stop-color="#0e1c2b"/></linearGradient>
+  <radialGradient id="glow" cx="0.85" cy="0.05" r="0.7"><stop offset="0" stop-color="#5cc8ff" stop-opacity="0.16"/><stop offset="1" stop-color="#5cc8ff" stop-opacity="0"/></radialGradient>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5cc8ff"/></marker>
+  <marker id="arrowq" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#aeb6c4"/></marker>
+  <symbol id="mark" viewBox="0 0 32 32"><path fill="#5cc8ff" d="M6 7h20a3 3 0 0 1 3 3v3a3 3 0 0 0 0 6v3a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3v-3a3 3 0 0 0 0-6v-3a3 3 0 0 1 3-3z"/><path fill="none" stroke="#06121c" stroke-width="1.9" stroke-linecap="round" d="M10.34 15.84a8 8 0 0 1 11.32 0M12.82 18.32a4.5 4.5 0 0 1 6.36 0"/><circle fill="#06121c" cx="16" cy="21.5" r="1.5"/></symbol>
+</defs>
+<style>
+  text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif; fill: #f2f2f5; }
+  .h1 { font-size: 34px; font-weight: 700; }
+  .h2 { font-size: 21px; font-weight: 700; }
+  .p { font-size: 16px; fill: #aeb6c4; }
+  .s { font-size: 14px; fill: #aeb6c4; }
+  .b { font-size: 16px; font-weight: 600; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 15px; fill: #f2f2f5; }
+  .tag { font-size: 12.5px; font-weight: 700; letter-spacing: 0.06em; }
+  .card { fill: #121821; stroke: #2a3444; stroke-width: 1.5; }
+  .line { stroke: #5cc8ff; stroke-width: 2.5; fill: none; }
+  .quiet { stroke: #aeb6c4; stroke-width: 2; fill: none; stroke-dasharray: 6 6; }
+  .num { font-size: 15px; font-weight: 700; fill: #06121c; }
+</style>
+<rect width="1200" height="640" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="640" rx="22" fill="url(#glow)"/>
+<text class="h1" x="56" y="74">Whether the unit is up</text>
+<text class="p" x="56" y="104">In a container, Docker asks the usher's own program, and the program asks the unit.</text>
+<rect x="56" y="150" width="250" height="180" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
+<text class="h2" x="78" y="188">Docker</text>
+<text class="p" x="78" y="216">Runs the program in the</text>
+<text class="p" x="78" y="240">container every ten</text>
+<text class="p" x="78" y="264">seconds, and goes by</text>
+<text class="p" x="78" y="288">how it ends.</text>
+<path class="line" d="M306 240H414" marker-end="url(#arrow)"/>
+<text class="s" x="360" y="224" text-anchor="middle">runs</text>
+<rect x="420" y="150" width="330" height="180" rx="16" fill="#121821" stroke="#5cc8ff" stroke-width="2.5"/>
+<text class="mono" x="442" y="188">evo-usher-steward --healthy</text>
+<text class="p" x="442" y="220">The usher's own program: the</text>
+<text class="p" x="442" y="244">image has no other. It starts</text>
+<text class="p" x="442" y="268">nothing, signs in as nobody, and</text>
+<text class="p" x="442" y="292">waits a few seconds at most.</text>
+<path class="line" d="M750 191H868" marker-end="url(#arrow)"/>
+<text class="s" x="809" y="179" text-anchor="middle">asks</text>
+<path class="line" d="M750 289H868" marker-end="url(#arrow)"/>
+<text class="s" x="809" y="277" text-anchor="middle">asks</text>
+<rect class="card" x="874" y="150" width="270" height="82" rx="12"/>
+<text class="b" x="896" y="184">The steward, on its socket</text>
+<text class="p" x="896" y="210">One question, one answer.</text>
+<rect class="card" x="874" y="248" width="270" height="82" rx="12"/>
+<text class="b" x="896" y="282">The HTTPS listener, 8443</text>
+<text class="p" x="896" y="308">Takes a connection.</text>
+<rect class="card" x="56" y="366" width="536" height="84" rx="12"/>
+<rect x="56" y="366" width="6" height="84" rx="3" fill="#7ee0a1"/>
+<text class="tag" x="84" y="398" fill="#7ee0a1">IT ENDS WITH 0</text>
+<text class="p" x="84" y="426">Both hold. Docker calls the container healthy.</text>
+<rect class="card" x="608" y="366" width="536" height="84" rx="12"/>
+<rect x="608" y="366" width="6" height="84" rx="3" fill="#f5c16c"/>
+<text class="tag" x="636" y="398" fill="#f5c16c">IT ENDS WITH 1</text>
+<text class="p" x="636" y="426">One fails, and one line says which. Three in a row: unhealthy.</text>
+<rect x="56" y="478" width="1088" height="128" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
+<text class="tag" x="78" y="510" fill="#5cc8ff">WHO GOES BY THE ANSWER</text>
+<text class="mono" x="78" y="540">docker compose up --wait</text><text class="p" x="340" y="540">comes back once the unit is up</text>
+<text class="mono" x="78" y="566">docker compose ps</text><text class="p" x="340" y="566">shows the container as healthy</text>
+<text class="b" x="78" y="592">The proxy of an example</text><text class="p" x="340" y="592">is started only once the unit is up</text>
+</svg>

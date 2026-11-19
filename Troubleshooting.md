@@ -135,3 +135,13 @@ journalctl -u evo
 ```
 
 The first says whether the service runs; the second is everything it wrote. A service that does not start says why there.
+
+A unit in a container, from the folder its Compose file is in:
+
+```sh
+docker compose ps
+docker compose logs usher
+docker compose exec usher /opt/evo/bin/evo-usher-steward --healthy
+```
+
+The first says whether the container runs, and whether Docker calls it healthy; the second is everything the usher wrote. The third asks the usher's own program whether the unit is up: it says nothing where it is, and one line that names what fails where it is not. [[In-Docker]] says what is asked.

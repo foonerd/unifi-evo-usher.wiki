@@ -18,22 +18,25 @@ The usher serves HTTPS on port 8443 and nothing else: its pages, its API under `
 
 ## Start one
 
-Each example is a Compose file with the usher and the proxy, and the proxy's configuration beside it. From the guide (**proven**, for each of the four):
+Each example is a Compose file with the usher and the proxy, and the proxy's configuration beside it. From the guide (**proven**, for each of the four; started from an `.env`, **run by hand** with nginx):
 
 ```sh
 cd packaging/proxy/nginx        # or apache, caddy, traefik
-# beside the files site.crt and site.key:
-USHER_VERSION=<version> docker compose up -d usher
+# beside the files site.crt and site.key, and an .env that names the version:
+docker compose up -d --wait usher
 docker compose cp usher:/var/lib/evo/state/https/ca.crt ./unit-ca.crt
-USHER_VERSION=<version> docker compose up -d
+docker compose up -d
 ```
 
-The usher is started first because it makes its authority when it first starts, and the proxy is given that authority as the file `unit-ca.crt`. The authority stays the same for as long as the usher's volume does.
+The usher is started first because it makes its authority when it first starts, and the proxy is given that authority as the file `unit-ca.crt`. `--wait` comes back once the usher says it is up, and its authority is then there to take. The authority stays the same for as long as the usher's volume does.
 
-In every example the usher publishes no port: only the proxy reaches it. The usher itself is the unit of [[In-Docker]], unchanged; the proof holds the examples to that.
+The proxy of each example is started only once the usher says it is up, here and whenever the two are started together. What the usher is asked, and by whom, is on [[In-Docker]], under "Whether it is up".
+
+In every example the usher publishes no port: only the proxy reaches it. The usher itself is the unit of [[In-Docker]], line for line but for the port; the proof holds the examples to that.
 
 | What you give | Where it is named |
 | --- | --- |
+| The version to run | `USHER_VERSION`, in the `.env`. The `.env` is the one [[In-Docker]] describes, with the same model, [`packaging/docker/.env.example`](https://github.com/foonerd/unifi-evo-usher/blob/main/packaging/docker/.env.example). |
 | The name the site gives the usher | In the proxy's configuration, in the place of `usher.example.org`. |
 | The site's certificate and key | `./site.crt` and `./site.key`, or `SITE_CERT` and `SITE_KEY`. |
 | The usher's authority | `./unit-ca.crt`, or `USHER_AUTHORITY`. |
@@ -86,7 +89,7 @@ usher.example.org {
 
 ## What is proven of each
 
-For each of the four, as it stands in the repository, the proof starts the usher and the proxy and then, through the proxy and believing nothing but the site's certificate:
+For each of the four, as it stands in the repository, the proof starts the usher, waits until its container is called healthy, starts the proxy and then, through the proxy and believing nothing but the site's certificate:
 
 - loads the usher's pages;
 - asks without having signed in, and is refused;

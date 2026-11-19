@@ -1,6 +1,6 @@
 # Usher
 
-This wiki describes unifi-evo-usher 0.3.13, as it stands on the main branch of [the repository](https://github.com/foonerd/unifi-evo-usher). What changed and when is in the [changelog](https://github.com/foonerd/unifi-evo-usher/blob/main/CHANGELOG.md).
+This wiki describes unifi-evo-usher 0.3.14, as it stands on the main branch of [the repository](https://github.com/foonerd/unifi-evo-usher). What changed and when is in the [changelog](https://github.com/foonerd/unifi-evo-usher/blob/main/CHANGELOG.md).
 
 The usher hands a guest a Wi-Fi voucher where the guest stands. A hotel's reception, an office's front desk or a venue's information point presses one button; the usher gets a voucher from the site's UniFi controller, shows the code, and shows a square the guest's phone reads to join the network. The controller's key stays in the usher. Nobody at the desk logs in to the controller, and nobody has to know how a voucher is made.
 
@@ -50,4 +50,4 @@ The usher has six pages, and each has a page here.
 - Answers only who has signed in. Anyone else gets the form to sign in and nothing else, on the unit's own network as from outside it.
 - Runs at one of two levels of security, the administrator's choice: the ordinary one, or an extended one that asks more.
 - Installs as a service from a Debian package or an RPM, for 64-bit Intel and ARM machines.
-- Runs in a container with the least privilege, alone or behind nginx, Apache httpd, Caddy or Traefik holding the site's certificate, from files the repository proves on every push.
+- Runs in a container with the least privilege, alone or behind nginx, Apache httpd, Caddy or Traefik holding the site's certificate, from files the repository proves on every push. A site's values stand in one file, and the usher's own program tells Docker whether the unit is up.
