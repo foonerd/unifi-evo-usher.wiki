@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-labelledby="t d">
+<title id="t">Behind a proxy</title>
+<desc id="d">A browser speaks HTTPS to the proxy under the site's certificate; the proxy speaks HTTPS to the usher on port 8443 and believes it by the usher's own authority, under the name localhost; the WebSocket goes the same way; the usher alone asks the UniFi controller, with the key.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0e14"/><stop offset="1" stop-color="#0e1c2b"/></linearGradient>
+  <radialGradient id="glow" cx="0.85" cy="0.05" r="0.7"><stop offset="0" stop-color="#5cc8ff" stop-opacity="0.16"/><stop offset="1" stop-color="#5cc8ff" stop-opacity="0"/></radialGradient>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5cc8ff"/></marker>
+  <marker id="arrowq" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#aeb6c4"/></marker>
+  <marker id="arrowok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7ddc9a"/></marker>
+  <marker id="arrowno" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ff9d94"/></marker>
+  <symbol id="mark" viewBox="0 0 32 32"><path fill="#5cc8ff" d="M6 7h20a3 3 0 0 1 3 3v3a3 3 0 0 0 0 6v3a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3v-3a3 3 0 0 0 0-6v-3a3 3 0 0 1 3-3z"/><path fill="none" stroke="#06121c" stroke-width="1.9" stroke-linecap="round" d="M10.34 15.84a8 8 0 0 1 11.32 0M12.82 18.32a4.5 4.5 0 0 1 6.36 0"/><circle fill="#06121c" cx="16" cy="21.5" r="1.5"/></symbol>
+</defs>
+<style>
+  text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif; fill: #f2f2f5; }
+  .h1 { font-size: 34px; font-weight: 700; }
+  .h2 { font-size: 21px; font-weight: 700; }
+  .p { font-size: 16px; fill: #aeb6c4; }
+  .s { font-size: 14px; fill: #aeb6c4; }
+  .b { font-size: 16px; font-weight: 600; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 15px; fill: #f2f2f5; }
+  .tag { font-size: 12.5px; font-weight: 700; letter-spacing: 0.06em; }
+  .line { stroke: #5cc8ff; stroke-width: 2.5; fill: none; }
+  .quiet { stroke: #aeb6c4; stroke-width: 2; fill: none; stroke-dasharray: 6 6; }
+  .ok { stroke: #7ddc9a; stroke-width: 2.5; fill: none; }
+  .no { stroke: #ff9d94; stroke-width: 2.5; fill: none; }
+  .oktext { fill: #7ddc9a; font-size: 16px; font-weight: 700; }
+  .notext { fill: #ff9d94; font-size: 16px; font-weight: 700; }
+</style>
+<rect width="1200" height="620" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="620" rx="22" fill="url(#glow)"/>
+<text class="h1" x="56" y="74">Behind a proxy</text>
+<text class="p" x="56" y="104">The proxy shows the browser the site's certificate, and believes the usher by the usher's own.</text>
+<rect x="56" y="150" width="230" height="180" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
+<text class="h2" x="78" y="188">A browser</text>
+<text class="p" x="78" y="216">Reaches the usher by</text>
+<text class="p" x="78" y="240">the name the site</text>
+<text class="p" x="78" y="264">gives it.</text>
+<rect x="420" y="150" width="300" height="180" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
+<text class="h2" x="442" y="188">The proxy</text>
+<text class="p" x="442" y="216">nginx, Apache httpd, Caddy or</text>
+<text class="p" x="442" y="240">Traefik. Holds the site's</text>
+<text class="p" x="442" y="264">certificate, and the usher's</text>
+<text class="p" x="442" y="288">authority to believe it by.</text>
+<rect x="874" y="150" width="270" height="180" rx="16" fill="#121821" stroke="#5cc8ff" stroke-width="2.5"/>
+<text class="h2" x="896" y="188">The usher</text>
+<text class="p" x="896" y="216">A certificate of its own</text>
+<text class="p" x="896" y="240">authority, under the name</text>
+<text class="p" x="896" y="264">localhost. It publishes</text>
+<text class="p" x="896" y="288">no port of its own.</text>
+<use href="#mark" x="1080" y="162" width="44" height="44"/>
+<path class="line" d="M286 225H414" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text class="s" x="353" y="198" text-anchor="middle">HTTPS, 443</text>
+<text class="s" x="353" y="250" text-anchor="middle">the site's</text>
+<text class="s" x="353" y="268" text-anchor="middle">certificate</text>
+<path class="line" d="M720 225H868" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text class="s" x="797" y="198" text-anchor="middle">HTTPS, 8443</text>
+<text class="s" x="797" y="250" text-anchor="middle">the usher's own</text>
+<text class="s" x="797" y="268" text-anchor="middle">authority</text>
+<path class="quiet" d="M171 330V384H1009V336" marker-end="url(#arrowq)" marker-start="url(#arrowq)"/>
+<circle cx="570" cy="384" r="6" fill="#aeb6c4"/>
+<text class="s" x="190" y="410">The line a page hears on, a WebSocket at /api/v1/ws, goes the same way: the proxy passes it on.</text>
+<rect x="56" y="446" width="720" height="130" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
+<text class="tag" x="78" y="478" fill="#5cc8ff">WHAT THE PROXY IS GIVEN</text>
+<text class="mono" x="78" y="508">site.crt, site.key</text><text class="p" x="262" y="508">the site's certificate and its key</text>
+<text class="mono" x="78" y="536">unit-ca.crt</text><text class="p" x="262" y="536">the usher's authority, taken from the usher once it has started</text>
+<text class="s" x="78" y="562">Given another authority than the usher's, the proxy passes nothing on.</text>
+<rect x="874" y="446" width="270" height="130" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
+<text class="h2" x="896" y="484">The UniFi controller</text>
+<text class="p" x="896" y="512">Asked by the usher alone,</text>
+<text class="p" x="896" y="536">with the key it keeps.</text>
+<path class="line" d="M1080 330V440" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text class="s" x="1094" y="392">HTTPS,</text>
+<text class="s" x="1094" y="410">with the key</text>
+</svg>

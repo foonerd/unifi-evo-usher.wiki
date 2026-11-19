@@ -9,6 +9,8 @@ The right end of the bar says how the page stands with the usher.
 | Message | What it means |
 | --- | --- |
 | Joined to the steward. | The page hears the usher. What one browser changes, the others see at once. |
+| Asking the steward. | The page has just opened and has not been answered yet. |
+| Not paired. | The pairing dialog was left with **Not now**. Press **Pair this browser** on the page. |
 | The steward does not answer. Trying again. | The line to the unit dropped. The page takes it up again by itself; nothing needs to be done while the unit is running. |
 | The steward does not answer. | The unit was not reached at all: it is off, the service is stopped (`systemctl status evo` on the unit), or the network is in the way. |
 | The steward has nothing stocked that has a face. | The usher runs, and has nothing to show. On a unit installed from a package this is not seen; it means the usher's own parts were not started with it. |
@@ -21,7 +23,9 @@ The right end of the bar says how the page stands with the usher.
 | --- | --- |
 | No code is typed. Nothing was sent. | Type the pairing code. |
 | The steward takes no such code. A code is spent by its first use, right or wrong; the unit takes it again when it is next started. | The code was wrong or was used before. On the unit: `sudo systemctl restart evo`, then `sudo cat /run/evo/pairing-code` for the new one. |
-| The browser warns about the certificate | The usher's certificate is signed by an authority of its own. See [[Pairing-a-browser]]. |
+| This browser is not paired with the unit. The steward answers a paired browser only. | The pairing dialog was left without pairing. Press **Pair this browser** and type the code. |
+| a bearer is asked for: pair this browser with the unit's pairing code | Shown under a pane: the page asked the usher for something without a pass the usher takes, and the dialog was left with **Not now**. Pair the browser. |
+| The browser warns about the certificate | The usher's certificate is signed by an authority of its own and names the unit `localhost`. See [[Pairing-a-browser]] and [[Certificates]]. |
 | The dialog comes back in a browser that was paired | The usher no longer knows the browser: for example the browser's stored data for the unit was cleared, or `/var/lib/evo` was removed on the unit. Pair again. |
 
 ## The controller

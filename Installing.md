@@ -9,7 +9,7 @@ A unit is a machine that runs the usher as a service. A package makes a machine 
 | Debian, Ubuntu, Raspberry Pi OS, on `amd64` or `arm64` | `evo-usher-steward_<version>_<arch>.deb` | `sudo apt install ./evo-usher-steward_<version>_<arch>.deb` |
 | Fedora, RHEL, AlmaLinux, Rocky Linux, on `x86_64` or `aarch64` | `evo-usher-steward-<version>-1.<machine>.rpm` | `sudo dnf install ./evo-usher-steward-<version>-1.<machine>.rpm` |
 
-Both are the same unit: the same files in the same places.
+Both are the same unit: the same files in the same places. The same unit also runs in a container: [[In-Docker]].
 
 A release of the repository carries the packages, with `SHA256SUMS` and its signature beside them; the repository's README says how to check them ("Checking a release"). From a checkout they are built with `scripts/build.sh <arch>` and `scripts/package.sh <arch>`, as the README's "Building" describes.
 
@@ -19,7 +19,7 @@ Installing does three things, and a browser can be opened straight after:
 2. It makes the account `evo`, which the usher runs as.
 3. It starts the service, `evo.service`, and sets it to start with the machine.
 
-The usher's pages are then at `https://<the unit>:8443/`, on every address of the machine. The next step is [[Pairing-a-browser]].
+The usher's pages are then at `https://<the unit>:8443/`, on every address of the machine. The next step is [[Pairing-a-browser]]. Before a unit goes on a site's network, read [[The-least-to-set]].
 
 ## What is where
 
@@ -70,4 +70,4 @@ What is removed with `/var/lib/evo` is gone for good. The vouchers themselves ar
 
 ## How this is proven
 
-Every push to the repository installs both packages on machines made for it, on both architectures, and proves the unit as installed: started by the system, the pages served, a caller who presents nothing refused, a browser paired with the code the unit made, voucher types defined and still there after a restart, a clean stop, and what removing leaves. The script is `scripts/prove-unit.sh` in the repository.
+Every push to the repository installs both packages on machines made for it, on both architectures, and proves the unit as installed: started by the system, the pages served, a caller who presents nothing refused and no pass made for one, a browser paired with the code the unit made, voucher types defined and still there after a restart, a clean stop, and what removing leaves. The script is `scripts/prove-unit.sh` in the repository.

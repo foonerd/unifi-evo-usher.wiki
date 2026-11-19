@@ -21,7 +21,7 @@ sequenceDiagram
     B->>U: Every request from now on, with the pass
 ```
 
-1. Open `https://<the unit>:8443/`. The dialog asks for the pairing code.
+1. Open `https://<the unit>:8443/`. The dialog asks for the pairing code at once: a browser that is not paired is shown nothing else of the usher.
 2. Read the code on the unit:
 
    ```sh
@@ -31,7 +31,7 @@ sequenceDiagram
    It is twelve characters, digits and the letters a to f. Only root and the usher's own account can read the file.
 3. Type it and press **Pair**. The dialog closes, and the usher's pages are in front of you.
 
-The browser keeps the pass it was given, so it is asked only once. Another browser, or the same one after its stored data for the unit was cleared, pairs again.
+The browser keeps the pass it was given and presents it with every request. Where the usher no longer takes the pass, the dialog comes back and the browser is paired again; so does another browser, or the same one after its stored data for the unit was cleared.
 
 ## One code, one browser, once
 
@@ -55,12 +55,14 @@ A code that was seen or used is good for nothing after the next start.
 | The steward takes no such code. A code is spent by its first use, right or wrong; the unit takes it again when it is next started. | The code was wrong, or was used before. Start the service again and read the new code. |
 | The steward does not answer. | The unit is not reached: it is off, the service is stopped, or the network is in the way. |
 
-**Not now** closes the dialog without pairing. The panes then say that the usher refused them, and the dialog comes back the next time a page asks the usher for something.
+**Not now** closes the dialog without pairing. The page then says "This browser is not paired with the unit. The steward answers a paired browser only.", and the top of the page says "Not paired." Nothing of the usher is shown. **Pair this browser** brings the dialog back.
 
 ## The certificate warning
 
-The usher speaks HTTPS with a certificate signed by an authority of its own, made when the unit first starts. A browser that has never seen that authority warns. On a unit the authority is the file `/var/lib/evo/state/https/ca.crt`; once it is installed in the browser, or in the machines' store of trusted authorities, the warning is gone.
+The usher speaks HTTPS with a certificate signed by an authority of its own, made when the unit first starts. On a unit the authority is the file `/var/lib/evo/state/https/ca.crt`. The certificate names the unit `localhost` and `127.0.0.1` and nothing else, so a browser that reaches the unit by any other name warns, also with the authority installed.
+
+A site that wants no warning puts a proxy with the site's own certificate in front of the unit. [[Behind-a-proxy]] has a proven example for each of four proxies, and [[Certificates]] says which certificates the usher can be given.
 
 ## Where pairing stands in the whole
 
-Pairing is the only way in. What a browser that was never paired gets, from the same network or from outside, is on [[Who-may-ask]].
+Pairing is the one way in, for everything. What a caller that was never paired gets, from the unit's own network or from outside, is on [[Who-may-ask]]: the usher's pages, the pairing itself, and nothing else.
