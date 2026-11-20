@@ -1,47 +1,64 @@
 # Languages
 
-The usher speaks English and German. Which of them a page speaks is settled for each browser, as the page is opened, and anyone at a screen can pick the other.
+The usher speaks eleven languages, and whoever stands at a screen chooses one before anything else.
 
-<p align="center"><img src="images/language-german.png" width="900" alt="The page of the voucher types in German: the menu, the list, what the page refused, and the list of languages in the bar set to Deutsch"></p>
+| Language | Tag | Language | Tag |
+| --- | --- | --- | --- |
+| English | `en` | Dutch | `nl` |
+| German | `de` | Polish | `pl` |
+| Spanish | `es` | Portuguese, of Portugal | `pt` |
+| French | `fr` | Russian | `ru` |
+| Italian | `it` | Chinese, in simplified characters | `zh` |
+| Japanese | `ja` | | |
 
-## Which language a page speaks
+On the screen each language stands under the name it calls itself, in its own letters.
 
-<p align="center"><img src="images/which-language.png" width="900" alt="Four things are asked in turn: what the person picked on this browser, the browser's own language where the site follows browsers, the site's language, and English. The first that names a language the usher speaks decides"></p>
+<p align="center"><img src="images/language-polish.png" width="900" alt="The counter in Polish: the menu, the voucher types and the list of languages in the bar set to Polski"></p>
 
-Four things are asked in turn, and the first that names a language the usher speaks decides:
+## Choosing a language before anything else
+
+The list of the languages stands at the top of the form a person signs in by, before the name and the password or the PIN, and at the top of the form a new unit is set up by. Nobody has to sign in, or type anything, in a language they do not read:
+
+<p align="center"><img src="images/language-form-japanese.png" width="760" alt="The form to sign in, in Japanese, with the list of languages at its top, before the fields"></p>
+
+Once signed in, the same list is at the right end of the bar on every page. Pick a language and the page opens anew in it.
+
+<p align="center"><img src="images/language-japanese.png" width="900" alt="The counter in Japanese"></p>
+
+## Which language a screen starts in
+
+<p align="center"><img src="images/which-language.png" width="900" alt="Asked in turn as a page is opened: the language last picked on this screen; the browser's own, only where the box is ticked; the site's; and English. A new unit has the box unticked, so a screen nobody has picked a language on starts in the site's, which is English until it is set."></p>
 
 | | What | Set where |
 | --- | --- | --- |
-| 1 | What a person picked on that browser. | The list of languages in the bar, or under the form to sign in. |
-| 2 | The browser's own language: the first of the languages it names that the usher speaks. A browser set to German of Austria is spoken to in German. | The browser's own settings. Used while the site follows browsers. |
-| 3 | The site's language. | The page **Site**, or `USHER_LANGUAGE` where the unit is started. |
-| 4 | English. | |
+| 1 | The language last picked on that screen. It is kept in that browser, for you and for whoever uses the screen after you, through signing out, until another is picked. | The list of languages on the form or in the bar. |
+| 2 | The site's language. It is English, unless an administrator set another. | The page **Site**, or `USHER_LANGUAGE` where the unit is started. |
 
-## Picking a language on a screen
-
-The bar has a list of the languages, each under its own name. Pick one and the page opens anew in it. What you pick is kept in that browser, for you and for whoever uses that browser after you, until another is picked; signing out does not change it.
-
-The same list stands under the form a person signs in by, and under the form a new unit is set up by, so nobody has to sign in in a language they do not read:
-
-<p align="center"><img src="images/language-sign-in.png" width="760" alt="The form to sign in, in German, with the list of languages under it"></p>
+So a screen nobody has picked a language on speaks English.
 
 ## The site's language
 
-An administrator sets it on the page **Site**: the field **Language**, and under it the box **Use each browser's own language where the usher speaks it**. [[The-site]] shows the page.
+An administrator sets it on the page **Site**, in the field **Language**. [[The-site]] shows the page. It is the language of every screen on which nobody has picked one.
 
 | You want | Set |
 | --- | --- |
-| Each desk in the language of its own browser | Leave the box ticked. The site's language is then what a browser of any other language is spoken to in. |
-| Every screen in one language | Choose the language and untick the box. |
-| A unit that speaks German from its first start | `USHER_LANGUAGE=de` where the unit is started: [[In-Docker]], or a line of the service's drop-in for a unit from a package, as [[The-site]] has it. |
+| New screens to start in English | Nothing. This is how a unit starts. |
+| New screens to start in another language | Choose it in **Language** and press **Save**; or give the unit `USHER_LANGUAGE=pl` where it is started: [[In-Docker]], or a line of the service's drop-in for a unit from a package, as [[The-site]] has it. |
+| Each desk to start in the language of its own browser | Tick **Use each browser's own language where the usher speaks it**. A browser set to German of Austria then starts in German, and one whose language the usher does not speak starts in the site's. The box is not ticked unless you tick it. |
 
 The site's language is told to anyone who can reach the unit, signed in or not: the form to sign in has to know it.
 
 ## What is said in the language
 
 - Every text of the pages, the forms and the menu.
-- What the usher refuses: "Der Name oder das Passwort ist falsch." Where a refusal carries a detail of the controller's or of the network, the detail follows in brackets, in the usher's own English words, so that it can be looked up on [[Troubleshooting]] or passed on as it is.
+- What the usher refuses. Where a refusal carries a detail of the controller's or of the network, the detail follows in brackets, in the usher's own English words, so that it can be looked up on [[Troubleshooting]] or passed on as it is.
+
+<p align="center"><img src="images/language-german.png" width="900" alt="The page of the voucher types in German, with what the page refused said in German under the list"></p>
+
 - Numbers and times, as the language writes them: "7,2 Mbit/s" in German. A browser set to a country's variant of the language reads them that country's way, so a British browser reads a date the British way.
+- Counts, in the forms the language has for them: Polish and Russian say one day, two days and five days three different ways, and the usher does.
+
+<p align="center"><img src="images/language-russian.png" width="900" alt="The counter in Russian"></p>
 
 What is yours stays as you wrote it: the site's name, the names of the voucher types, the names of people, the controller's own names for its sites and networks.
 
@@ -55,10 +72,13 @@ A text a language has no words for yet is said in English, so nothing is ever le
 
 | What is seen | Why, and what to do |
 | --- | --- |
-| A page in the wrong language | Someone picked it on that browser. Pick yours in the bar. |
-| The site was set to one language, and a screen speaks another | The box on the page Site is ticked, and that browser has the other language as its own; or someone picked it there. Untick the box for one language on every screen. |
+| A page in a language you do not read | Someone picked it on that screen. The list of languages is at the top of the form to sign in and at the right end of the bar; each language stands there under its own name. |
+| A new screen starts in English, and the site is of another language | The site's language was not set. Set it on the page **Site**. |
+| The site was set to one language, and a screen speaks another | Someone picked the other there; or the box on the page Site is ticked, and that browser has the other language as its own. |
 | The Compose file says one language, the pages another | A language was saved on the page Site since. What is saved there stands; change it on the page. |
 | Part of a message is in English | What stands in brackets is the usher's own detail or the controller's own words. [[Troubleshooting]] lists them. |
+| A unit that ran 0.3.17 still starts screens in the browser's language | The page Site was saved under 0.3.17, when the box was ticked from the start. Untick it. |
+| Letters show as empty boxes | The machine the browser runs on has no font for that language. Install one there; the usher sends text, not letters' shapes. |
 
 ## Another language
 

@@ -148,7 +148,7 @@ The rest are on [[The-site]].
 | What is seen | What to do |
 | --- | --- |
 | A page in a language you did not expect | Pick yours in the list of languages in the bar. What is picked is kept in that browser. |
-| Every screen should speak one language, and some speak another | On the page **Site**, set the language and untick **Use each browser's own language where the usher speaks it**. A person who picks another in the bar still gets it. |
+| Every screen should start in one language, and some start in another | On the page **Site**, set the language, and see that **Use each browser's own language where the usher speaks it** is not ticked. A screen on which someone picked another keeps that one until another is picked there. |
 | The language is not what the Compose file says | It was saved on the page Site since, and what is saved there stands. Change it on the page. |
 | Part of a message is in English on a page that is not | What stands in brackets is the usher's own detail, or the controller's own words, and is in English. A text a language has no words for yet is said in English too. |
 

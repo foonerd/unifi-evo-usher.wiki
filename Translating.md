@@ -10,7 +10,7 @@ In the repository, under [`ui/org.evoframework.usher.shell/lang/`](https://githu
 
 | File | What it is |
 | --- | --- |
-| `languages.json` | The languages the usher speaks: for each its tag, as `en` or `de`, and what the language calls itself, as `English` or `Deutsch`. |
+| `languages.json` | The languages the usher speaks: for each its tag, as `en` or `de`, and what the language calls itself, as `English` or `Deutsch`. Eleven come with the usher: [[Languages]] lists them. |
 | `en.json` | The texts in English. Every other language says what this file says. |
 | `de.json` | The texts in German. |
 
@@ -38,7 +38,7 @@ A translation keeps every such name as it is written, and puts it where its lang
 "people.remove_named": "{name} entfernen",
 ```
 
-Where the words depend on a count, the text has the words for each count the language tells apart: `one` and `other` in English and German, and `zero`, `two`, `few` and `many` where a language has them. `other` is always there.
+Where the words depend on a count, the text has the words for each count the language tells apart: `one` and `other` in English and German, `one`, `few`, `many` and `other` in Polish and Russian, `other` alone in Japanese and Chinese, and `zero` and `two` where a language has them. `other` is always there.
 
 ```json
 "vouchers.lasts_days": { "one": "{count} day", "other": "{count} days" },
@@ -66,6 +66,6 @@ What the usher refuses has a text too, under `refusal.` and the code of the refu
 - a script or a page asks for a key that is in no file, or a text is asked for by nothing;
 - a text for a person is written into a script instead of the files.
 
-And in a browser: a language that was picked stays after the page is loaded again, a browser is spoken to in its own language, a site that follows no browser is spoken to in the site's, a refusal is said in the language, and a text a language lacks is said in English.
+And in a browser: a language that was picked stays after the page is loaded again, every language the usher lists is picked on the form to sign in and in the bar and is spoken, a screen nobody has picked one on is spoken to in the site's whatever its browser's own, a browser is spoken to in its own where the site says so, a refusal is said in the language, and a text a language lacks is said in English.
 
 [[Languages]] says which language a page speaks.

@@ -23,11 +23,11 @@
 <rect width="1200" height="600" rx="22" fill="url(#bg)"/>
 <rect width="1200" height="600" rx="22" fill="url(#glow)"/>
 <text class="h1" x="56" y="74">Which language a screen speaks</text>
-<text class="p" x="56" y="104">Asked in this order as a page is opened. The first that names a language the usher speaks decides.</text>
+<text class="p" x="56" y="104">Asked in this order as a page is opened. The first that names a language the usher speaks decides. Anyone picks another at any time.</text>
 
 <rect x="56" y="150" width="250" height="230" rx="16" fill="#121821" stroke="#5cc8ff" stroke-width="2.5"/>
 <text class="n" x="78" y="196">1</text>
-<text class="h2" x="78" y="232">Picked here</text>
+<text class="h2" x="78" y="232">Last picked here</text>
 <text class="p" x="78" y="262">What a person chose</text>
 <text class="p" x="78" y="286">in the list of languages</text>
 <text class="p" x="78" y="310">on this browser.</text>
@@ -39,7 +39,7 @@
 <text class="p" x="358" y="262">The first of the browser's</text>
 <text class="p" x="358" y="286">languages the usher</text>
 <text class="p" x="358" y="310">speaks: de for de-AT.</text>
-<text class="s" x="358" y="350">Only where the site says so.</text>
+<text class="s" x="358" y="350">Only where the box is ticked.</text>
 
 <rect x="616" y="150" width="250" height="230" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
 <text class="n" x="638" y="196">3</text>
@@ -69,5 +69,5 @@
 <text class="s" x="78" y="508">every text, every refusal; numbers and times as the language writes them; a text it has no words for yet, in English</text>
 <text class="oktext" x="1124" y="486" text-anchor="end">spoken</text>
 
-<text class="b" x="56" y="566">One language for every screen: set the site's, and untick "Use each browser's own language where the usher speaks it".</text>
+<text class="b" x="56" y="566">A new unit has the box unticked: a screen nobody has picked a language on starts in the site's, which is English until it is set.</text>
 </svg>

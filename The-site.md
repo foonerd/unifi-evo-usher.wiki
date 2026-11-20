@@ -40,14 +40,14 @@ Choose it in **Language** and press **Save**. The list is of the languages the u
 
 <p align="center"><img src="images/language-site.png" width="900" alt="The page Site with the field Language, set to Deutsch, and under it the box Use each browser's own language where the usher speaks it, ticked"></p>
 
-Under the list is a box, **Use each browser's own language where the usher speaks it**, ticked on a new unit.
+Under the list is a box, **Use each browser's own language where the usher speaks it**. It is not ticked on a new unit: a screen nobody has picked a language on speaks the site's.
 
 | The box | What a page speaks |
 | --- | --- |
-| Ticked | The browser's own language where the usher speaks it, and the site's language where it does not. A guests' desk with a German browser is spoken to in German, the one beside it in English. |
-| Not ticked | The site's language, on every browser. |
+| Not ticked, as a unit starts | The site's language, on every screen nobody has picked another on. |
+| Ticked | The browser's own language where the usher speaks it, and the site's language where it does not. A guests' desk with a German browser starts in German, the one beside it in English. |
 
-Either way, a person who picks a language in the bar gets that one on that browser. A page whose language changes by what was saved opens anew in it at once. [[Languages]] has the whole of it.
+Either way, a person who picks a language, at the top of the form to sign in or in the bar, gets that one on that screen, and it is the one the screen starts in from then on. A page whose language changes by what was saved opens anew in it at once. [[Languages]] has the whole of it.
 
 ## The logo
 

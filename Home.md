@@ -1,6 +1,6 @@
 # Usher
 
-This wiki describes unifi-evo-usher 0.3.17, as it stands on the main branch of [the repository](https://github.com/foonerd/unifi-evo-usher). What changed and when is in the [changelog](https://github.com/foonerd/unifi-evo-usher/blob/main/CHANGELOG.md).
+This wiki describes unifi-evo-usher 0.3.18, as it stands on the main branch of [the repository](https://github.com/foonerd/unifi-evo-usher). What changed and when is in the [changelog](https://github.com/foonerd/unifi-evo-usher/blob/main/CHANGELOG.md).
 
 The usher hands a guest a Wi-Fi voucher where the guest stands. A hotel's reception, an office's front desk or a venue's information point presses one button; the usher gets a voucher from the site's UniFi controller, shows the code, and shows a square the guest's phone reads to join the network. The controller's key stays in the usher. Nobody at the desk logs in to the controller, and nobody has to know how a voucher is made.
 
@@ -48,7 +48,7 @@ The usher has seven pages, and each has a page here.
 - Keeps vouchers that were set aside ahead on the unit and hands those out first, also while the controller cannot be reached.
 - Writes every hand-out down: which voucher, of which type, when.
 - Wears a site's own name and logo, in the bar, on the form people sign in by and above the guest's voucher, and shows every time in the time zone the site keeps. An administrator sets them on one page; a unit in a container can be given the name and the time zone from its first start.
-- Speaks English and German: to each browser in its own language, or to all in the site's, as the administrator says, and in whichever a person picks on a screen. What it refuses, it says in that language too. [[Translating]] says how a language is added.
+- Speaks eleven languages. Whoever stands at a screen picks one before anything else, on the form to sign in or in the bar; a screen starts in the language last picked on it, and in English, or the site's own, where none was. What it refuses, it says in that language too. [[Translating]] says how a language is added.
 - Lets people in by a name and a password they can remember, which a password manager can keep. Whoever opens a new unit first sets it up; an administrator adds the others, each under their own name.
 - Answers only who has signed in. Anyone else gets the form to sign in and nothing else, on the unit's own network as from outside it.
 - Runs at one of two levels of security, the administrator's choice: the ordinary one, or an extended one that asks more.
