@@ -1,6 +1,6 @@
 # Usher
 
-This wiki describes unifi-evo-usher 0.3.18, as it stands on the main branch of [the repository](https://github.com/foonerd/unifi-evo-usher). What changed and when is in the [changelog](https://github.com/foonerd/unifi-evo-usher/blob/main/CHANGELOG.md).
+This wiki describes unifi-evo-usher 0.3.19, as it stands on the main branch of [the repository](https://github.com/foonerd/unifi-evo-usher). What changed and when is in the [changelog](https://github.com/foonerd/unifi-evo-usher/blob/main/CHANGELOG.md).
 
 The usher hands a guest a Wi-Fi voucher where the guest stands. A hotel's reception, an office's front desk or a venue's information point presses one button; the usher gets a voucher from the site's UniFi controller, shows the code, and shows a square the guest's phone reads to join the network. The controller's key stays in the usher. Nobody at the desk logs in to the controller, and nobody has to know how a voucher is made.
 
@@ -18,9 +18,9 @@ It is one program on a small machine of its own, a Raspberry Pi or any Linux mac
 
 | You | Read |
 | --- | --- |
-| hand vouchers to guests | [[The-counter]]: one press, what the screen then shows, and what to tell the guest. |
+| hand vouchers to guests | [[The-counter]]: one press, what the screen then shows, and what to tell the guest. [[The-front-desk]] for signing in with a PIN, and what a person at the front desk has. |
 | set one up | [[Quick-Start]]: from nothing to the first voucher on the screen. Then [[Installing]] for what a unit is made of, and [[Setting-up]] for the first time it is opened. |
-| look after one | [[Voucher-types]], [[Vouchers]], [[The-site]] for its name, logo, time zone and language, [[Languages]] for which language a page speaks, [[People]] for who can sign in, [[A-forgotten-password]] and, when something says no, [[Troubleshooting]]. |
+| look after one | [[Voucher-types]], [[Vouchers]], [[The-site]] for its name, logo, time zone and language, [[Languages]] for which language a page speaks, [[People]] for who can sign in, [[The-front-desk]] for the people who only hand vouchers out, [[A-forgotten-password]] and, when something says no, [[Troubleshooting]]. |
 | plan a site | [[How-it-works]] and [[Who-may-ask]]: what talks to what, what is kept where, and who is let in. [[The-two-levels]] for how strict a unit is. Then [[In-Docker]], [[Behind-a-proxy]], [[Certificates]], [[On-a-Synology]] and [[The-least-to-set]] for putting it on the site's network. |
 
 ## The pages of the usher
@@ -37,7 +37,7 @@ The usher has seven pages, and each has a page here.
 | [[The-counter]] | Counter | Handing a guest a voucher. |
 | [[Vouchers]] | Vouchers | Every voucher the controller has, and the ones this unit keeps ready. |
 | [[The-site]] | Site | What the place is called, its logo, the time zone it keeps and the language it speaks. |
-| [[People]] | People | Who can sign in: adding a person, a new password, removing one. |
+| [[People]] | People | Who can sign in, and as what: adding an administrator or a person for the front desk, a new password or PIN, removing one. |
 
 ## What it does today
 
@@ -46,10 +46,11 @@ The usher has seven pages, and each has a page here.
 - Hands out a voucher at one press, and shows it large, alone on the screen, for the guest.
 - Shows the square a phone joins the network from, where the network is joined without a passphrase.
 - Keeps vouchers that were set aside ahead on the unit and hands those out first, also while the controller cannot be reached.
-- Writes every hand-out down: which voucher, of which type, when.
+- Writes every hand-out down: which voucher, of which type, when, and who handed it out.
 - Wears a site's own name and logo, in the bar, on the form people sign in by and above the guest's voucher, and shows every time in the time zone the site keeps. An administrator sets them on one page; a unit in a container can be given the name and the time zone from its first start.
 - Speaks eleven languages. Whoever stands at a screen picks one before anything else, on the form to sign in or in the bar; a screen starts in the language last picked on it, and in English, or the site's own, where none was. What it refuses, it says in that language too. [[Translating]] says how a language is added.
 - Lets people in by a name and a password they can remember, which a password manager can keep. Whoever opens a new unit first sets it up; an administrator adds the others, each under their own name.
+- Tells an administrator, who can do everything, from a person at the front desk, who has the counter and nothing else and signs in with a PIN the usher makes. What the front desk may not do is refused by the usher, not merely hidden.
 - Answers only who has signed in. Anyone else gets the form to sign in and nothing else, on the unit's own network as from outside it.
 - Runs at one of two levels of security, the administrator's choice: the ordinary one, or an extended one that asks more.
 - Installs as a service from a Debian package or an RPM, for 64-bit Intel and ARM machines.

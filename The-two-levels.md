@@ -6,10 +6,11 @@ How strict an usher is, is its administrator's choice. There are two levels. A u
 | --- | --- | --- |
 | Setting the unit up | A name and a password | A name, a password, and the unit's code |
 | A password | 12 characters or more | 16 characters or more |
+| A PIN, for a person at the front desk | Six digits | Eight digits |
 | Signed in for | Twelve hours | Eight hours |
 | Kept signed in on a device | Thirty days, where the box is ticked | Never: the box is not offered |
 
-Everything else is the same at both: signing in is the one way in, a password is kept as a hash, five wrong tries hold a name, and the people are looked after on the page [[People]].
+Everything else is the same at both: signing in is the one way in, a password and a PIN are kept as a hash, five wrong tries hold a name, a person at the front desk has the counter alone ([[The-front-desk]]), and the people are looked after on the page [[People]].
 
 ## Which one
 

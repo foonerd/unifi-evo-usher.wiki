@@ -51,7 +51,7 @@ Numbers, dates and times are not in the files. The browser writes them as the la
 What the usher refuses has a text too, under `refusal.` and the code of the refusal:
 
 ```json
-"refusal.wrong_name_or_password": "The name or the password is wrong.",
+"refusal.wrong_name_or_password": "The name, or the password or PIN, is wrong.",
 ```
 
 `{words}` in such a text is what the usher said itself, in English: a detail of the controller's or of the network that has no translation. Keep it where it stands, in brackets.

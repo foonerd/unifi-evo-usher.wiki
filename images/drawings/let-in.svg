@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" width="1200" height="820" role="img" aria-labelledby="t d">
 <title id="t">Who is let in</title>
-<desc id="d">A caller who has not signed in reaches the usher's pages and the way to sign in, and is refused everything else with 401. A browser someone has signed in at, which presents its pass with every request, is answered everything.</desc>
+<desc id="d">A caller who has not signed in reaches the usher's pages and the way to sign in, and is refused everything else with 401. A person at the front desk, signed in with a name and a PIN, is answered what the counter asks and is refused everything else with 403. An administrator, signed in with a name and a password, is answered everything. Every request passes the gate first.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0e14"/><stop offset="1" stop-color="#0e1c2b"/></linearGradient>
   <radialGradient id="glow" cx="0.85" cy="0.05" r="0.7"><stop offset="0" stop-color="#5cc8ff" stop-opacity="0.16"/><stop offset="1" stop-color="#5cc8ff" stop-opacity="0"/></radialGradient>
@@ -26,50 +26,68 @@
   .oktext { fill: #7ddc9a; font-size: 16px; font-weight: 700; }
   .notext { fill: #ff9d94; font-size: 16px; font-weight: 700; }
 </style>
-<rect width="1200" height="640" rx="22" fill="url(#bg)"/>
-<rect width="1200" height="640" rx="22" fill="url(#glow)"/>
+<rect width="1200" height="820" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="820" rx="22" fill="url(#glow)"/>
 <text class="h1" x="56" y="74">Who is let in</text>
-<text class="p" x="56" y="104">Signing in is the one way in: from the unit's own machine, from its network and from outside alike.</text>
-<rect x="56" y="150" width="300" height="230" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
+<text class="p" x="56" y="104">Signing in is the one way in, and what a person may ask goes by who they are: from the unit's own machine, its network and outside alike.</text>
+<rect x="56" y="150" width="300" height="220" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
 <text class="h2" x="78" y="188">Not signed in</text>
 <text class="p" x="78" y="216">Nobody signed in, or with a</text>
 <text class="p" x="78" y="240">pass the usher does not</text>
 <text class="p" x="78" y="264">take: nonsense, forged,</text>
 <text class="p" x="78" y="288">or one that has ended.</text>
-<rect x="56" y="420" width="300" height="150" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
-<text class="h2" x="78" y="458">Signed in</text>
-<text class="p" x="78" y="486">With a name and a password.</text>
-<text class="p" x="78" y="510">The browser presents its</text>
-<text class="p" x="78" y="534">pass with every request.</text>
-<rect x="470" y="150" width="130" height="420" rx="16" fill="#121821" stroke="#5cc8ff" stroke-width="2.5"/>
+<rect x="56" y="398" width="300" height="142" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
+<text class="h2" x="78" y="436">At the front desk</text>
+<text class="p" x="78" y="464">Signed in with a name and</text>
+<text class="p" x="78" y="488">a PIN the usher made.</text>
+<text class="p" x="78" y="512">Hands vouchers out.</text>
+<rect x="56" y="580" width="300" height="142" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
+<text class="h2" x="78" y="618">An administrator</text>
+<text class="p" x="78" y="646">Signed in with a name and</text>
+<text class="p" x="78" y="670">a password of their own.</text>
+<text class="p" x="78" y="694">Looks after the usher.</text>
+<rect x="470" y="150" width="130" height="572" rx="16" fill="#121821" stroke="#5cc8ff" stroke-width="2.5"/>
 <text class="h2" x="535" y="188" text-anchor="middle">The gate</text>
 <text class="s" x="535" y="214" text-anchor="middle">every</text>
 <text class="s" x="535" y="232" text-anchor="middle">request</text>
 <text class="s" x="535" y="250" text-anchor="middle">passes</text>
 <text class="s" x="535" y="268" text-anchor="middle">here first</text>
-<use href="#mark" x="513" y="500" width="44" height="44"/>
+<use href="#mark" x="513" y="652" width="44" height="44"/>
 <rect x="712" y="150" width="432" height="64" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
 <text class="b" x="734" y="178">The usher's pages</text>
 <text class="s" x="734" y="200">the files a browser needs to show the form</text>
 <text class="oktext" x="1122" y="178" text-anchor="end">answered</text>
 <rect x="712" y="228" width="432" height="64" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
 <text class="b" x="734" y="256">Setting up and signing in</text>
-<text class="s" x="734" y="278">with a name and a password</text>
+<text class="s" x="734" y="278">with a name, and a password or a PIN</text>
 <text class="oktext" x="1122" y="256" text-anchor="end">answered</text>
 <rect x="712" y="306" width="432" height="64" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
 <text class="b" x="734" y="334">Everything else</text>
 <text class="s" x="734" y="356">read or written, the line a page hears on too</text>
 <text class="notext" x="1122" y="334" text-anchor="end">refused, 401</text>
-<rect x="712" y="463" width="432" height="64" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
-<text class="b" x="734" y="491">Everything</text>
-<text class="s" x="734" y="513">counter, vouchers, types, network, controller, site, people</text>
-<text class="oktext" x="1122" y="491" text-anchor="end">answered</text>
-<path class="quiet" d="M356 265H464" marker-end="url(#arrowq)"/>
+<rect x="712" y="398" width="432" height="64" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
+<text class="b" x="734" y="426">The counter</text>
+<text class="s" x="734" y="448">the types on offer, a voucher handed out, the site's name</text>
+<text class="oktext" x="1122" y="426" text-anchor="end">answered</text>
+<rect x="712" y="476" width="432" height="64" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
+<text class="b" x="734" y="504">Everything else</text>
+<text class="s" x="734" y="526">vouchers, types, network, controller, site, people</text>
+<text class="notext" x="1122" y="504" text-anchor="end">refused, 403</text>
+<rect x="712" y="619" width="432" height="64" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
+<text class="b" x="734" y="647">Everything</text>
+<text class="s" x="734" y="669">counter, vouchers, types, network, controller, site, people</text>
+<text class="oktext" x="1122" y="647" text-anchor="end">answered</text>
+<path class="quiet" d="M356 260H464" marker-end="url(#arrowq)"/>
 <path class="ok" d="M600 182H706" marker-end="url(#arrowok)"/>
 <path class="ok" d="M600 260H706" marker-end="url(#arrowok)"/>
 <path class="no" d="M600 338H676"/>
 <path class="no" d="M668 328L688 348M688 328L668 348"/>
-<path class="line" d="M356 495H464" marker-end="url(#arrow)"/>
-<path class="ok" d="M600 495H706" marker-end="url(#arrowok)"/>
-<text class="b" x="56" y="612">No pass is made for the asking. A browser comes by one only when someone signs in at it.</text>
+<path class="line" d="M356 469H464" marker-end="url(#arrow)"/>
+<path class="ok" d="M600 430H706" marker-end="url(#arrowok)"/>
+<path class="no" d="M600 508H676"/>
+<path class="no" d="M668 498L688 518M688 498L668 518"/>
+<path class="line" d="M356 651H464" marker-end="url(#arrow)"/>
+<path class="ok" d="M600 651H706" marker-end="url(#arrowok)"/>
+<text class="b" x="56" y="776">No pass is made for the asking. A browser comes by one only when someone signs in at it,</text>
+<text class="b" x="56" y="800">and the pass is good for what that person may do, and no more.</text>
 </svg>

@@ -2,6 +2,8 @@
 
 Nobody can read a password back out of an usher: it keeps a hash, not the password. A lost one is replaced by a new one. Who can do that depends on who else there is.
 
+A PIN is the same, and simpler: a person at the front desk who lost theirs asks an administrator, who presses **Make a new PIN** in their row on **People** and gives them the new one. [[The-front-desk]] has it. The rest of this page is about an administrator's password.
+
 ## There is another administrator
 
 They sign in, open **People**, press **Set a new password** in your row, and give you the new one. You sign in with it, and change it to one of your own with **Change my password**. [[People]] has the steps.
@@ -10,7 +12,7 @@ This is the reason to have two people on an usher from the start, each with thei
 
 ## A name is held after wrong tries
 
-Five wrong passwords in a row hold a name for fifteen minutes. Wait, and type the right one. If you do not know it, see above: a new password set by another administrator also lifts the hold.
+Five wrong passwords in a row hold a name for fifteen minutes, and so do five wrong PINs. Wait, and type the right one. If you do not know it, see above: a new password set by another administrator, or a new PIN made by one, also lifts the hold.
 
 ## There is nobody else
 

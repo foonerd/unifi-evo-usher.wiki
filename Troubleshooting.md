@@ -25,12 +25,15 @@ The right end of the bar says how the page stands with the usher.
 | Message | What to do |
 | --- | --- |
 | The form **Set up this usher** is shown | Nobody has set this usher up yet. Whoever fills it in is its first administrator: [[Setting-up]]. On a unit you set up before, it means the list of people was taken away on the unit: [[A-forgotten-password]]. |
-| Type your name. / Type a password. / Type your name and your password. | A field was left empty. Nothing was sent. |
+| Type your name. / Type a password. / Type your name and your password or PIN. | A field was left empty. Nothing was sent. |
 | The two passwords are not the same. Type them again. | The second password does not match the first. |
 | A password is 12 characters at least; this one has *n*. A few words in a row are easy to remember and long enough. | Choose a longer one. At the extended level it says 16. |
 | A password is not the name itself. | Choose another. |
-| The name or the password is wrong. | One of the two is not right; the usher does not say which. Names are not told apart by capital letters, passwords are. |
-| Too many wrong tries. Wait *n* minutes and try again. | Five wrong passwords in a row were typed for this name, by you or by someone else. Wait, or have another administrator set a new password for you, which lifts the hold. |
+| The name, or the password or PIN, is wrong. | One of the two is not right; the usher does not say which. Names are not told apart by capital letters, passwords are. A PIN is digits only, typed without spaces. |
+| Too many wrong tries. Wait *n* minutes and try again. | Five wrong passwords or PINs in a row were typed for this name, by you or by someone else. Wait, or have an administrator set a new password or make a new PIN for you, which lifts the hold. |
+| A PIN is digits only. / A PIN is 6 digits at least; this one has *n*. / A PIN is 12 digits at most. / A PIN is not one digit, or one group of digits, repeated. / A PIN is not digits that count up or down. | On **People**, in **Set a PIN**: the PIN you typed for a person at the front desk breaks one of the rules a typed PIN is held to. Type another, or press **Make a new PIN** and let the usher make one: [[The-front-desk]]. |
+| That is an administrator's to do. The front desk hands out vouchers. | You are signed in as a person at the front desk, and asked for something that is not the counter's. Ask an administrator: [[The-front-desk]]. |
+| After an update, everyone is asked to sign in again | Once, on the update that brought the front desk: a session from before is not good for what the pages now ask. Sign in as before. |
 | This usher is set up already. Sign in. | Someone else set it up while the form was open. |
 | That is not the unit's code. It is read on the unit itself. | Only at the extended level. On a unit installed from a package: `sudo cat /run/evo/unit-code`. In a container it is the code in the file given to it. [[The-two-levels]]. |
 | This usher has no code to be set up with. It is given one when it is started. | Only at the extended level, in a container that was given no file with a code: [[In-Docker]]. |

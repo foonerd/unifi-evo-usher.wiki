@@ -1,6 +1,6 @@
 # Vouchers
 
-The **Vouchers** page shows every voucher the controller has for the site, and the vouchers this unit keeps ready. It is where a voucher made elsewhere is set aside for a guest, taken back, or revoked.
+The **Vouchers** page shows every voucher the controller has for the site, and the vouchers this unit keeps ready. It is where a voucher made elsewhere is set aside for a guest, taken back, or revoked. It is an administrator's page.
 
 <p align="center"><img src="images/vouchers-assigned.png" width="900" alt="The controller's vouchers, one of them set aside, and the unit keeping one voucher of that type"></p>
 
@@ -12,7 +12,7 @@ Each line is one voucher: its code, how it stands, when it was made, how long it
 | --- | --- |
 | not used yet | Made, and no guest has used it. |
 | set aside | Set aside on this unit: kept, and handed out next for its type. |
-| handed out, with the moment | Handed to a guest here, who has not used it yet. |
+| handed out, with the moment and who handed it out | Handed to a guest here, who has not used it yet. |
 | in use | A guest is on the network with it. |
 | expired | Its time is over. Expired vouchers are folded away under **Expired**. |
 
@@ -59,6 +59,10 @@ With none set aside it says so, and the counter has a new voucher made at each p
 
 <p align="center"><img src="images/vouchers.png" width="900" alt="The list after two hand-outs: two vouchers marked handed out, with the moment"></p>
 
-Every voucher the usher hands out is written down on the unit: which voucher, of which type, when, and whether it was one set aside or made at that moment. The moments on this page, when a voucher was made and when it was handed out, are shown in the time zone the site keeps, where it keeps one: [[The-site]]. The list shows it on the voucher's line, "handed out" with the moment, until the guest uses the voucher. A voucher that was handed out is not offered for setting aside again.
+Every voucher the usher hands out is written down on the unit: which voucher, of which type, when, whether it was one set aside or made at that moment, and who handed it out, by the name they were signed in with. The moments on this page, when a voucher was made and when it was handed out, are shown in the time zone the site keeps, where it keeps one: [[The-site]]. The list shows it on the voucher's line: "handed out" with the moment and "by *name*" until the guest uses the voucher, and after that under how the voucher stands, as "handed out *moment*, by *name*". A voucher that was handed out is not offered for setting aside again.
+
+<p align="center"><img src="images/vouchers-handed-by.png" width="900" alt="A voucher marked handed out, with the moment and the words by Ben under it"></p>
+
+A voucher handed out before the usher kept names says none; one handed out by a program on the unit itself says "by the unit's keeper". Who is at the front desk, and how each person there signs in as themselves: [[The-front-desk]].
 
 The record is kept through a restart, and keeps the newest ten thousand hand-outs.

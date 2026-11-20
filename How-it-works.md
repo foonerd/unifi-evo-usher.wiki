@@ -51,8 +51,8 @@ Everything is on the unit, under `/var/lib/evo/`, readable by the usher's own ac
 | The network vouchers are for | With how it is joined. |
 | The voucher types | With their order, which are enabled, and the default. |
 | The vouchers held | Code and identifier of each, by type. |
-| The record of hand-outs | Which voucher, of which type, when, held or made then. The newest ten thousand. |
-| The people who sign in, each with a hash of their password, and who is signed in | |
+| The record of hand-outs | Which voucher, of which type, when, held or made then, and who handed it out. The newest ten thousand. |
+| The people who sign in, each with what they may do and a hash of their password or PIN, and who is signed in | |
 | The site's name, its time zone and its logo | The logo as the PNG file it was given. [[The-site]]. |
 | Its own certificate authority | What the usher's HTTPS certificate is signed by. |
 
@@ -72,4 +72,4 @@ The usher reads a controller's answers for what it needs: of a voucher its ident
 
 ## Who is let in
 
-Signing in, and nothing else: [[Who-may-ask]].
+Signing in, and nothing else; and of who has signed in, an administrator everything and a person at the front desk the counter: [[Who-may-ask]] and [[The-front-desk]].

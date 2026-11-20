@@ -9,6 +9,7 @@ Coming in
 - [[Setting-up]]
 - [[Signing-in]]
 - [[People]]
+- [[The-front-desk]]
 - [[The-two-levels]]
 - [[A-forgotten-password]]
 

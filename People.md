@@ -1,17 +1,19 @@
 # People
 
-The page **People**, the last in the menu, lists everyone who can sign in to the usher. An administrator adds a person there, gives one a new password, and removes one. Everyone changes their own password there.
+The page **People**, the last in the menu, lists everyone who can sign in to the usher. An administrator adds a person there, gives one a new password or a new PIN, and removes one, and changes their own password. Only an administrator has the page.
 
 <p align="center"><img src="images/people.png" width="900" alt="The page People: Anna, marked as you, and Ben, with the buttons Set a new password and Remove; under them Add a person and Change my password"></p>
 
 Each row says since which day the person can sign in; the day is the site's, where the site keeps a time zone: [[The-site]].
 
-Everyone on the page is an administrator: each signs in with a name and a password of their own, and can do everything on the usher's pages. Give each person their own name. Two people who share one cannot be told apart, and cannot be taken off the usher one at a time.
+A person is one of two things, and each row says which. An **administrator** signs in with a name and a password of their own, and can do everything on the usher's pages. A person at the **front desk** signs in with a name and a PIN the usher makes, has the counter and nothing else, and has a page of their own here: [[The-front-desk]].
+
+Give each person their own name. Two people who share one cannot be told apart, in the record of who handed a voucher out among other things, and cannot be taken off the usher one at a time.
 
 ## Add a person
 
-1. Press **Add a person**.
-2. Type their name, and a password for them, twice.
+1. Press **Add a person**, and type their name.
+2. Under **What they may do**, leave **Everything on these pages (administrator)** chosen, and type a password for them, twice. For a person who is only to hand vouchers out, choose the front desk instead: [[The-front-desk]] has that.
 3. Press **Add**. The page says "Added *name*. Give them the password; they can sign in now."
 
 Give them the password yourself, by a way nobody else reads. They change it to one of their own once they have signed in, with **Change my password**.
@@ -20,7 +22,7 @@ A password is 12 characters or more, and a few words in a row are enough: [[Sett
 
 ## Set a new password for someone
 
-For a person who forgot theirs. Press **Set a new password** in their row, type the new one twice, and press **Set the password**.
+For an administrator who forgot theirs. Press **Set a new password** in their row, type the new one twice, and press **Set the password**. The row of a person at the front desk has **Make a new PIN** in its place, and **Set a PIN** for a PIN you choose yourself: [[The-front-desk]].
 
 <p align="center"><img src="images/people-password.png" width="900" alt="The form that sets a new password for Ben, under the list of people"></p>
 
@@ -30,7 +32,7 @@ They are signed out everywhere at once, and sign in with the new password from t
 
 Press **Remove** in their row. The row asks once more: "Remove *name*? They are signed out at once, and cannot sign in again." **Remove** *name* does it; **Keep** leaves them as they are.
 
-There is always at least one administrator: the last one is not removed. To hand an usher over, add the new person first, then have them remove you.
+There is always at least one administrator: the last one is not removed, however many people there are at the front desk. To hand an usher over, add the new administrator first, then have them remove you.
 
 ## Change my password
 
@@ -55,6 +57,6 @@ Every other browser you were signed in at is signed out. The one you made the ch
 
 ## Where the people are kept
 
-On the unit, in one file that only the usher's own account can read: `/var/lib/evo/state/usher/people.json`. It holds each person's name and a hash of their password, never a password. It is part of what the unit keeps, and goes where that goes: into a backup, on to a new machine.
+On the unit, in one file that only the usher's own account can read: `/var/lib/evo/state/usher/people.json`. It holds each person's name, what they may do, and a hash of their password or PIN, never a password or a PIN. It is part of what the unit keeps, and goes where that goes: into a backup, on to a new machine.
 
 When every password is lost, that file is the way back in: [[A-forgotten-password]].
