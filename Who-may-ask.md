@@ -1,8 +1,8 @@
 # Who may ask
 
-The usher lets guests on to a network, so it is careful about who may ask it for anything. The rule is short: whoever has signed in may, as far as what they are goes; nobody else is answered at all, beyond being shown how to sign in. An administrator is answered everything. A person at the front desk is answered what the counter asks, and nothing else. Each statement on this page is one the repository's tests hold the usher to.
+The usher lets guests on to a network, so it is careful about who may ask it for anything. The rule is short: whoever has signed in may, as far as what they are goes; nobody else is answered at all, beyond being shown how to sign in. An administrator is answered everything. A person at the front desk is answered what the counter asks, and nothing else. A satellite, a screen an administrator adopted for guests to press, is answered the default voucher, and nothing else. Each statement on this page is one the repository's tests hold the usher to.
 
-<p align="center"><img src="images/let-in.png" width="900" alt="A caller who has not signed in reaches the usher's pages and the way to sign in, and is refused everything else. A person at the front desk is answered what the counter asks and refused everything else. An administrator is answered everything"></p>
+<p align="center"><img src="images/let-in.png" width="900" alt="A caller who has not signed in reaches the usher's pages and the way to sign in, and is refused everything else. A satellite is answered the default voucher and refused everything else. A person at the front desk is answered what the counter asks and refused everything else. An administrator is answered everything"></p>
 
 ## Signing in is the one way in
 
@@ -12,12 +12,14 @@ A request that comes without a pass the usher takes is refused at the door, befo
 
 | What is asked without having signed in | The answer |
 | --- | --- |
-| The usher's pages | Served. They are the files a browser needs to show the form, and hold no voucher and no setting. Nothing can be written to them. |
+| The usher's pages, the page of a satellite among them | Served. They are the files a browser needs to show the form, and hold no voucher and no setting. Nothing can be written to them. |
 | Whether the unit is set up, and how strict it is | Told. The form asks it, so as to show the right one. |
 | What the site is called, and its logo | Told. The form wears them. [[The-site]]. |
 | Setting the unit up | Open while the unit has nobody, and to nobody after that. At the extended level it takes the unit's code as well. |
 | Signing in | Open. It takes a name, and a password or a PIN. |
 | Which set of pages is in use | Told. The first page asks it, so as to open the right one. |
+| A code for a screen to be adopted by | Given, with a secret for the screen to keep. Neither is good for anything until an administrator, signed in, types the code: [[Satellites]]. The usher keeps 256 such screens waiting and no more, each for twenty minutes. |
+| What a screen's secret is good for | Told: that the screen still waits, or that the secret is nobody's. An adopted screen's secret is exchanged for its session. |
 | The controller: looking at one, setting it, its version and sites | Refused. |
 | The controller's vouchers: listing, making, revoking | Refused. |
 | The Wi-Fi networks: listing, choosing, reading the choice | Refused. |
@@ -25,6 +27,7 @@ A request that comes without a pass the usher takes is refused at the door, befo
 | Handing out a voucher, assigning one, reading what was handed out | Refused. |
 | The vouchers held, and how many there are | Refused. |
 | The people: who there is, adding one, a new password or PIN, removing one | Refused. |
+| The satellites: which there are, adopting a screen, changing, switching off, removing one | Refused. |
 | The site: its time zone, and setting its name, its time zone or its logo | Refused. |
 | Every other operation of the program underneath, read or written | Refused. |
 | The line over which a page hears what happens | Refused. |
@@ -57,11 +60,41 @@ It is held twice over, so that one mistake does not open the usher to the front 
 - **At the door.** Every request passes the usher's gate first. For a person at the front desk the gate has a short list, the rows above that are answered, and lets nothing else through. It reads what a request asks for before the program underneath does, and hands on exactly what it read, so a request cannot say one thing to the gate and another behind it.
 - **In the pass itself.** The pass a person at the front desk is given is good, to the program underneath, for asking the usher's parts and for issuing a voucher. Everything that sets a unit up or reads what it keeps asks for more than that, and the program refuses it by itself.
 
-How this is held: a test signs in as a person at the front desk and asks every operation the program underneath lists, four ways each, every request of every part of the usher, and every route of the usher's own; all are refused but the rows that say otherwise. A second check was made by hand: with the gate's list widened for a moment, the program underneath refused the front desk's pass on its own.
+The usher's own routes that are an administrator's, those that look after the people and the satellites, check once more for themselves. Asked past the gate by whoever is no administrator, they refuse in the gate's own words.
+
+How this is held: a test signs in as a person at the front desk and asks every operation the program underneath lists, four ways each, every request of every part of the usher, and every route of the usher's own; all are refused but the rows that say otherwise. A second test asks each of the administrator's routes past the gate, as a person at the front desk, as a satellite, as a person of a role the usher does not know and as nobody: each refuses, and nothing is changed. A third check was made by hand: with the gate's list widened for a moment, the program underneath refused the front desk's pass on its own.
+
+## What a satellite may ask
+
+A satellite is a screen with one button, which a guest presses: [[Satellites]]. Nobody signs in at it. It holds a secret the usher gave it, and exchanges that for a pass of its own, which is the least any pass is good for. What is refused it is refused with the answer 403 and the words "That is not a satellite's to ask. A satellite hands out the default voucher."
+
+| What a satellite asks | The answer |
+| --- | --- |
+| The usher's pages | Served, as to anyone. |
+| The default voucher | Handed out, and written down under the satellite's name, until it has handed out as many as it may in an hour. What the screen sends with the request is not read: no type, no number of days, no name. |
+| What the site is called, its logo, its time zone and its language | Told. The screen wears them. |
+| Whether it is still a satellite | Told, with its name and its limit. Asking is also how the usher knows when it was last seen. |
+| Any other voucher type, and the types on offer | Refused. |
+| How many vouchers are set aside | Refused. |
+| The controller, the Wi-Fi networks, the site's settings | Refused, read and written. |
+| The controller's vouchers, the vouchers set aside, what was handed out | Refused. |
+| The people, and who it is itself to them | Refused. |
+| The satellites: the others, its own name, its own limit | Refused. |
+| What stands on which page, and every other operation of the program underneath, read or written | Refused. |
+| The line over which a page hears what happens | Refused. It asks again every half minute instead. |
+
+It is held twice over, as the front desk is:
+
+- **At the door.** The gate's list for a satellite is the rows above that are answered. It writes the request for the default voucher anew, with the satellite's name on it and nothing else, and counts it against the satellite's hour before handing it on.
+- **In the pass itself.** A satellite's pass is good, to the program underneath, for asking the usher's parts and for the default voucher. It is not good for what the front desk's pass issues with, so the program refuses it every other voucher type by itself, and with them everything that sets a unit up or reads what it keeps.
+
+Its secret is 256 bits made at random. The usher keeps the secret's SHA-256, in a file only its own account can read, and never the secret; a number that long is not guessed, so nothing holds a screen after wrong tries. A satellite that is switched off or removed is refused at the very next request, and its secret with it.
+
+How this is held: a test adopts a screen and asks, as that satellite, every operation the program underneath lists, four ways each, every request of every part of the usher, and every route of the usher's own; all are refused but the rows that say otherwise. A second check was made by hand: with the gate's list widened for a moment, the program underneath refused a satellite's pass every request of the usher's parts by itself but three: the default voucher and what the site is called, which are a satellite's to ask, and how many vouchers are set aside, which the gate refuses it.
 
 ## Who handed a voucher out
 
-Every voucher the usher hands out is written down with who handed it out. The usher writes that itself, from who is signed in: whatever a request says of who is asking is thrown away at the gate and replaced. So a person at the front desk cannot hand a voucher out in someone else's name, and neither can an administrator. [[Vouchers]] shows the name.
+Every voucher the usher hands out is written down with who handed it out. The usher writes that itself, from who is signed in, or from which satellite's pass asked: whatever a request says of who is asking is thrown away at the gate and replaced. So a person at the front desk cannot hand a voucher out in someone else's name, neither can an administrator, and a satellite cannot pass for a person or for another satellite. [[Vouchers]] shows the name.
 
 ## What signing in is held to
 
@@ -70,17 +103,19 @@ Every voucher the usher hands out is written down with who handed it out. The us
 - **A wrong name and a wrong password are answered alike**, word for word, and take as long: nobody learns from the form who can sign in.
 - **Five wrong passwords or PINs in a row hold a name for fifteen minutes**, whoever tries and from wherever. That also means anyone who reaches the unit can hold a name for that long; it is one reason to let only the networks the usher is used from reach it.
 - **A unit is set up once.** A second setting up is refused.
+- **A satellite's secret is the usher's making**, 256 bits at random, given to the screen when it first asks for a code and kept there by its browser. The usher keeps its SHA-256. It is shown on no page, to nobody.
 
 ## What a session is good for, and when it ends
 
-An administrator's session is good for everything on the usher's pages, and for hearing what happens. A session of a person at the front desk is good for the counter, as above. Neither is good for the program's own administration: making passes by the framework's own means, listing them, or anything of the system. A person who has signed in is refused those, with the answer 403.
+An administrator's session is good for everything on the usher's pages, and for hearing what happens. A session of a person at the front desk is good for the counter, as above, and a satellite's for the default voucher. None is good for the program's own administration: making passes by the framework's own means, listing them, or anything of the system. Whoever has signed in is refused those, with the answer 403.
 
 A session ends at once:
 
 - when **Sign out** is pressed;
 - when a new password is set for that person, or a new PIN made, by anyone;
 - when the person is removed from the people;
-- when whoever has the unit's files takes the people away, or puts others in their place.
+- when whoever has the unit's files takes the people away, or puts others in their place;
+- for a satellite: when it is switched off or removed, and when its secret is exchanged for a new session, which a screen does by itself before the twelve hours of the one it has are up.
 
 "At once" means the very next request on that session is refused. A session is kept through a restart of the unit, and ends by itself when its time is up: [[Signing-in]] has the times.
 
@@ -113,4 +148,4 @@ The framework has a level of protection meant for a home player, which whoever s
 - The controller's key is kept in a file only that account may read, and is in no message and no log line. So are the people, each with a hash of their password.
 - A browser holds its pass for as long as it stays open, and beyond that only where the person asked to be kept signed in on it. The pass is never in an address.
 
-Where the tests are, in the repository: [`bins/evo-usher-steward/tests/signing_in.rs`](https://github.com/foonerd/unifi-evo-usher/blob/main/bins/evo-usher-steward/tests/signing_in.rs) for signing in and who is refused, [`bins/evo-usher-steward/tests/browser.rs`](https://github.com/foonerd/unifi-evo-usher/blob/main/bins/evo-usher-steward/tests/browser.rs) for the forms as a person meets them, [`scripts/prove-unit.sh`](https://github.com/foonerd/unifi-evo-usher/blob/main/scripts/prove-unit.sh) for a unit installed from a package, and [`scripts/prove-proxy.sh`](https://github.com/foonerd/unifi-evo-usher/blob/main/scripts/prove-proxy.sh) for a unit in a container and behind a proxy.
+Where the tests are, in the repository: [`bins/evo-usher-steward/tests/signing_in.rs`](https://github.com/foonerd/unifi-evo-usher/blob/main/bins/evo-usher-steward/tests/signing_in.rs) for signing in and who is refused, [`bins/evo-usher-steward/tests/satellites.rs`](https://github.com/foonerd/unifi-evo-usher/blob/main/bins/evo-usher-steward/tests/satellites.rs) for a satellite, [`bins/evo-usher-steward/tests/browser.rs`](https://github.com/foonerd/unifi-evo-usher/blob/main/bins/evo-usher-steward/tests/browser.rs) for the forms as a person meets them, [`scripts/prove-unit.sh`](https://github.com/foonerd/unifi-evo-usher/blob/main/scripts/prove-unit.sh) for a unit installed from a package, and [`scripts/prove-proxy.sh`](https://github.com/foonerd/unifi-evo-usher/blob/main/scripts/prove-proxy.sh) for a unit in a container and behind a proxy.

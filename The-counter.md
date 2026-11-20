@@ -1,6 +1,6 @@
 # The counter
 
-The **Counter** is the page for the front desk: one button for each voucher type, and one press to hand a guest a voucher. It is the page the usher opens on, and the one page a person at the front desk has: [[The-front-desk]].
+The **Counter** is the page for the front desk: one button for each voucher type, and one press to hand a guest a voucher. It is the page the usher opens on, and the one page a person at the front desk has: [[The-front-desk]]. Where guests are to help themselves, a screen with one button hands out the default type with nobody at it: [[Satellites]].
 
 <p align="center"><img src="images/counter-voucher.png" width="900" alt="The counter: the voucher types as buttons, and the voucher just handed out with its code, its square and what it gives"></p>
 
@@ -67,4 +67,4 @@ On a phone or a small tablet the menu folds into a **Menu** button; pressed, it 
 | This could not be done on the controller. (...) | The controller's side refused, and what stands in the brackets says why, in the usher's own English words. Look at [[The-controller]]. |
 | *Field*: a whole number from 1 to *most*. | Days or devices outside what the type allows. |
 
-The rest are on [[Troubleshooting]]. Every voucher handed out is written down by the usher: which, of which type, when, whether it was one set aside or made now, and who handed it out. The list on [[Vouchers]] shows it.
+The rest are on [[Troubleshooting]]. Every voucher handed out is written down by the usher: which, of which type, when, whether it was one set aside or made now, and who handed it out, or at which satellite. The list on [[Vouchers]] shows it.

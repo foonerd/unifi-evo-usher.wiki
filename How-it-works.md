@@ -9,6 +9,7 @@ For whoever plans a site: the pieces, what talks to what, what the usher keeps, 
 | Piece | What it is | What it speaks |
 | --- | --- | --- |
 | A browser | The front desk's, or the administrator's. Any browser on any machine that reaches the unit. | HTTPS to the usher, on port 8443, once someone has signed in at it. |
+| A satellite | A screen guests press for a voucher: any browser that reaches the unit, the unit's own among them, once an administrator has adopted it. Nothing is installed on it. | HTTPS to the usher, as any browser. It asks every half minute, and keeps no line open. |
 | The usher | One static program, run as a service on a unit. It serves its own pages, keeps the voucher types and the record, holds vouchers ready, and is the one place that has the controller's key. | HTTPS to the controller's API, with the key. |
 | The UniFi controller | A console, a Cloud Key or your own Network application. It makes vouchers and honours them. | Whatever it speaks to its access points; the usher has no part in it. |
 | The guest's phone | Joins the guest Wi-Fi and types the code into the network's own page. | Wi-Fi. It never speaks to the usher. |
@@ -51,8 +52,9 @@ Everything is on the unit, under `/var/lib/evo/`, readable by the usher's own ac
 | The network vouchers are for | With how it is joined. |
 | The voucher types | With their order, which are enabled, and the default. |
 | The vouchers held | Code and identifier of each, by type. |
-| The record of hand-outs | Which voucher, of which type, when, held or made then, and who handed it out. The newest ten thousand. |
+| The record of hand-outs | Which voucher, of which type, when, held or made then, and who handed it out or at which satellite. The newest ten thousand. |
 | The people who sign in, each with what they may do and a hash of their password or PIN, and who is signed in | |
+| The satellites | Each with its name, where it stands, its limit, whether it is switched on, and the SHA-256 of its secret, never the secret. When each was last seen and what it handed out this hour are not kept: they start anew with the unit. [[Satellites]]. |
 | The site's name, its time zone and its logo | The logo as the PNG file it was given. [[The-site]]. |
 | Its own certificate authority | What the usher's HTTPS certificate is signed by. |
 
@@ -72,4 +74,4 @@ The usher reads a controller's answers for what it needs: of a voucher its ident
 
 ## Who is let in
 
-Signing in, and nothing else; and of who has signed in, an administrator everything and a person at the front desk the counter: [[Who-may-ask]] and [[The-front-desk]].
+Signing in, and nothing else; and of who has signed in, an administrator everything and a person at the front desk the counter. A screen comes in by being adopted, and is let ask for the default voucher: [[Who-may-ask]], [[The-front-desk]] and [[Satellites]].

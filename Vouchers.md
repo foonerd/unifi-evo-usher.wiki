@@ -65,4 +65,8 @@ Every voucher the usher hands out is written down on the unit: which voucher, of
 
 A voucher handed out before the usher kept names says none; one handed out by a program on the unit itself says "by the unit's keeper". Who is at the front desk, and how each person there signs in as themselves: [[The-front-desk]].
 
+A voucher a guest took at a satellite says where, in the place of a name: "at the screen *name*". [[Satellites]] has the screens.
+
+<p align="center"><img src="images/vouchers-handed-at.png" width="900" alt="Two vouchers marked handed out, each with the moment and the words at the screen Lobby under it"></p>
+
 The record is kept through a restart, and keeps the newest ten thousand hand-outs.

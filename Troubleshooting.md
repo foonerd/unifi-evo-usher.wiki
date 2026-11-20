@@ -113,6 +113,24 @@ The right end of the bar says how the page stands with the usher.
 | This could not be done on the controller. (*limit* must be within ...) | A limit of the type is one the controller would refuse. The usher refuses it before anything is sent; edit the type. |
 | access.controller minted nothing to hand out: ... | The controller answered without a voucher. Try again; if it stays, the controller's own log says more. |
 
+## A satellite
+
+On the screen itself. [[Satellites]] has what the page **Satellites** says.
+
+| On the screen | What to do |
+| --- | --- |
+| This screen has not been adopted yet., and a code | Adopt it: sign in as an administrator, open **Satellites**, press **Adopt a screen** and type the code. On a screen that was a satellite before: it was removed, or its browser cleared what it kept. Set the browser to keep site data for the usher's address, remove the old row, and adopt it again. |
+| No screen shows that code. A code is good for twenty minutes: look at the screen again. | On **Satellites**: the code was mistyped, or the screen has moved on to another. Type the one it shows now. |
+| No voucher can be given just now. Please ask at the front desk. | The press was refused. The line under it says why; the rows below are the ones a satellite meets. |
+| No voucher type is the default. An administrator sets one under Voucher types. | A satellite hands out the default type. Press **Make default** on a type with nothing to choose: [[Voucher-types]]. |
+| No wireless network is chosen for vouchers. An administrator chooses one under Network. | Choose one on the Network page. |
+| This screen has given out as many vouchers as it may in an hour. Try again in *n* minutes. | Its limit, twenty an hour unless another was set. Raise it under **Change** on **Satellites** where the place needs more. |
+| The controller could not be asked just now. (...) | With no voucher set aside for the default type, one has to be made, and the controller is away. Setting vouchers aside on **Vouchers** keeps a satellite handing out meanwhile. |
+| This screen is switched off. Please ask at the front desk. | It was switched off on **Satellites**. **Switch on** brings the button back within a minute. |
+| The usher does not answer. Trying again. | The screen does not reach the usher: the unit is off, or the network is in the way. The screen keeps trying and comes back by itself. |
+| That is not a satellite's to ask. A satellite hands out the default voucher. | Not shown by a satellite's own page. It is the answer to anything else asked with a satellite's pass: [[Who-may-ask]]. |
+| A browser's warning about the certificate, before the page | The screen's browser does not know the usher's authority: [[Certificates]]. |
+
 ## Vouchers
 
 | Message | What to do |

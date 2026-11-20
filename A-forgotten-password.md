@@ -18,7 +18,7 @@ Five wrong passwords in a row hold a name for fifteen minutes, and so do five wr
 
 Then the way back in is the unit itself. Whoever has the unit's files takes the list of people away, and the usher asks to be set up again, by whoever opens it next. It happens at once; the usher is not stopped.
 
-Everything else the unit keeps stays as it is: the controller and its key, the network, the voucher types, the vouchers held, the record of what was handed out. Everyone who was signed in is signed out, and every name is gone: the people are added again afterwards.
+Everything else the unit keeps stays as it is: the controller and its key, the network, the voucher types, the vouchers held, the record of what was handed out, and the satellites, which go on handing out vouchers ([[Satellites]]). Everyone who was signed in is signed out, and every name is gone: the people are added again afterwards.
 
 **A unit installed from a package.** On the unit:
 

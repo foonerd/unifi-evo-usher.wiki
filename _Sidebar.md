@@ -10,6 +10,7 @@ Coming in
 - [[Signing-in]]
 - [[People]]
 - [[The-front-desk]]
+- [[Satellites]]
 - [[The-two-levels]]
 - [[A-forgotten-password]]
 
