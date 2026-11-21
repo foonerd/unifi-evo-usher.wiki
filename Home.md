@@ -17,7 +17,7 @@ It is one program on a small machine of its own, a Raspberry Pi or any Linux mac
 **For a first look, with no UniFi controller**, one command runs the usher as a demo:
 
 ```sh
-docker run --rm -p 8443:8443 -e USHER_DEMO=1 ghcr.io/foonerd/unifi-evo-usher:<version>
+docker run --rm -p 8443:8443 -e USHER_DEMO=1 ghcr.io/foonerd/unifi-evo-usher:latest
 ```
 
 Then open `https://localhost:8443/`, go on past the browser's warning about the usher's own certificate, and give a name and a password of your own. Its controller is simulated, and its vouchers open no network: [[A-demo]].

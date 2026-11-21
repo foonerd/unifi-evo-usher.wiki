@@ -9,10 +9,10 @@ A demo is the usher with no UniFi controller: everything works, and nothing is r
 One command, on any machine with Docker:
 
 ```sh
-docker run --rm -p 8443:8443 -e USHER_DEMO=1 ghcr.io/foonerd/unifi-evo-usher:<version>
+docker run --rm -p 8443:8443 -e USHER_DEMO=1 ghcr.io/foonerd/unifi-evo-usher:latest
 ```
 
-Put the version in the place of `<version>`: the newest is on the repository's [releases page](https://github.com/foonerd/unifi-evo-usher/releases). Then open `https://localhost:8443/`.
+`latest` is the newest release, which is what a first look wants. Then open `https://localhost:8443/`.
 
 1. **The browser warns.** The usher's certificate is signed by an authority of its own. For a look, go on past the warning.
 2. **Set it up.** The usher asks for your name and a password, twice. No name and no password come with a demo: you choose them, and you are its administrator. A password is 12 characters or more.
@@ -22,7 +22,7 @@ Put the version in the place of `<version>`: the newest is on the repository's [
 
 | Where | How |
 | --- | --- |
-| With Docker, as above | `docker run --rm -p 8443:8443 -e USHER_DEMO=1 ghcr.io/foonerd/unifi-evo-usher:<version>` |
+| With Docker, as above | `docker run --rm -p 8443:8443 -e USHER_DEMO=1 ghcr.io/foonerd/unifi-evo-usher:latest` |
 | With the repository's Compose file | `USHER_DEMO=1` in the `.env`, on a volume of its own: [[In-Docker]] |
 | From a checkout of the repository | `USHER_DEMO=1 scripts/try.sh` |
 
@@ -61,7 +61,7 @@ A demo says that it is one, everywhere, and nothing on the page puts that away:
 With a volume a demo keeps what the usher keeps: its people, its voucher types, its site and its satellites, and its record of which vouchers were handed out.
 
 ```sh
-docker run --rm -p 8443:8443 -e USHER_DEMO=1 -v usher-demo:/var/lib/evo ghcr.io/foonerd/unifi-evo-usher:<version>
+docker run --rm -p 8443:8443 -e USHER_DEMO=1 -v usher-demo:/var/lib/evo ghcr.io/foonerd/unifi-evo-usher:latest
 ```
 
 What the simulated controller holds is not kept: it is in memory, and gone when the demo stops. After a restart the list on **Vouchers** is empty again, and the record of hand-outs still names the vouchers of before.

@@ -20,7 +20,7 @@ The first line makes the file of the site's values, in which the version is then
 
 Nobody has set the unit up yet: whoever opens its pages first does, with a name and a password. Do it straight away, before the unit is reachable by anyone it is not meant for: [[Setting-up]].
 
-A release of the repository publishes the image as `ghcr.io/foonerd/unifi-evo-usher:<version>`, for `amd64` and `arm64`, under the version and no other tag: a unit runs the version it is told to. Which versions are released is on the repository's [releases page](https://github.com/foonerd/unifi-evo-usher/releases); a version that is not there has no published image yet. From a checkout of the repository, `scripts/image.sh --here` keeps the image on your own machine as `unifi-evo-usher:<version>`, and `USHER_IMAGE` names it.
+A release of the repository publishes the image as `ghcr.io/foonerd/unifi-evo-usher:<version>`, for `amd64` and `arm64`: a unit runs the version it is told to. The newest release is also `ghcr.io/foonerd/unifi-evo-usher:latest`, for a first look, as [[A-demo]] uses it; a unit that is kept names its version. Which versions are released is on the repository's [releases page](https://github.com/foonerd/unifi-evo-usher/releases); a version that is not there has no published image yet. From a checkout of the repository, `scripts/image.sh --here` keeps the image on your own machine as `unifi-evo-usher:<version>`, and `USHER_IMAGE` names it.
 
 ## The values of a site
 
