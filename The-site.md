@@ -51,15 +51,28 @@ Either way, a person who picks a language, at the top of the form to sign in or 
 
 ## The logo
 
-A logo is a PNG file, 256 KiB at most, and its picture is 1024 by 512 pixels at most. The page says so before a file is chosen.
+Any picture will do: a PNG, a JPEG, a WebP, a GIF or a drawing in SVG, of any size, as it comes from a camera, a website or a designer. The page crops it and makes it small enough itself.
 
-1. Press **Choose file** and pick the file.
-2. The page shows the logo as it will stand in the bar, beside the name, on a dark page and on a light one. Nothing is saved yet, and the bar wears what it wore.
+1. Press **Choose file** and pick the picture. It stands on the page with a frame on it: what is inside the frame is kept, and what is outside is dimmed.
+2. Crop it. Under the cropper the page shows the logo as it will stand in the bar, beside the name, on a dark page and on a light one, and says how large it will be kept. Nothing is saved yet, and the bar wears what it wore.
 3. Press **Save the logo**. The bar wears it at once.
 
-The logo stands as high as a line of the bar, so a wide one with little room around it reads best. The usher's pages are dark or light as each browser asks, so look at both pictures before saving: a logo with a clear ground stands on both, and one drawn in dark ink alone is lost on the dark page.
+<p align="center"><img src="images/site-cropper.png" width="900" alt="The page Site with a picture in the cropper: the picture on squares of two greys, a frame on it with a handle at each corner and each edge, what is outside the frame dimmed; under it the buttons Trim the empty edges and The whole picture, the logo as it will stand on a dark page and on a light one, and the line As it will be kept: 300 by 150 pixels, 2 KiB"></p>
 
-The usher keeps the file as it was given, and reads no more of it than it takes to know that it is a PNG, whole and undamaged, and how large its picture is.
+| To | Do this |
+| --- | --- |
+| Move the frame | Drag it, with the mouse or a finger. With the keyboard: press Tab until the frame is ringed, then the arrow keys. |
+| Size the frame | Drag one of its corners or edges. With the keyboard: the arrow keys with Shift held down, which move its lower right corner. |
+| Cut off the empty room around a logo | Press **Trim the empty edges**. The frame goes round what is drawn: an edge is empty where it is clear, or of the one colour the picture's corners have. |
+| Start again | Press **The whole picture**. |
+
+What is kept is always a PNG, 1024 by 512 pixels and 256 KiB at most. A larger picture is scaled down to fit, its sides in proportion, and further down if its file is still too long; the line under the cropper says what it came to. A picture is never made larger. A PNG that is small enough already, and is kept whole, is kept as the file it came as.
+
+The logo stands as high as a line of the bar, so a wide one with little room around it reads best: trim it. The usher's pages are dark or light as each browser asks, so look at both pictures before saving: a logo with a clear ground stands on both, and one drawn in dark ink alone is lost on the dark page.
+
+Nothing leaves your browser until you press **Save the logo**, and the usher then checks what it is sent as it always did: that it is a PNG, whole and undamaged, and no larger than a logo may be.
+
+The same cropper stands on the page **Satellites**, for a screen that is to wear a logo of its own: [[Satellites]].
 
 **Remove the logo** asks once more, "Remove the logo?". **Yes, remove it** takes it away, and the usher's own mark stands in its place; **No** leaves it.
 
@@ -86,7 +99,7 @@ A unit can be given its name, its time zone and its language before anyone has o
 | Where | How |
 | --- | --- |
 | In Docker | `USHER_SITE_NAME`, `USHER_TIME_ZONE` and `USHER_LANGUAGE` in the `.env` beside the Compose file: [[In-Docker]]. |
-| From a package | `sudo systemctl edit evo`, then the lines `[Service]`, `Environment="USHER_SITE_NAME=Parish Hall"`, `Environment=USHER_TIME_ZONE=Europe/Warsaw` and `Environment=USHER_LANGUAGE=de`, then `sudo systemctl restart evo`. The service's own file shows all three as comments. |
+| From a package | `sudo systemctl edit evo`, then the lines `[Service]`, `Environment="USHER_SITE_NAME=Market Hall"`, `Environment=USHER_TIME_ZONE=Europe/Warsaw` and `Environment=USHER_LANGUAGE=de`, then `sudo systemctl restart evo`. The service's own file shows all three as comments. |
 
 They are the first values and no more. A unit goes by them until an administrator presses **Save** on the page; from then on what was saved stands, and a restart with other values changes nothing. While a unit still goes by them, the page says so: "These were given to the unit where it was started. What is saved here takes their place, and stays through a restart."
 
@@ -101,10 +114,12 @@ A value that is no name, no time zone or no language is left out, and the unit s
 | A site's name is plain text on one line. | The name held a line break or a character that is none. |
 | *name* is not the name of a time zone. One is written as Europe/Warsaw. | What was sent is not written as a time zone's name is. The list on the page offers none like it. |
 | *name* is not a language as one is named. One is named as en, de or pt-BR. | What was sent is not written as a language's tag is. The list on the page offers none like it. |
-| This file is not a PNG picture. A logo is a PNG file. | The file is of another kind, whatever it is called. Save the logo as a PNG. |
-| This file is *n* KiB. A logo is 256 KiB at most. | Make the picture smaller, or save it with fewer colours. |
-| This picture is *w* by *h* pixels. A logo is 1024 by 512 pixels at most. | Make the picture smaller. |
-| This PNG file is cut short or damaged, and cannot be a logo. | Said when the logo is saved: the file is not whole. Save it anew from the program it was made in. |
+| This file is no picture this browser can show. Choose a PNG, JPEG, WebP, GIF or SVG picture. | The file is no picture, whatever it is called, or one of a kind this browser does not draw. |
+| Nothing is drawn in this picture. | The picture is clear all over, or the file is cut off after its beginning. |
+| This file is *n* MiB. The page reads a picture of 64 MiB at most. | Make the picture smaller in the program it came from. |
+| As it will be kept: *w* by *h* pixels, *n* KiB. It is not saved yet. | What is in the frame, as the page made it. Press **Save the logo**. |
+| This PNG file is cut short or damaged, and cannot be a logo. | Said when the logo is saved: a PNG that was given as it stood is not whole. Save it anew from the program it was made in. |
+| This file is not a PNG picture. A logo is a PNG file. / This file is *n* KiB. A logo is 256 KiB at most. / This picture is *w* by *h* pixels. A logo is 1024 by 512 pixels at most. | The usher's own answers to a logo that is none. The page makes every picture a logo before it sends it, so they are not seen from it. |
 | The file did not arrive whole. Choose it again. | The file was damaged on its way to the unit. |
 | The logo is saved. | The bar wears it. |
 | The logo is removed. The usher wears its own mark. | |
@@ -114,6 +129,6 @@ Every refusal leaves the site as it was.
 
 ## Where it is kept
 
-On the unit, with everything else it keeps, for the usher's own account alone: the name, the time zone and the language in `/var/lib/evo/plugins/org.evoframework.usher.site/state/site.json`, and the logo beside it as `logo.png`, the file as it was given. They are part of what the unit keeps, and go where that goes: into a backup, on to a new machine.
+On the unit, with everything else it keeps, for the usher's own account alone: the name, the time zone and the language in `/var/lib/evo/plugins/org.evoframework.usher.site/state/site.json`, and the logo beside it as `logo.png`, the file as the page sent it. They are part of what the unit keeps, and go where that goes: into a backup, on to a new machine.
 
 The pages, the forms and the counter all ask one place for them, as a part of the usher of its own: [[How-it-works]].

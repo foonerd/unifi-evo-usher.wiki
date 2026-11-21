@@ -6,11 +6,19 @@ A **satellite** is a screen with one button on it. A guest presses it and has a 
 
 | | The front desk | A satellite |
 | --- | --- | --- |
-| Who presses | a person who signed in with a PIN | the guest |
-| Hands out | any voucher type that is enabled | the default type, and no other |
+| Who presses | a person who signed in with a PIN | the guest; or, at a protected screen, whoever knows the screen's PIN |
+| Hands out | any voucher type that is enabled | the default type; or, at a protected screen, the types you gave it |
 | How many | as many as are asked for | so many in an hour, twenty unless you set another number |
 | Written down as handed out | by the person, by name | at the screen, by name |
 | Anything else of the usher | refused | refused |
+
+Three things are yours to say of each screen, when you adopt it and at any time after:
+
+| | Either | Or |
+| --- | --- | --- |
+| How it gives a voucher | **unlocked**: at the press of its button | **protected**: for a PIN typed on the screen, each time |
+| What it gives | the default voucher type | the types you tick, at a protected screen |
+| What it wears | the site's logo | a logo of its own |
 
 A satellite is any screen with a browser that reaches the usher. Nothing is installed on it. The smallest site has one: the usher's own machine, with a screen and a browser on it, is a satellite as soon as it is adopted. The largest has as many as it has doors, each under a name of its own.
 
@@ -43,8 +51,13 @@ The code is six digits, and good for twenty minutes; the screen then shows anoth
 | The code on the screen | The six digits the screen shows. Blanks between them do no harm. |
 | Name | What you call this screen: "Lobby", "Ward 4". The list of vouchers names it on every voucher it hands out. Up to 64 characters; no two satellites have the same name. |
 | Where it stands | For you, so that a screen is found again. May be left empty. |
+| How it gives a voucher | Unlocked, or protected by a PIN: see [Unlocked or protected](#unlocked-or-protected). With nothing said, unlocked. |
+| Voucher types it gives | The default type, or, at a protected screen, the types you tick: see [The voucher types a screen gives](#the-voucher-types-a-screen-gives). With nothing said, the default. |
+| Logo on the screen | The site's logo, or one of its own: see [A logo of its own](#a-logo-of-its-own). With nothing said, the site's. |
 
 Press **Adopt**. Within a few seconds the screen shows its button.
+
+<p align="center"><img src="images/satellites-adopt-protected.png" width="560" alt="The form Adopt a screen, filled in for a protected screen: the code, the name Ward 4 and where it stands; protected, with its PIN; these types, with Day guest and Week ticked; a logo of its own, with the picture in the cropper and what will be kept of it on a dark page and on a light one"></p>
 
 The code only says which screen you mean. It opens nothing by itself: it is typed by an administrator who has signed in, and a code that nobody adopts is forgotten when its time is up.
 
@@ -56,7 +69,59 @@ The guest picks a language, where the screen is not in theirs, and presses **Get
 
 It is the voucher as the counter shows it to a guest: the network, the square a phone's camera reads to join it, the code, and what the voucher gives. **Done** puts the button back for the next guest. A voucher that nobody clears goes off the screen by itself after a minute, so the next person does not find it there.
 
-The screen wears the site's name and logo, and follows them when they are changed: [[The-site]]. It starts in the language last picked on it, or the site's.
+The screen wears the site's name and logo, or a logo of its own, and follows them when they are changed. It starts in the language last picked on it, or the site's.
+
+## Unlocked or protected
+
+**Unlocked** is the screen by the door: whoever presses the button has a voucher. **Protected** is the screen somebody looks after, on a ward, at a porter's desk, in a back office: the button is pressed, a keypad stands on the screen, and the voucher comes once the screen's PIN is typed. The PIN is typed for each voucher; nothing stays unlocked behind it.
+
+<p align="center"><img src="images/satellite-keypad.png" width="900" alt="The keypad on a protected screen: Type the PIN of this screen, four dots for the four digits typed so far, the digits one to nine in three rows, then Delete, zero and OK, and Cancel under them"></p>
+
+| On the keypad | What it does |
+| --- | --- |
+| The digits | Type the PIN. What is typed shows as dots. |
+| **Delete** | Takes the last digit back. |
+| **OK** | Asks for the voucher. It can be pressed once six digits are typed. |
+| **Cancel** | Puts the button back, with nothing asked. |
+
+A screen with a keyboard takes the digits from it too, with Backspace, Enter and Escape for the three keys. Left alone for a minute, the keypad gives way to the button.
+
+The PIN is the **screen's own**: it belongs to the screen and to whoever looks after it, not to a person. The list of vouchers goes on naming the screen. Choose it where you adopt the screen, under **For a PIN typed on the screen, each time (protected)**, and give it to the people who are to use it.
+
+- It is held to the rules of a PIN you type for the front desk: digits only; six at least, eight on a unit at the extended level, twelve at most; not one digit or one group of digits repeated; not digits that count up or down. [[The-front-desk]] has the table.
+- The form shows it as you type it. Once it is saved the usher shows it to nobody, you included: it keeps a hash of it, as of a password.
+- **Five wrong PINs in a row** hold the screen's PIN for fifteen minutes. The screen says so on its button, and how long is left. A new PIN, set on **Satellites**, lifts the hold at once.
+- To change it, press **Change** in the screen's row and type another. Left empty, the screen keeps the PIN it has.
+- To unlock the screen, choose **At the press of its button (unlocked)** in the same form. The PIN is forgotten; protected again, the screen is given a new one.
+
+The screen needs nothing done to it. It learns that it is protected, or unlocked again, the next time it tells the usher that it is there, which is within half a minute.
+
+## The voucher types a screen gives
+
+A satellite gives the **default** voucher type, whichever type that is at the time. A protected one can give other types in its place: the week for a contractor on a floor's own screen, say, beside the day for a visitor. Under **Voucher types it gives**, choose **These types** and tick them.
+
+<p align="center"><img src="images/satellite-types.png" width="900" alt="A screen that gives two voucher types, under a logo of its own on a light plate: Choose a Wi-Fi voucher, and a button each for Day guest, 1 day, one device, and Week, 7 days, 2 devices"></p>
+
+- The types to tick are the ones on offer at the counter that have **nothing to choose**: a type that asks for days or devices needs somebody to say them, and a screen asks nothing. [[Voucher-types]] has what a type is.
+- A screen with **one** type shows one button, as with the default. With **several** it shows a button for each, with the type's name and what a voucher of it gives, in the order the types have on **Voucher types**.
+- The ticks are offered only for a **protected** screen, and the form says why: an open screen that gave a week's voucher would give it to whoever walked past. To give a screen types, protect it; to unlock it, give it the default.
+- A type that is disabled or deleted is shown and given no longer, at once. A screen with none of its types left gives the default until one is back.
+- All the types of a screen count against its one **limit** an hour.
+- The list of vouchers names the type of each voucher, as it does for a voucher from the counter.
+
+## A logo of its own
+
+A screen wears the site's logo ([[The-site]]) unless you give it one of its own. For premises that serve several companies, each company's screens can stand under that company's logo, on one usher.
+
+Under **Logo on the screen**, choose **A logo of its own** and then **Choose a picture**. Any picture will do, of any size; it is cropped there and then, as on the page Site: [the cropper](The-site#the-logo) is the same. Under the cropper the form shows the logo as the screen will wear it, on a dark page and on a light one.
+
+- The screen shows the logo **large, in the middle, above its button**. A logo may be as tall as it is wide.
+- With a logo of its own a screen shows **no name of the site**: the logo says whose screen it is.
+- A logo that the page would swallow, dark lines on a dark page, is put on a **light plate**, and a pale one on a light page on a dark plate. The screen sees that from the picture itself; there is nothing to set.
+- To change it, press **Change** and choose another picture. To go back to the site's, choose **The site's logo**.
+- What is kept is a PNG of 1024 by 512 pixels and 256 KiB at most, as for the site. The page makes any picture that.
+
+A screen does not fetch its logo each time it asks the usher. It is told which picture it wears, by a stamp, with what it asks every half minute, and fetches the picture only when that is another one; so a new logo shows on the screen within half a minute, and a thousand screens cost the usher no more than one.
 
 ## The page Satellites
 
@@ -70,10 +135,13 @@ Each satellite has a row:
 | Seen just now / Last seen *moment* | A satellite tells the usher every half minute that it is there. "Seen just now" is within a minute and a half. "Not seen since the usher was started" is a screen that has not asked since the last restart: switched off, or off the network. |
 | This hour: *n* of *limit* vouchers | What it handed out within the last hour, and how many it may. |
 | switched off | It hands out nothing until it is switched on again. |
+| protected | It gives a voucher for its PIN. |
+| Gives: *types* | The voucher types it was given. A screen that gives the default says nothing here. |
+| A logo of its own | It wears its own logo, and not the site's. |
 
 And three buttons:
 
-- **Change** opens the name, where it stands, and **Vouchers in an hour**, a whole number from 1 to 1000. The screen is told its new name the next time it asks.
+- **Change** opens the name, where it stands, **Vouchers in an hour**, a whole number from 1 to 1000, and the three settings of the screen: unlocked or protected with its PIN, the voucher types, and the logo. The screen is told what was changed the next time it asks.
 - **Switch off** stops the screen at once. It says "This screen is switched off. Please ask at the front desk." and has no button. **Switch on** brings the button back within a minute. Use it for a screen that is to rest: at night, or while a room is closed.
 - **Remove** asks once more, and then the screen is no satellite: within a minute it shows a code again, and its part in the usher is over. Use it for a screen that is given up, lost or stolen. What it handed out stays written down.
 
@@ -83,7 +151,7 @@ A screen that anyone may press is held to a number: **twenty vouchers in any hou
 
 Only vouchers that were handed out count. The count is kept while the usher runs, and starts anew when the usher is started again.
 
-Set the number to what the place sees in a busy hour, and no higher. Every voucher lets a device on to the network for as long as the default type says.
+Set the number to what the place sees in a busy hour, and no higher. Every voucher lets a device on to the network for as long as its type says.
 
 ## What was handed out, and where
 
@@ -95,9 +163,9 @@ The name is the one the satellite had at that moment.
 
 ## What a satellite cannot do
 
-It asks the usher for three things: the default voucher, what the site is called, and whether it is still a satellite. Everything else is refused it, however it is asked: every other voucher type, the vouchers, the controller, the network, the people, the other satellites, its own limit. It is not only that its page has no way to ask. [[Who-may-ask]] has the list, and how it is held.
+It asks the usher for four things: a voucher of the default type or of a type it was given, what the site is called, whether it is still a satellite, and the logo it wears. Everything else is refused it, however it is asked: every voucher type it was not given, the vouchers, the controller, the network, the people, the other satellites, its own limit, its own PIN. It is not only that its page has no way to ask. [[Who-may-ask]] has the list, and how it is held.
 
-What the screen keeps is a secret the usher gave it when it first showed its code, and the language last picked. Both are kept by its browser, for the usher's address. The secret is good for the three things above and for nothing else, and stops being good the moment the satellite is switched off or removed.
+What the screen keeps is a secret the usher gave it when it first showed its code, and the language last picked. Both are kept by its browser, for the usher's address. The secret is good for the four things above and for nothing else, and stops being good the moment the satellite is switched off or removed. The screen's PIN is not kept on the screen at all: it is typed, sent with the one request, and judged by the usher.
 
 > **A browser that forgets.** A browser set to clear what sites keep when it closes, as a private window does and some kiosk modes do, comes back as a screen nobody adopted: it shows a code, and its row on **Satellites** says when it was last seen and no more. Set the screen's browser to keep site data for the usher's address. Then remove the old row and adopt the screen again.
 
@@ -111,6 +179,10 @@ What the screen keeps is a secret the usher gave it when it first showed its cod
 | This screen has given out as many vouchers as it may in an hour. Try again in *n* minutes. | Under the line above: its limit. Raise it under **Change**, where the place needs more. |
 | A code, on a screen that was a satellite | It was removed, or its browser forgot what it kept: see "A browser that forgets" above. |
 | This screen is switched off. Please ask at the front desk. | Switched off on **Satellites**. |
+| Type the PIN of this screen | The screen is protected. Whoever looks after it types its PIN. |
+| That is not the PIN of this screen. | On the keypad: type it again. Five wrong ones in a row hold the PIN. |
+| Too many wrong PINs. Try again in *n* minutes. | Under the line "No voucher can be given just now": the screen's PIN is held. Wait, or set a new PIN on **Satellites**, which lifts the hold. |
+| This screen does not give that voucher type. | Its types were changed a moment ago. The buttons follow by themselves. |
 | The usher does not answer. Trying again. | The usher was not reached. The screen keeps trying, and shows its button again by itself. |
 
 ## What the page Satellites can say
@@ -124,6 +196,13 @@ What the screen keeps is a secret the usher gave it when it first showed its cod
 | There is a satellite called *name* already. | Give this one another name. |
 | That name is too long: 64 characters at most. | Shorten it. The same is said of where it stands. |
 | A satellite hands out from 1 to 1000 vouchers an hour. | The number under **Vouchers in an hour** is outside that. |
+| Type a PIN for the screen. | Protected was chosen, and the screen has no PIN yet. |
+| A PIN is digits only. / A PIN is 6 digits at least; this one has *n*. / A PIN is 12 digits at most. / A PIN is not one digit, or one group of digits, repeated. / A PIN is not digits that count up or down. | The PIN you typed for the screen breaks one of the rules a typed PIN is held to. Type another. |
+| Tick a voucher type, or let the screen give the default. | **These types** was chosen, and none is ticked. |
+| No voucher type with nothing to choose is on offer. | There is none to tick yet: define one, or enable one, on [[Voucher-types]]. |
+| A satellite that is unlocked gives the default voucher type alone. Protect it with a PIN to give it types of its own. | Types and unlocked were asked for together. The form does not offer that; it is the usher's answer to whatever asks it all the same. |
+| Choose a picture for the logo, or let the screen wear the site's. | **A logo of its own** was chosen, and no picture. |
+| This file is no picture this browser can show. / Nothing is drawn in this picture. | The file chosen for the logo: see [[The-site]]. |
 | *name* is switched off, and hands out nothing. / *name* is switched on. | Done, and the screen follows. |
 | *name* is removed. | The screen shows a code again. |
 | There is no such satellite any more. | Someone else removed it while this page was open. |

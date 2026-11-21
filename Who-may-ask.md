@@ -71,26 +71,32 @@ A satellite is a screen with one button, which a guest presses: [[Satellites]]. 
 | What a satellite asks | The answer |
 | --- | --- |
 | The usher's pages | Served, as to anyone. |
-| The default voucher | Handed out, and written down under the satellite's name, until it has handed out as many as it may in an hour. What the screen sends with the request is not read: no type, no number of days, no name. |
-| What the site is called, its logo, its time zone and its language | Told. The screen wears them. |
-| Whether it is still a satellite | Told, with its name and its limit. Asking is also how the usher knows when it was last seen. |
-| Any other voucher type, and the types on offer | Refused. |
+| The default voucher | Handed out, and written down under the satellite's name, until it has handed out as many as it may in an hour. At a protected satellite, for its PIN and not without. What the screen sends with the request is not read, but for the PIN: no type, no number of days, no name. |
+| A voucher of a type that is named | Handed out the same way, where the type is one the satellite was given and is on offer. Refused, with the words "This screen does not give that voucher type.", for any other type, and at every satellite that gives the default. |
+| What the site is called, its time zone and its language | Told. The screen wears them. |
+| Whether it is still a satellite | Told, with its name, its limit, whether it is protected, its own voucher types, and a stamp of the logo it wears. Asking is also how the usher knows when it was last seen. |
+| The logo it wears, its own or the site's | Given, as a picture, by the stamp it was told. No other satellite's. |
+| The types on offer, beyond its own | Refused. |
 | How many vouchers are set aside | Refused. |
 | The controller, the Wi-Fi networks, the site's settings | Refused, read and written. |
 | The controller's vouchers, the vouchers set aside, what was handed out | Refused. |
 | The people, and who it is itself to them | Refused. |
-| The satellites: the others, its own name, its own limit | Refused. |
+| The satellites: the others, its own name, its own limit, its own PIN or types | Refused. |
 | What stands on which page, and every other operation of the program underneath, read or written | Refused. |
 | The line over which a page hears what happens | Refused. It asks again every half minute instead. |
 
 It is held twice over, as the front desk is:
 
-- **At the door.** The gate's list for a satellite is the rows above that are answered. It writes the request for the default voucher anew, with the satellite's name on it and nothing else, and counts it against the satellite's hour before handing it on.
-- **In the pass itself.** A satellite's pass is good, to the program underneath, for asking the usher's parts and for the default voucher. It is not good for what the front desk's pass issues with, so the program refuses it every other voucher type by itself, and with them everything that sets a unit up or reads what it keeps.
+- **At the door.** The gate's list for a satellite is the rows above that are answered. It writes the request for a voucher anew, with the satellite's name on it, the type where one is named, and nothing else, and counts it against the satellite's hour before handing it on. A type is handed on only where it is one the satellite was given.
+- **In the pass itself.** A satellite's pass is good, to the program underneath, for asking the usher's parts and for the default voucher. It is not good for what the front desk's pass issues with, so the program refuses it every other voucher type by itself, and with them everything that sets a unit up or reads what it keeps. Only a protected satellite that was given types has a pass that is good for a type that is named; when a satellite is changed so that its pass should be good for more or for less, the pass it has is ended, and the screen fetches another by itself.
+
+**A protected satellite's PIN** is judged at the door and goes no further. The gate takes it off the request, holds it against the satellite's own, and hands on a request that carries none: the program underneath and the usher's parts never see a PIN, and none is written to a log or to the record. It is kept as a password is, as an Argon2id hash. Five wrong PINs in a row hold that screen's PIN for fifteen minutes, whoever types; a new PIN lifts the hold. A wrong PIN and a held one are refused with the answer 403 and 429, under words of their own, and count for nothing against the screen's limit. A satellite whose record does not say that it is unlocked is taken for protected: one that cannot be read as either gives nothing away.
+
+**Types of its own are a protected satellite's.** The usher refuses to keep them on an unlocked one, and where a file was changed by hand so that an unlocked one has them all the same, it goes by none: such a screen is given the default, its pass is good for no named type, and it is told of none.
 
 Its secret is 256 bits made at random. The usher keeps the secret's SHA-256, in a file only its own account can read, and never the secret; a number that long is not guessed, so nothing holds a screen after wrong tries. A satellite that is switched off or removed is refused at the very next request, and its secret with it.
 
-How this is held: a test adopts a screen and asks, as that satellite, every operation the program underneath lists, four ways each, every request of every part of the usher, and every route of the usher's own; all are refused but the rows that say otherwise. A second check was made by hand: with the gate's list widened for a moment, the program underneath refused a satellite's pass every request of the usher's parts by itself but three: the default voucher and what the site is called, which are a satellite's to ask, and how many vouchers are set aside, which the gate refuses it.
+How this is held: a test adopts a screen and asks, as that satellite, every operation the program underneath lists, four ways each, every request of every part of the usher, and every route of the usher's own; all are refused but the rows that say otherwise. A second check was made by hand: with the gate's list widened for a moment, the program underneath refused a satellite's pass every request of the usher's parts by itself but three: the default voucher and what the site is called, which are a satellite's to ask, and how many vouchers are set aside, which the gate refuses it. And a third, for the types: with the gate's check of them taken away for a moment, the program underneath refused a named type to a satellite that gives the default, by itself; to one that was given types it handed on any type that was named, so which types a satellite gives is held by the gate, and that it gives named types at all is held twice. Tests hold the rest: a protected satellite and its PIN, the types a satellite is given, one that is unlocked with types in a file changed by hand, and that no PIN reaches anything behind the gate.
 
 ## Who handed a voucher out
 
@@ -101,9 +107,10 @@ Every voucher the usher hands out is written down with who handed it out. The us
 - **A password is kept as a hash**, made with Argon2id, in a file only the usher's own account can read. The password itself is never kept and never written to a log. A PIN is kept the same way.
 - **A PIN is the usher's making**, unless an administrator sets one. Made, it is six digits at random, eight at the extended level, shown once to the administrator who has it made. Set by an administrator, it is held to rules that keep it from being the first that is guessed, and is shown to nobody once it is saved. Its person cannot change it either way: [[The-front-desk]].
 - **A wrong name and a wrong password are answered alike**, word for word, and take as long: nobody learns from the form who can sign in.
-- **Five wrong passwords or PINs in a row hold a name for fifteen minutes**, whoever tries and from wherever. That also means anyone who reaches the unit can hold a name for that long; it is one reason to let only the networks the usher is used from reach it.
+- **Five wrong passwords or PINs in a row hold a name for fifteen minutes**, whoever tries and from wherever. That also means anyone who reaches the unit can hold a name for that long; it is one reason to let only the networks the usher is used from reach it. A new password or PIN lifts the hold at once.
 - **A unit is set up once.** A second setting up is refused.
 - **A satellite's secret is the usher's making**, 256 bits at random, given to the screen when it first asks for a code and kept there by its browser. The usher keeps its SHA-256. It is shown on no page, to nobody.
+- **A protected satellite's PIN is an administrator's choosing**, held to the rules of a PIN typed for the front desk, kept as an Argon2id hash, and shown to nobody once it is saved. It is typed on the screen for each voucher and is kept nowhere on the screen.
 
 ## What a session is good for, and when it ends
 
@@ -112,7 +119,7 @@ An administrator's session is good for everything on the usher's pages, and for 
 A session ends at once:
 
 - when **Sign out** is pressed;
-- when a new password is set for that person, or a new PIN made, by anyone;
+- when a new password is set for that person, or a new PIN made, by anyone: on the page **People**, or, for an administrator, on the unit itself by whoever keeps it ([[A-forgotten-password]]);
 - when the person is removed from the people;
 - when whoever has the unit's files takes the people away, or puts others in their place;
 - for a satellite: when it is switched off or removed, and when its secret is exchanged for a new session, which a screen does by itself before the twelve hours of the one it has are up.

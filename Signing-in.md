@@ -35,11 +35,11 @@ The form to sign in comes back by itself when a session has ended: its time is u
 
 The form is one a browser and a password manager recognise. Either can keep the name and the password and fill them in, and that is a good way to keep a long password. The usher never sees or keeps the password itself, only a hash of it.
 
-Changing your own password is on the page [[People]]. A password that is lost: [[A-forgotten-password]].
+Changing your own password is on the page [[People]]. A password that is lost is replaced by a new one, by another administrator or, where there is none, by whoever keeps the unit: [[A-forgotten-password]].
 
 ## Wrong tries
 
-Five wrong passwords in a row for a name hold that name for fifteen minutes, and so do five wrong PINs. The form then says how long to wait. The right one, typed before the fifth wrong one, clears the count.
+Five wrong passwords in a row for a name hold that name for fifteen minutes, and so do five wrong PINs. The form then says how long to wait. The right one, typed before the fifth wrong one, clears the count. A new password or PIN lifts the hold at once, so that whoever is given one is not kept waiting.
 
 The usher says the same thing for a name it does not know and for a wrong password, so that nobody learns from the form who can sign in.
 
@@ -49,7 +49,7 @@ The usher says the same thing for a name it does not know and for a wrong passwo
 | --- | --- |
 | Type your name and your password or PIN. | One of the two was left empty. Nothing was sent. |
 | The name, or the password or PIN, is wrong. | One of the two is not right. Type them again. |
-| Too many wrong tries. Wait *n* minutes and try again. | Five wrong passwords or PINs in a row were typed for this name. Wait, or ask an administrator to set a new password or make a new PIN for you: that lifts the hold. |
+| Too many wrong tries. Wait *n* minutes and try again. | Five wrong passwords or PINs in a row were typed for this name. Wait, or ask an administrator to set a new password or make a new PIN for you: that lifts the hold. Where there is no other administrator: [[A-forgotten-password]]. |
 | The usher cannot let anyone in just now. Try again in a moment. | The usher is still starting. Try again. |
 | The usher does not answer. | The unit is not reached: it is off, the service is stopped, or the network is in the way. |
 

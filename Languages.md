@@ -13,6 +13,8 @@ The usher speaks eleven languages, and whoever stands at a screen chooses one be
 
 On the screen each language stands under the name it calls itself, in its own letters.
 
+The translations were made for the usher, and not every one has been read by someone whose language it is. Whoever finds a text that reads wrong in their language can put it right: [[Translating]] says how.
+
 <p align="center"><img src="images/language-polish.png" width="900" alt="The counter in Polish: the menu, the voucher types and the list of languages in the bar set to Polski"></p>
 
 ## Choosing a language before anything else

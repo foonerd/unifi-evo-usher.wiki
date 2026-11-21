@@ -14,7 +14,7 @@ Everything else is the same at both: signing in is the one way in, a password an
 
 ## Which one
 
-**The ordinary level** fits a unit that stands where only the people it is meant for reach it before it is set up: a parish office, a small hotel, a home with a proper network, a site whose management network is closed to guests. Whoever opens the new unit first sets it up, and from then on it takes a name and a password. Nothing has to be read off the unit, and nothing has to be typed that cannot be remembered.
+**The ordinary level** fits a unit that stands where only the people it is meant for reach it before it is set up: a small office, a small hotel, a home with a proper network, a site whose management network is closed to guests. Whoever opens the new unit first sets it up, and from then on it takes a name and a password. Nothing has to be read off the unit, and nothing has to be typed that cannot be remembered.
 
 **The extended level** fits a unit that others can reach before its administrator has opened it, or a site whose rules ask for more. Setting the unit up then takes a code that only someone with the unit itself, or its files, can read. Sessions are shorter, and no browser stays signed in after it is closed.
 
@@ -70,8 +70,10 @@ At the extended level the form that sets the usher up has one more field, **The 
 
 The code is asked once, when the unit is set up, and by nothing after that: people sign in with a name and a password at both levels. Five wrong codes in a row hold the code for fifteen minutes.
 
+A new password that whoever keeps the unit sets on the unit itself takes no code: whoever can run that command can read the code as well. It is held to the level's length of a password, as every password is; on a unit installed from a package the level is named with the command, as [[A-forgotten-password]] shows.
+
 At the ordinary level the unit makes no code, and asks for none.
 
 ## How it is held
 
-Each row of the table at the top is held by the repository's tests. A unit installed from a package is run at both levels by [`scripts/prove-unit.sh`](https://github.com/foonerd/unifi-evo-usher/blob/main/scripts/prove-unit.sh): it makes no code at the ordinary level, and at the extended one refuses to be set up without its code, with a wrong one, and with a password of fifteen characters. A unit in a container is run at both by [`scripts/prove-proxy.sh`](https://github.com/foonerd/unifi-evo-usher/blob/main/scripts/prove-proxy.sh).
+Each row of the table at the top is held by the repository's tests. A unit installed from a package is run at both levels by [`scripts/prove-unit.sh`](https://github.com/foonerd/unifi-evo-usher/blob/main/scripts/prove-unit.sh): it makes no code at the ordinary level, and at the extended one refuses to be set up without its code, with a wrong one, and with a password of fifteen characters; the command that sets an administrator a new password on the unit refuses fifteen characters too, where it is told the extended level. A unit in a container is run at both by [`scripts/prove-proxy.sh`](https://github.com/foonerd/unifi-evo-usher/blob/main/scripts/prove-proxy.sh).

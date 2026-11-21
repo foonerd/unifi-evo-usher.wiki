@@ -56,6 +56,15 @@ What the usher refuses has a text too, under `refusal.` and the code of the refu
 
 `{words}` in such a text is what the usher said itself, in English: a detail of the controller's or of the network that has no translation. Keep it where it stands, in brackets.
 
+## Correcting a translation
+
+The translations were made for the usher, and not every one has been read by someone whose language it is. A text that reads wrong, or that no one would say that way, is put right by whoever reads the language:
+
+- an issue that names the language, the key or the text as it stands on the screen, and the better text is enough;
+- a pull request changes the text in the language's file and nothing else. The keys, the names in braces and the forms for a count stay as they are; `scripts/check.sh` says where one was lost.
+
+A word that names a thing of the usher's, as the voucher, the satellite or the front desk, is the same word wherever the language's file says it: a correction of such a word is made at every place it stands.
+
 ## What the check holds
 
 `scripts/check.sh` fails where a language is not whole, and says what is missing:

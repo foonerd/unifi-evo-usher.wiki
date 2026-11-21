@@ -49,6 +49,9 @@ The usher has eight pages, and each has a page here.
 - Shows the square a phone joins the network from, where the network is joined without a passphrase.
 - Keeps vouchers that were set aside ahead on the unit and hands those out first, also while the controller cannot be reached.
 - Lets guests help themselves at a satellite: any screen with a browser, adopted by an administrator with the code it shows, with one button that hands out the default voucher. Each is held to so many vouchers an hour, is switched off or removed from one page, and can ask the usher for nothing else.
+- Protects a satellite with a PIN where it is to be supervised: a keypad on the screen, the PIN typed for each voucher. A protected screen can be given voucher types of its own, a button for each, for the floor that sees contractors as well as visitors.
+- Gives each satellite the site's logo or one of its own, for premises that serve more than one company, and shows it large, on a plate where the page would swallow it.
+- Takes any picture for a logo, of any size, and crops it on the page: a frame to drag, a button that trims the empty edges, and the page makes it small enough itself.
 - Writes every hand-out down: which voucher, of which type, when, and who handed it out, or at which screen.
 - Wears a site's own name and logo, in the bar, on the form people sign in by and above the guest's voucher, and shows every time in the time zone the site keeps. An administrator sets them on one page; a unit in a container can be given the name and the time zone from its first start.
 - Speaks eleven languages. Whoever stands at a screen picks one before anything else, on the form to sign in or in the bar; a screen starts in the language last picked on it, and in English, or the site's own, where none was. What it refuses, it says in that language too. [[Translating]] says how a language is added.

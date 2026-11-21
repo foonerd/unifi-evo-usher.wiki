@@ -26,7 +26,9 @@ For an administrator who forgot theirs. Press **Set a new password** in their ro
 
 <p align="center"><img src="images/people-password.png" width="900" alt="The form that sets a new password for Ben, under the list of people"></p>
 
-They are signed out everywhere at once, and sign in with the new password from then on. Give it to them yourself. A new password also lifts the hold that five wrong tries put on a name.
+They are signed out everywhere at once, and sign in with the new password from then on. Give it to them yourself. A new password also lifts the hold that five wrong tries put on a name, at once.
+
+Where the only administrator forgot theirs, there is nobody to press the button. Whoever keeps the unit then sets the new password on the unit itself, with one command: [[A-forgotten-password]].
 
 ## Remove a person
 
@@ -59,4 +61,4 @@ Every other browser you were signed in at is signed out. The one you made the ch
 
 On the unit, in one file that only the usher's own account can read: `/var/lib/evo/state/usher/people.json`. It holds each person's name, what they may do, and a hash of their password or PIN, never a password or a PIN. It is part of what the unit keeps, and goes where that goes: into a backup, on to a new machine.
 
-When every password is lost, that file is the way back in: [[A-forgotten-password]].
+The file is the usher's own to write. When an administrator's password is lost and there is no other administrator, it is not edited by hand: the usher's program sets a new password in it, on the unit, for whoever keeps the unit. [[A-forgotten-password]] has the command, and what is left to do where even that cannot be run.

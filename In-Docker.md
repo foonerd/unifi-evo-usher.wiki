@@ -116,14 +116,22 @@ The same file goes after the Compose file of a unit behind a proxy. What the lev
 
 ## A lost password in a container
 
-The image has no shell. When every password is lost, a file that holds nobody is put in the place of the unit's people, and the unit is set up anew (**proven**):
+When an administrator's password is lost and there is no other administrator, the usher's own program sets a new one, in the container. It asks for the new password twice, and the unit is not stopped (**proven**):
+
+```sh
+docker compose exec usher /opt/evo/bin/evo-usher-steward --reset-password <name>
+```
+
+A container run without Compose is asked with `docker exec -it <container>` in the place of `docker compose exec usher`. The command is told the level as the container is, and writes as the image's account.
+
+Where even that cannot be done, the unit is set up anew. The image has no shell to remove a file with, so a file that holds nobody is put in the place of the unit's people (**proven**):
 
 ```sh
 echo '[]' > people.json
 docker compose cp people.json usher:/var/lib/evo/state/usher/people.json
 ```
 
-[[A-forgotten-password]] says what that does and what it leaves.
+[[A-forgotten-password]] says what each does and what it leaves.
 
 ## What it keeps
 

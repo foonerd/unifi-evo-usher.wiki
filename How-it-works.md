@@ -54,7 +54,7 @@ Everything is on the unit, under `/var/lib/evo/`, readable by the usher's own ac
 | The vouchers held | Code and identifier of each, by type. |
 | The record of hand-outs | Which voucher, of which type, when, held or made then, and who handed it out or at which satellite. The newest ten thousand. |
 | The people who sign in, each with what they may do and a hash of their password or PIN, and who is signed in | |
-| The satellites | Each with its name, where it stands, its limit, whether it is switched on, and the SHA-256 of its secret, never the secret. When each was last seen and what it handed out this hour are not kept: they start anew with the unit. [[Satellites]]. |
+| The satellites | Each with its name, where it stands, its limit, whether it is switched on, whether it is unlocked or protected, the voucher types it was given, and the SHA-256 of its secret, never the secret. Of a protected one, a hash of its PIN, never the PIN. A logo of its own is a file beside them. When each was last seen and what it handed out this hour are not kept: they start anew with the unit. [[Satellites]]. |
 | The site's name, its time zone and its logo | The logo as the PNG file it was given. [[The-site]]. |
 | Its own certificate authority | What the usher's HTTPS certificate is signed by. |
 

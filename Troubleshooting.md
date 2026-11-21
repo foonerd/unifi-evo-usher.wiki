@@ -24,13 +24,13 @@ The right end of the bar says how the page stands with the usher.
 
 | Message | What to do |
 | --- | --- |
-| The form **Set up this usher** is shown | Nobody has set this usher up yet. Whoever fills it in is its first administrator: [[Setting-up]]. On a unit you set up before, it means the list of people was taken away on the unit: [[A-forgotten-password]]. |
+| The form **Set up this usher** is shown | Nobody has set this usher up yet. Whoever fills it in is its first administrator: [[Setting-up]]. On a unit you set up before, it means the list of people was taken away on the unit, which is the last resort for a lost password: [[A-forgotten-password]]. |
 | Type your name. / Type a password. / Type your name and your password or PIN. | A field was left empty. Nothing was sent. |
 | The two passwords are not the same. Type them again. | The second password does not match the first. |
 | A password is 12 characters at least; this one has *n*. A few words in a row are easy to remember and long enough. | Choose a longer one. At the extended level it says 16. |
 | A password is not the name itself. | Choose another. |
 | The name, or the password or PIN, is wrong. | One of the two is not right; the usher does not say which. Names are not told apart by capital letters, passwords are. A PIN is digits only, typed without spaces. |
-| Too many wrong tries. Wait *n* minutes and try again. | Five wrong passwords or PINs in a row were typed for this name, by you or by someone else. Wait, or have an administrator set a new password or make a new PIN for you, which lifts the hold. |
+| Too many wrong tries. Wait *n* minutes and try again. | Five wrong passwords or PINs in a row were typed for this name, by you or by someone else. Wait, or have an administrator set a new password or make a new PIN for you, which lifts the hold at once. Where you are the only administrator and cannot wait, a new password set on the unit itself lifts it too: [[A-forgotten-password]]. |
 | A PIN is digits only. / A PIN is 6 digits at least; this one has *n*. / A PIN is 12 digits at most. / A PIN is not one digit, or one group of digits, repeated. / A PIN is not digits that count up or down. | On **People**, in **Set a PIN**: the PIN you typed for a person at the front desk breaks one of the rules a typed PIN is held to. Type another, or press **Make a new PIN** and let the usher make one: [[The-front-desk]]. |
 | That is an administrator's to do. The front desk hands out vouchers. | You are signed in as a person at the front desk, and asked for something that is not the counter's. Ask an administrator: [[The-front-desk]]. |
 | After an update, everyone is asked to sign in again | Once, on the update that brought the front desk: a session from before is not good for what the pages now ask. Sign in as before. |
@@ -40,7 +40,9 @@ The right end of the bar says how the page stands with the usher.
 | The usher cannot let anyone in just now. Try again in a moment. | The usher is still starting. If it stays, look at the service's log: `journalctl -u evo`. |
 | The form to sign in comes back while you work | The session has ended: its time is up, a new password was set for you, or you were removed. Sign in again; the page under the form is as you left it. |
 | The form to sign in comes back after every restart of the browser | That is how it is meant: tick **Keep me signed in on this device** on a browser that is yours alone. [[Signing-in]]. |
-| The password is lost | [[A-forgotten-password]]. |
+| This usher cannot read the list of its people, so nobody can sign in or set it up. Whoever keeps the unit can put that right on the unit itself. | The file the usher keeps its people in is there, and is damaged or belongs to another account. Nobody is let in and the unit is not set up over it; satellites go on handing out vouchers. The usher's log, `journalctl -u evo`, says which file and why. Put the file right or put back a copy that reads, and the form to sign in is back by itself: [[A-forgotten-password]]. |
+| The password is lost | Another administrator sets a new one on **People**. Where there is none, whoever keeps the unit sets one on the unit itself, with one command, and the usher is not stopped: [[A-forgotten-password]]. |
+| After an update a page still looks or behaves as before | A page that was open through the update is the old one still: load it again. Nothing needs clearing: the usher has a browser ask for each of its files every time, so a page opened after an update is made of the new ones. |
 | The browser warns about the certificate | The usher's certificate is signed by an authority of its own and names the unit `localhost`. See [[Signing-in]] and [[Certificates]]. |
 | The unit does not start after its level was set | `USHER_SECURITY` is `standard` or `extended`; anything else stops the start, and the service's log says so: `journalctl -u evo`. |
 
@@ -127,6 +129,12 @@ On the screen itself. [[Satellites]] has what the page **Satellites** says.
 | This screen has given out as many vouchers as it may in an hour. Try again in *n* minutes. | Its limit, twenty an hour unless another was set. Raise it under **Change** on **Satellites** where the place needs more. |
 | The controller could not be asked just now. (...) | With no voucher set aside for the default type, one has to be made, and the controller is away. Setting vouchers aside on **Vouchers** keeps a satellite handing out meanwhile. |
 | This screen is switched off. Please ask at the front desk. | It was switched off on **Satellites**. **Switch on** brings the button back within a minute. |
+| Type the PIN of this screen, and a keypad | The screen is protected: it gives a voucher for its PIN, which whoever looks after it types. An administrator sets or changes the PIN, or unlocks the screen, under **Change** on **Satellites**. |
+| That is not the PIN of this screen. | The PIN typed is not the screen's. Type it again; five wrong ones in a row hold it. |
+| Too many wrong PINs. Try again in *n* minutes. | Five wrong PINs in a row were typed at this screen. Wait, or have an administrator set a new PIN for the screen on **Satellites**, which lifts the hold at once. |
+| This screen does not give that voucher type. | The types the screen gives were changed a moment ago, or the type was taken off offer. The buttons follow by themselves within half a minute. |
+| A screen shows one button where it should show several | None of the types it was given is on offer any more, so it gives the default; or it was unlocked, and an unlocked screen gives the default alone. Look at its row on **Satellites** and at [[Voucher-types]]. |
+| The logo does not show, or the old one still does | A new logo reaches a screen within half a minute. A screen that shows none wears none: neither one of its own nor the site's. |
 | The usher does not answer. Trying again. | The screen does not reach the usher: the unit is off, or the network is in the way. The screen keeps trying and comes back by itself. |
 | That is not a satellite's to ask. A satellite hands out the default voucher. | Not shown by a satellite's own page. It is the answer to anything else asked with a satellite's pass: [[Who-may-ask]]. |
 | A browser's warning about the certificate, before the page | The screen's browser does not know the usher's authority: [[Certificates]]. |
