@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="t d">
+<title id="t">One usher, any size</title>
+<desc id="d">The same program in four sizes: one machine that is server and screen; a front desk and a screen by the door; a whole building with many desks and a screen on every floor; and many tenants, each with screens under a logo of their own. Every screen is a browser, and one unit keeps up to 4096 of them.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0e14"/><stop offset="1" stop-color="#0e1c2b"/></linearGradient>
+  <radialGradient id="glow" cx="0.85" cy="0.05" r="0.7"><stop offset="0" stop-color="#5cc8ff" stop-opacity="0.16"/><stop offset="1" stop-color="#5cc8ff" stop-opacity="0"/></radialGradient>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5cc8ff"/></marker>
+  <marker id="arrowq" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#aeb6c4"/></marker>
+  <symbol id="mark" viewBox="0 0 32 32"><path fill="#5cc8ff" d="M6 7h20a3 3 0 0 1 3 3v3a3 3 0 0 0 0 6v3a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3v-3a3 3 0 0 0 0-6v-3a3 3 0 0 1 3-3z"/><path fill="none" stroke="#06121c" stroke-width="1.9" stroke-linecap="round" d="M10.34 15.84a8 8 0 0 1 11.32 0M12.82 18.32a4.5 4.5 0 0 1 6.36 0"/><circle fill="#06121c" cx="16" cy="21.5" r="1.5"/></symbol>
+</defs>
+<style>
+  text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif; fill: #f2f2f5; }
+  .h1 { font-size: 34px; font-weight: 700; }
+  .h2 { font-size: 21px; font-weight: 700; }
+  .p { font-size: 16px; fill: #aeb6c4; }
+  .s { font-size: 14px; fill: #aeb6c4; }
+  .b { font-size: 16px; font-weight: 600; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 15px; fill: #f2f2f5; }
+  .tag { font-size: 12.5px; font-weight: 700; letter-spacing: 0.06em; }
+  .card { fill: #121821; stroke: #2a3444; stroke-width: 1.5; }
+  .line { stroke: #5cc8ff; stroke-width: 2.5; fill: none; }
+  .quiet { stroke: #aeb6c4; stroke-width: 2; fill: none; stroke-dasharray: 6 6; }
+  .num { font-size: 15px; font-weight: 700; fill: #06121c; }
+</style>
+<rect width="1200" height="640" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="640" rx="22" fill="url(#glow)"/>
+<use href="#mark" x="56" y="44" width="58" height="58"/>
+<text class="h1" x="128" y="72">One usher, any size</text>
+<text class="p" x="128" y="100">The same program, from a single machine to a building full of screens.</text>
+<rect class="card" x="60" y="150" width="240" height="330" rx="16"/>
+<rect x="118" y="196" width="124" height="88" rx="9" fill="none" stroke="#f2f2f5" stroke-width="3"/>
+<path d="M160 284v14h40v-14M146 302h68" stroke="#f2f2f5" stroke-width="3" fill="none" stroke-linecap="round"/>
+<use href="#mark" x="146.0" y="206" width="68" height="68"/>
+<text class="h2" x="180" y="402" text-anchor="middle">One machine</text><text class="s" x="180" y="430" text-anchor="middle">Server and screen in one:</text><text class="s" x="180" y="450" text-anchor="middle">a guest house, a cafe.</text>
+<rect class="card" x="340" y="150" width="240" height="330" rx="16"/>
+<path d="M460 232V262M408 262H512M408 262V286M512 262V282" stroke="#5cc8ff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<use href="#mark" x="432.0" y="176" width="56" height="56"/>
+<rect x="385" y="286" width="46" height="30" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="391" y="293" width="15.0" height="9" rx="3" fill="#5cc8ff"/><rect x="410.0" y="293" width="15.0" height="9" rx="3" fill="#2a3444"/><path d="M400.0 316v7h16v-7M394.0 325h28" stroke="#f2f2f5" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<rect x="499" y="282" width="26" height="36" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="504" y="297.0" width="16" height="7" rx="3" fill="#5cc8ff"/>
+<text class="s" x="408" y="350" text-anchor="middle">the desk</text><text class="s" x="512" y="350" text-anchor="middle">the door</text>
+<text class="h2" x="460" y="402" text-anchor="middle">A desk and a door</text><text class="s" x="460" y="430" text-anchor="middle">Reception hands out vouchers;</text><text class="s" x="460" y="450" text-anchor="middle">a tablet serves the door.</text>
+<rect class="card" x="620" y="150" width="240" height="330" rx="16"/>
+<path d="M740 226V246M660 246H820M660 246V260M704 246V260M728 246V260M752 246V260M776 246V260M820 246V260" stroke="#5cc8ff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<use href="#mark" x="712" y="170" width="56" height="56"/>
+<rect x="639" y="260" width="42" height="28" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="645" y="267" width="13.0" height="9" rx="3" fill="#5cc8ff"/><rect x="662.0" y="267" width="13.0" height="9" rx="3" fill="#2a3444"/><path d="M652.0 288v7h16v-7M646.0 297h28" stroke="#f2f2f5" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<rect x="799" y="260" width="42" height="28" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="805" y="267" width="13.0" height="9" rx="3" fill="#5cc8ff"/><rect x="822.0" y="267" width="13.0" height="9" rx="3" fill="#2a3444"/><path d="M812.0 288v7h16v-7M806.0 297h28" stroke="#f2f2f5" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<rect x="694" y="260" width="20" height="28" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="699" y="271.0" width="10" height="7" rx="3" fill="#5cc8ff"/>
+<rect x="718" y="260" width="20" height="28" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="723" y="271.0" width="10" height="7" rx="3" fill="#5cc8ff"/>
+<rect x="742" y="260" width="20" height="28" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="747" y="271.0" width="10" height="7" rx="3" fill="#5cc8ff"/>
+<rect x="766" y="260" width="20" height="28" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="771" y="271.0" width="10" height="7" rx="3" fill="#5cc8ff"/>
+<rect x="645" y="314" width="20" height="26" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="650" y="324.0" width="10" height="7" rx="3" fill="#5cc8ff"/>
+<rect x="679" y="314" width="20" height="26" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="684" y="324.0" width="10" height="7" rx="3" fill="#5cc8ff"/>
+<rect x="713" y="314" width="20" height="26" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="718" y="324.0" width="10" height="7" rx="3" fill="#5cc8ff"/>
+<rect x="747" y="314" width="20" height="26" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="752" y="324.0" width="10" height="7" rx="3" fill="#5cc8ff"/>
+<rect x="781" y="314" width="20" height="26" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="786" y="324.0" width="10" height="7" rx="3" fill="#5cc8ff"/>
+<rect x="815" y="314" width="20" height="26" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="820" y="324.0" width="10" height="7" rx="3" fill="#5cc8ff"/>
+<rect x="645" y="346" width="20" height="26" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="650" y="356.0" width="10" height="7" rx="3" fill="#5cc8ff"/>
+<rect x="679" y="346" width="20" height="26" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="684" y="356.0" width="10" height="7" rx="3" fill="#5cc8ff"/>
+<rect x="713" y="346" width="20" height="26" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="718" y="356.0" width="10" height="7" rx="3" fill="#5cc8ff"/>
+<rect x="747" y="346" width="20" height="26" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="752" y="356.0" width="10" height="7" rx="3" fill="#5cc8ff"/>
+<rect x="781" y="346" width="20" height="26" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="786" y="356.0" width="10" height="7" rx="3" fill="#5cc8ff"/>
+<rect x="815" y="346" width="20" height="26" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="820" y="356.0" width="10" height="7" rx="3" fill="#5cc8ff"/>
+<text class="h2" x="740" y="402" text-anchor="middle">A whole building</text><text class="s" x="740" y="430" text-anchor="middle">Many desks, and a screen on</text><text class="s" x="740" y="450" text-anchor="middle">every floor, ward and entrance.</text>
+<rect class="card" x="900" y="150" width="240" height="330" rx="16"/>
+<path d="M1020 226V246M948 246H1092M948 246V262M1020 246V262M1092 246V262" stroke="#5cc8ff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<use href="#mark" x="992.0" y="170" width="56" height="56"/>
+<rect x="918" y="262" width="60" height="100" rx="10" fill="none" stroke="#2a3444" stroke-width="1.5"/>
+<circle cx="948" cy="280" r="7" fill="#0e7c86"/>
+<rect x="924" y="298" width="20" height="26" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="929" y="308.0" width="10" height="7" rx="3" fill="#5cc8ff"/>
+<rect x="952" y="298" width="20" height="26" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="957" y="308.0" width="10" height="7" rx="3" fill="#5cc8ff"/>
+<rect x="924" y="330" width="20" height="26" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="929" y="340.0" width="10" height="7" rx="3" fill="#5cc8ff"/>
+<rect x="952" y="330" width="20" height="26" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="957" y="340.0" width="10" height="7" rx="3" fill="#5cc8ff"/>
+<rect x="990" y="262" width="60" height="100" rx="10" fill="none" stroke="#2a3444" stroke-width="1.5"/>
+<rect x="1013" y="273" width="14" height="14" rx="2" fill="#e28a2b"/>
+<rect x="996" y="298" width="20" height="26" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="1001" y="308.0" width="10" height="7" rx="3" fill="#5cc8ff"/>
+<rect x="1024" y="298" width="20" height="26" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="1029" y="308.0" width="10" height="7" rx="3" fill="#5cc8ff"/>
+<rect x="996" y="330" width="20" height="26" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="1001" y="340.0" width="10" height="7" rx="3" fill="#5cc8ff"/>
+<rect x="1024" y="330" width="20" height="26" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="1029" y="340.0" width="10" height="7" rx="3" fill="#5cc8ff"/>
+<rect x="1062" y="262" width="60" height="100" rx="10" fill="none" stroke="#2a3444" stroke-width="1.5"/>
+<path d="M1092 272l8 15h-16z" fill="#aeb6c4"/>
+<rect x="1068" y="298" width="20" height="26" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="1073" y="308.0" width="10" height="7" rx="3" fill="#5cc8ff"/>
+<rect x="1096" y="298" width="20" height="26" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="1101" y="308.0" width="10" height="7" rx="3" fill="#5cc8ff"/>
+<rect x="1068" y="330" width="20" height="26" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="1073" y="340.0" width="10" height="7" rx="3" fill="#5cc8ff"/>
+<rect x="1096" y="330" width="20" height="26" rx="5" fill="#121821" stroke="#f2f2f5" stroke-width="2.2"/><rect x="1101" y="340.0" width="10" height="7" rx="3" fill="#5cc8ff"/>
+<text class="h2" x="1020" y="402" text-anchor="middle">Many tenants</text><text class="s" x="1020" y="430" text-anchor="middle">Each screen its own logo, PIN,</text><text class="s" x="1020" y="450" text-anchor="middle">voucher types and limit.</text>
+<text class="b" x="600" y="536" text-anchor="middle">Every screen is a browser: nothing is installed on it, and one unit keeps up to 4096 of them.</text>
+<text class="s" x="600" y="566" text-anchor="middle">A screen is adopted with a six-digit code, asks the unit over HTTPS every half minute, and is switched off from one page.</text>
+<text class="s" x="600" y="590" text-anchor="middle">Front desks sign in from a browser of their own. The UniFi controller stays where it is; only the unit holds its key.</text>
+</svg>
