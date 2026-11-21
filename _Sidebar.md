@@ -27,6 +27,7 @@ Once, for a site
 - [[Voucher-types]]
 - [[The-site]]
 - [[Languages]]
+- [[Settings-that-travel]]
 
 On a site's network
 

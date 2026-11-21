@@ -16,6 +16,7 @@ A request that comes without a pass the usher takes is refused at the door, befo
 | Whether the unit is set up, and how strict it is | Told. The form asks it, so as to show the right one. |
 | What the site is called, and its logo | Told. The form wears them. [[The-site]]. |
 | Setting the unit up | Open while the unit has nobody, and to nobody after that. At the extended level it takes the unit's code as well. |
+| Setting the unit up from the file of a unit that was moved | Open while the unit has nobody, as setting it up is, and to nobody after that. It takes the file and its passphrase, and the unit's code at the extended level; five wrong passphrases in a row are held for fifteen minutes. [[Settings-that-travel]]. |
 | Signing in | Open. It takes a name, and a password or a PIN. |
 | Which set of pages is in use | Told. The first page asks it, so as to open the right one. |
 | A code for a screen to be adopted by | Given, with a secret for the screen to keep. Neither is good for anything until an administrator, signed in, types the code: [[Satellites]]. The usher keeps 256 such screens waiting and no more, each for twenty minutes. |
@@ -29,6 +30,7 @@ A request that comes without a pass the usher takes is refused at the door, befo
 | The people: who there is, adding one, a new password or PIN, removing one | Refused. |
 | The satellites: which there are, adopting a screen, changing, switching off, removing one | Refused. |
 | The site: its time zone, and setting its name, its time zone or its logo | Refused. |
+| What travels: the settings as a file, everything as a file, a profile to apply | Refused. |
 | Every other operation of the program underneath, read or written | Refused. |
 | The line over which a page hears what happens | Refused. |
 
@@ -52,6 +54,7 @@ A person at the front desk has signed in, so the table above is not theirs. This
 | The controller, the Wi-Fi networks, the site's settings | Refused, read and written. |
 | The controller's vouchers, the vouchers set aside, what was handed out | Refused. |
 | The people, a new password, a new PIN | Refused, their own PIN among them. |
+| What travels: the settings as a file, everything as a file, a profile to apply | Refused. |
 | Every other operation of the program underneath, read or written | Refused. |
 | The line over which a page hears what happens | Refused. Their page asks again every half minute instead. |
 
@@ -81,6 +84,7 @@ A satellite is a screen with one button, which a guest presses: [[Satellites]]. 
 | The controller, the Wi-Fi networks, the site's settings | Refused, read and written. |
 | The controller's vouchers, the vouchers set aside, what was handed out | Refused. |
 | The people, and who it is itself to them | Refused. |
+| What travels: the settings as a file, everything as a file, a profile to apply | Refused. |
 | The satellites: the others, its own name, its own limit, its own PIN or types | Refused. |
 | What stands on which page, and every other operation of the program underneath, read or written | Refused. |
 | The line over which a page hears what happens | Refused. It asks again every half minute instead. |

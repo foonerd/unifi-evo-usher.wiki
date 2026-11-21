@@ -1,6 +1,6 @@
 # Usher
 
-This wiki describes unifi-evo-usher 0.3.22, as it stands on the main branch of [the repository](https://github.com/foonerd/unifi-evo-usher). What changed and when is in the [changelog](https://github.com/foonerd/unifi-evo-usher/blob/main/CHANGELOG.md).
+This wiki describes unifi-evo-usher 0.3.23, as it stands on the main branch of [the repository](https://github.com/foonerd/unifi-evo-usher). What changed and when is in the [changelog](https://github.com/foonerd/unifi-evo-usher/blob/main/CHANGELOG.md).
 
 The usher hands a guest a Wi-Fi voucher where the guest stands. A hotel's reception, an office's front desk or a venue's information point presses one button; the usher gets a voucher from the site's UniFi controller, shows the code, and shows a square the guest's phone reads to join the network. The controller's key stays in the usher. Nobody at the desk logs in to the controller, and nobody has to know how a voucher is made.
 
@@ -30,7 +30,7 @@ Then open `https://localhost:8443/`, go on past the browser's warning about the 
 | want guests to help themselves | [[Satellites]]: a screen with one button, by the door or in the lobby, which hands out the default voucher with nobody at it. |
 | want a look first, with no controller | [[A-demo]]: one command, a simulated controller, vouchers that open no network. |
 | set one up | [[Quick-Start]]: from nothing to the first voucher on the screen. Then [[Installing]] for what a unit is made of, and [[Setting-up]] for the first time it is opened. |
-| look after one | [[Voucher-types]], [[Vouchers]], [[The-site]] for its name, logo, time zone and language, [[Languages]] for which language a page speaks, [[People]] for who can sign in, [[The-front-desk]] for the people who only hand vouchers out, [[Satellites]] for the screens guests press, [[A-forgotten-password]] and, when something says no, [[Troubleshooting]]. |
+| look after one | [[Voucher-types]], [[Vouchers]], [[The-site]] for its name, logo, time zone and language, [[Languages]] for which language a page speaks, [[Settings-that-travel]] for giving a site's settings to another usher and for moving one to another machine, [[People]] for who can sign in, [[The-front-desk]] for the people who only hand vouchers out, [[Satellites]] for the screens guests press, [[A-forgotten-password]] and, when something says no, [[Troubleshooting]]. |
 | plan a site | [[How-it-works]] and [[Who-may-ask]]: what talks to what, what is kept where, and who is let in. [[The-two-levels]] for how strict a unit is. Then [[In-Docker]], [[Behind-a-proxy]], [[Certificates]], [[On-a-Synology]] and [[The-least-to-set]] for putting it on the site's network. |
 
 ## The pages of the usher

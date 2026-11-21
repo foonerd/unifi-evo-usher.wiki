@@ -42,6 +42,17 @@ Everything that differs from one site to the next is a variable, and all but the
 | `USHER_AUTHORITY` | the proxy examples | The unit's own authority, as it was taken from the unit. | `./unit-ca.crt` |
 | `SITE_ADDRESS`, `SITE_PORT` | the proxy examples | The address and the port the proxy is published on. | Every address, `443` |
 
+A site's settings as a whole, the voucher types among them, are given to a unit as a profile: a file `compose.override.yaml` beside the Compose file, which Compose reads with it, and the profile beside that. [[Settings-that-travel]] says what a profile is and where it comes from.
+
+```yaml
+services:
+  usher:
+    environment:
+      USHER_PROFILE: /etc/evo/profile.json
+    volumes:
+      - ./profile.json:/etc/evo/profile.json:ro
+```
+
 `USHER_SITE_NAME`, `USHER_TIME_ZONE` and `USHER_LANGUAGE` are the first values and no more: a unit goes by them until an administrator saves a name, a time zone and a language on the page Site, and by what was saved from then on, whatever the file says. [[The-site]] has the whole of it, and [[Languages]] says which language a page speaks. **Proven**: the proof starts every unit with all three, finds the name and the language told before anyone has signed in, and sets others as an administrator; the unit by itself is then started again with the first ones still given, and goes by what was set.
 
 A value given in the shell goes before the `.env`, so `USHER_VERSION=<version> docker compose up -d --wait` starts a unit with no `.env` at all (**from the documentation** of Compose). Every command of Compose reads the Compose file, though, and the file names no version by itself. With no `.env`, the version is given to each of them, `docker compose cp` and `docker compose logs` among them, or once with `export USHER_VERSION=<version>`.

@@ -145,6 +145,25 @@ And three buttons:
 - **Switch off** stops the screen at once. It says "This screen is switched off. Please ask at the front desk." and has no button. **Switch on** brings the button back within a minute. Use it for a screen that is to rest: at night, or while a room is closed.
 - **Remove** asks once more, and then the screen is no satellite: within a minute it shows a code again, and its part in the usher is over. Use it for a screen that is given up, lost or stolen. What it handed out stays written down.
 
+## How many screens
+
+One usher carries as many screens as a place needs, up to **4096**. A screen is a browser and nothing more, so the smallest place and the largest run the same program:
+
+<p align="center"><img src="images/any-size.png" width="900" alt="The same program in four sizes: one machine that is server and screen; a front desk and a screen by the door; a whole building with many desks and a screen on every floor, ward and entrance; and many tenants, each with screens under a logo of their own"></p>
+
+It was measured with a thousand screens and with 4096, each holding a connection and asking as a screen asks:
+
+| | 1000 screens | 4096 screens |
+| --- | --- | --- |
+| All signing in at once, as after a power cut | 7 s | 23 s |
+| A screen is answered within | 4 ms | 2 ms |
+| A voucher at a press comes within | 10 ms | 8 ms |
+| The processor while they all ask | all but idle | all but idle |
+| Memory the usher takes | 610 MiB | 2.4 GiB |
+| Every screen answered again after the usher is started again | 6 s | 10 s |
+
+Memory is what a large place sizes its machine by: about 0.6 MiB for each screen that is connected. Give a unit for a thousand screens 1 GiB, and one for 4096 screens 3 GiB. The repository's `docs/deploying.md` says how this was measured, and `scripts/measure-screens.py` measures it anew.
+
 ## The limit
 
 A screen that anyone may press is held to a number: **twenty vouchers in any hour**, unless you set another for that screen. The usher counts, not the screen. A screen that has reached its number keeps its button, and says under it why no voucher came and when to try again: "This screen has given out as many vouchers as it may in an hour. Try again in 12 minutes."

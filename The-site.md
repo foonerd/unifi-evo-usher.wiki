@@ -127,6 +127,10 @@ A value that is no name, no time zone or no language is left out, and the unit s
 
 Every refusal leaves the site as it was.
 
+## Giving the settings to another usher
+
+The site's name, time zone, language and logo travel with the voucher types as one file, a profile, which is exported under this page's part **Settings that travel** and applied on the same part of another usher's page. The whole usher is moved to another machine from there too. [[Settings-that-travel]].
+
 ## Where it is kept
 
 On the unit, with everything else it keeps, for the usher's own account alone: the name, the time zone and the language in `/var/lib/evo/plugins/org.evoframework.usher.site/state/site.json`, and the logo beside it as `logo.png`, the file as the page sent it. They are part of what the unit keeps, and go where that goes: into a backup, on to a new machine.
