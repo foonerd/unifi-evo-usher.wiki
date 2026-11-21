@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Quick-Start]]
+- [[A-demo]]
 - [[Installing]]
 
 Coming in

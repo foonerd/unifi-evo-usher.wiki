@@ -36,6 +36,7 @@ Everything that differs from one site to the next is a variable, and all but the
 | `USHER_SITE_NAME` | every file | What the place the unit serves is called, until a name is saved on the page Site. | The unit has no name of its own, and goes by the usher's. |
 | `USHER_TIME_ZONE` | every file | The time zone the place keeps, by its name, as `Europe/Warsaw`, until one is saved on the page Site. | Each page shows a time as its own browser keeps it. |
 | `USHER_LANGUAGE` | every file | The language the unit speaks, by its tag, `en` for English or `de` for German, until one is saved on the page Site. | English. |
+| `USHER_DEMO` | `compose.yaml` | With `1`, the unit is a demo, on a simulated controller, for trying the usher with no UniFi controller: [[A-demo]]. Said when a unit is first started, on a volume of its own: a demo's volume stays a demo's, and a unit's is not started as a demo. | A unit. |
 | `USHER_CODE` | `extended.yaml` | The file with the unit's code: see below. | `./unit-code` |
 | `SITE_CERT`, `SITE_KEY` | the proxy examples | The site's certificate and its key: [[Behind-a-proxy]]. | `./site.crt`, `./site.key` |
 | `USHER_AUTHORITY` | the proxy examples | The unit's own authority, as it was taken from the unit. | `./unit-ca.crt` |

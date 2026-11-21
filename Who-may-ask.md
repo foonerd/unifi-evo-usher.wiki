@@ -148,6 +148,10 @@ The unit keeps one pass of its own, in the file `/var/lib/evo/state/https/bootst
 
 The framework has a level of protection meant for a home player, which whoever stands before the device may raise and only its owner may lower. On an usher it protects nothing: raised to the highest, it takes nothing away from who has signed in, also after the unit is started again. A caller who has not signed in cannot set it at all.
 
+## A demo keeps its controller
+
+A unit that runs as a demo has a simulated controller, which the usher set itself ([[A-demo]]). It is given no other, whoever asks: the request that sets the controller is refused at the same gate, with the answer 403 and the code `demo_controller`. Anyone is told that a unit is a demo, before signing in: `GET /usher/v1/state` says `"demo": true`.
+
 ## On the wire, and on the unit
 
 - The usher speaks HTTPS only, with a certificate signed by an authority of its own that the unit makes when it first starts. [[Certificates]] says what that means for a browser, and how a site's own certificate is put in front.

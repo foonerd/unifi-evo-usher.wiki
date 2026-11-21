@@ -4,6 +4,8 @@ The controller is where vouchers are made and honoured: a UniFi console, a Cloud
 
 <p align="center"><img src="images/controller.png" width="900" alt="The Controller page with a controller set: its address, its version, how it is believed, its sites"></p>
 
+A unit that runs as a demo has a simulated controller in its place, set by the usher itself: the page says so and offers no other. [[A-demo]].
+
 ## What you need from the controller
 
 | | Where it comes from |

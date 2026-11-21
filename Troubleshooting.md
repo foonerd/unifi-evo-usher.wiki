@@ -45,6 +45,7 @@ The right end of the bar says how the page stands with the usher.
 | After an update a page still looks or behaves as before | A page that was open through the update is the old one still: load it again. Nothing needs clearing: the usher has a browser ask for each of its files every time, so a page opened after an update is made of the new ones. |
 | The browser warns about the certificate | The usher's certificate is signed by an authority of its own and names the unit `localhost`. See [[Signing-in]] and [[Certificates]]. |
 | The unit does not start after its level was set | `USHER_SECURITY` is `standard` or `extended`; anything else stops the start, and the service's log says so: `journalctl -u evo`. |
+| The unit does not start, and says that a demo does not become a unit, or that a unit does not become a demo | The files were started as the other thing than they are. A demo's volume or directory is started with `USHER_DEMO=1` only, and a unit's without it only; either gets a volume or directory of its own. `USHER_DEMO` itself is `1` or `0`, or left out; anything else stops the start. [[A-demo]]. |
 
 ## People
 
@@ -60,6 +61,8 @@ The right end of the bar says how the page stands with the usher.
 | Message | What to do |
 | --- | --- |
 | A controller is reached over https only. | The address must begin with `https://`. |
+| This unit is a demo: its controller is simulated, and it is given no other. For a controller of your own, start a new unit that is not a demo. | The unit runs as a demo, and a demo keeps its simulated controller. For your own controller start a unit on a new volume or directory: [[A-demo]], [[Quick-Start]]. |
+| The demo's simulated controller did not start. Start the unit again. | Only in a demo: the simulated controller did not come up with the unit. Stop the unit and start it again; its log says why. |
 | That is not an address a controller can be reached at. (...) | The address does not read as one. On a console it is `https://`, the console's name or address, then `/proxy/network/integration`. |
 | Nothing at that address answered as a controller does. (...) | Nothing at that address speaks HTTPS to the usher: a wrong name, a wrong port, or the controller is not reached from the unit. |
 | No certificate authority confirms this certificate. Compare the fingerprint with the one the controller shows before going on. | Not an error: compare, then tick the box. See [[The-controller]]. |

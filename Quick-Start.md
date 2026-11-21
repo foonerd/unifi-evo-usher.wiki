@@ -2,6 +2,8 @@
 
 From nothing to the first voucher on the screen: get the usher running, set it up, tell it where the controller is, choose the network, add a voucher type, hand a guest a voucher. Six steps, a few minutes.
 
+No controller at hand? [[A-demo]] runs the usher with a simulated one, in one command, for a look at everything on this page but step 3.
+
 You need a UniFi Network controller (a console, a Cloud Key or your own Network application) with a Wi-Fi network that asks guests for a voucher, and a key for its API, made in the controller under Settings, Control Plane, Integrations.
 
 ## 1. Get it running
