@@ -7,8 +7,9 @@ What is said on this page is marked with where it comes from, as the repository'
 ## What protects a unit by itself
 
 - **Signing in is the one way in.** A caller who has not signed in gets the usher's pages and the form to sign in; every other request is refused, from whatever address it comes. **Proven**: a test asks every operation there is, without a pass, with a forged one, and with one that is no person's. [[Who-may-ask]] has the whole of it.
-- **A password is kept as a hash.** Nobody reads one back out of the unit, and five wrong tries in a row hold a name for a quarter of an hour.
-- **Use 0.3.12 or later.** Earlier versions answered callers who had no business with the unit. Replace a unit of an earlier version, and keep it off any network you do not trust until you have.
+- **A password is kept as a hash.** Nobody reads one back out of the unit, and five wrong tries in a row hold a name for a quarter of an hour, also where the tries are sent in the same moment. **Proven** by tests, for a person's PIN and for a satellite's.
+- **No page of another site asks the usher anything in your name.** The usher keeps no cookie; what such a page has a browser ask is refused, and no page shows the usher's pages inside its own. **Proven** by a test. [[Who-may-ask]].
+- **Use 0.3.25 or later.** Before 0.3.25, wrong passwords and PINs that were sent in the same moment were all checked before any of them was counted, so more were tried than five in a quarter of an hour; before 0.3.12, a unit answered callers who had no business with it. Update a unit of an earlier version, and keep it off any network you do not trust until you have.
 
 What is left to you is who sets the unit up, good passwords, what the unit keeps, and who can reach the unit at all.
 
@@ -38,6 +39,10 @@ What is left to you is who sets the unit up, good passwords, what the unit keeps
 ## On a Synology
 
 Beside the above: the unit on the loopback address, an access control profile on the reverse proxy entry, HSTS on its source, and the firewall open for port 443 from the networks of use alone. **From the documentation**; see [[On-a-Synology]].
+
+## Then
+
+[[Going-live]] is the list for the day a site starts to depend on the unit, with the check that says whether it is ready.
 
 ## See also
 

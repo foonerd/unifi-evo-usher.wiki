@@ -40,7 +40,7 @@ The page **Satellites** says the address in full, as your own browser reaches th
 
 <p align="center"><img src="images/satellite-code.png" width="900" alt="A screen that has not been adopted: the words This screen has not been adopted yet, a code of six digits in large type, and what to do with it"></p>
 
-The code is six digits, and good for twenty minutes; the screen then shows another by itself. The list of languages is at the top, as on every page: [[Languages]].
+The code is six digits, and good for twenty minutes; the screen then shows another by itself. A screen keeps the code it shows for those twenty minutes whatever else asks for one: 256 screens wait at a time, and one more says that the usher does not answer and asks again by itself. The list of languages is at the top, as on every page: [[Languages]].
 
 **2. Adopt it, as an administrator.** On any browser, your own or the same one, sign in, open **Satellites** in the menu, and press **Adopt a screen**.
 
@@ -189,6 +189,8 @@ What the screen keeps is a secret the usher gave it when it first showed its cod
 A satellite is the usher's own to enrol, on whatever machine its screen is. The framework the usher is built on keeps no list of screens on other machines and lets none in on a screen's own word: the usher keeps the satellites, an administrator adopts each, and the usher has each one's session made for it, good for the voucher that satellite gives and for nothing else. The framework's own way to let the unit's own screen in answers a program on the unit itself and nothing on another machine; it is as the framework has it, and the usher does not use it. A screen that stands on the unit's own machine is adopted as any other.
 
 After an update to version 0.3.24 from an earlier one a screen's session is not kept. The screen exchanges its secret for a new one by itself, as it does when a session's time is up, and nobody has to go to it.
+
+After an update to version 0.3.25 from an earlier one, a screen that was waiting to be adopted, with its page open since before the update, is loaded anew once: its page asks for a code in a way the usher no longer takes. A screen that is adopted goes on as it was.
 
 > **A browser that forgets.** A browser set to clear what sites keep when it closes, as a private window does and some kiosk modes do, comes back as a screen nobody adopted: it shows a code, and its row on **Satellites** says when it was last seen and no more. Set the screen's browser to keep site data for the usher's address. Then remove the old row and adopt the screen again.
 

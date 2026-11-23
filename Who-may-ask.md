@@ -113,9 +113,20 @@ Every voucher the usher hands out is written down with who handed it out. The us
 - **A PIN is the usher's making**, unless an administrator sets one. Made, it is six digits at random, eight at the extended level, shown once to the administrator who has it made. Set by an administrator, it is held to rules that keep it from being the first that is guessed, and is shown to nobody once it is saved. Its person cannot change it either way: [[The-front-desk]].
 - **A wrong name and a wrong password are answered alike**, word for word, and take as long: nobody learns from the form who can sign in.
 - **Five wrong passwords or PINs in a row hold a name for fifteen minutes**, whoever tries and from wherever. That also means anyone who reaches the unit can hold a name for that long; it is one reason to let only the networks the usher is used from reach it. A new password or PIN lifts the hold at once.
+- **Tries sent in the same moment are tries in a row.** A try is refused or counted before anything is checked, so five are checked and the rest are refused, however many arrive together. The same holds a satellite's PIN, the unit's code, the password an administrator is asked for again, and the passphrase of a file. Nobody lifts a hold by trying other names.
+- **A crowd at the form waits in a short line.** Checking a password is work, so a few are checked at a time and thirty-two wait; one more is told to try again in a moment, and was not counted as a try. What is typed at a protected satellite is checked at a door of its own, so a crowd at the form keeps no guest waiting.
 - **A unit is set up once.** A second setting up is refused.
 - **A satellite's secret is the usher's making**, 256 bits at random, given to the screen when it first asks for a code and kept there by its browser. The usher keeps its SHA-256. It is shown on no page, to nobody.
 - **A protected satellite's PIN is an administrator's choosing**, held to the rules of a PIN typed for the front desk, kept as an Argon2id hash, and shown to nobody once it is saved. It is typed on the screen for each voucher and is kept nowhere on the screen.
+
+## What a browser is told
+
+The usher keeps no cookie. A session is a pass the page holds and sends itself, so a page of another site, open in the same browser, asks nothing in a person's name. What such a page could do is what anyone may do who has not signed in, through the browser of somebody on the usher's network. That is closed twice:
+
+- A request that changes something, and that the browser marks as coming from another site, is refused with the answer 403.
+- What the usher's own routes take is sent as JSON and said to be. A page of another site cannot have a browser say that without the usher's leave, which it is not given; anything else is refused with the answer 415.
+
+Every answer also tells the browser to show it in no frame of any page, so that no page lays the usher's pages under its own to have a person press what they do not see; to take a file for the kind of file it says it is; and to tell no other site where a person came from. How long a browser insists on HTTPS is said of a name, and is the site's proxy's to say: [[Behind-a-proxy]].
 
 ## What a session is good for, and when it ends
 

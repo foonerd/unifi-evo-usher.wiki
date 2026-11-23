@@ -153,7 +153,7 @@ A folder of the machine can stand in the volume's place. It must then belong to 
 
 ## A newer version
 
-A newer version is run by naming it in `USHER_VERSION` and `docker compose up -d` again. What the unit keeps is in the volume and stays.
+A newer version is run by naming it in `USHER_VERSION` and `docker compose up -d` again. What the unit keeps is in the volume and stays. The version it ran before, named again, is the way back. **Proven**, both ways, from the newest release and back to it. [[Going-live]] has the steps, the copy to take first, and the check to run after.
 
 Coming to version 0.3.24 from an earlier one, everyone signs in once more, with the name and the password or PIN they had; a satellite comes back by itself. A unit also needs its listener to start from this version on: the image names the address, `EVO_HTTPS_LISTEN_ADDR=0.0.0.0:8443`, and a container that was given an empty or a mistyped one ends at once and says so in `docker compose logs usher`.
 

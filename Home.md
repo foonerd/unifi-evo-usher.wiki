@@ -30,6 +30,7 @@ Then open `https://localhost:8443/`, go on past the browser's warning about the 
 | want guests to help themselves | [[Satellites]]: a screen with one button, by the door or in the lobby, which hands out the default voucher with nobody at it. |
 | want a look first, with no controller | [[A-demo]]: one command, a simulated controller, vouchers that open no network. |
 | set one up | [[Quick-Start]]: from nothing to the first voucher on the screen. Then [[Installing]] for what a unit is made of, and [[Setting-up]] for the first time it is opened. |
+| put one into service | [[Going-live]]: the list for the day a site starts to depend on it, the check that says the unit is ready, the copy to keep, a newer version and the way back. |
 | look after one | [[Voucher-types]], [[Vouchers]], [[The-site]] for its name, logo, time zone and language, [[Languages]] for which language a page speaks, [[Settings-that-travel]] for giving a site's settings to another usher and for moving one to another machine, [[People]] for who can sign in, [[The-front-desk]] for the people who only hand vouchers out, [[Satellites]] for the screens guests press, [[A-forgotten-password]] and, when something says no, [[Troubleshooting]]. |
 | plan a site | [[How-it-works]] and [[Who-may-ask]]: what talks to what, what is kept where, and who is let in. [[The-two-levels]] for how strict a unit is. Then [[In-Docker]], [[Behind-a-proxy]], [[Certificates]], [[On-a-Synology]] and [[The-least-to-set]] for putting it on the site's network. |
 

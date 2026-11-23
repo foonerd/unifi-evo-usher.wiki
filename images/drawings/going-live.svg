@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-labelledby="t d">
+<title id="t">Going live with the usher</title>
+<desc id="d">Four steps in a row: before the day, a unit that is no demo, the site's certificate, two administrators, and the controller, the network and the voucher types set; the check, one script that asks what a browser asks and makes, finds and revokes one voucher; on the day, a phone joins with a voucher, every screen is pressed once and a copy is taken; afterwards, whether the unit is up, its log, and the check again after every update. Below: a newer version is a copy, the version named and the check; the way back is the version it ran before, named again on the same volume.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0e14"/><stop offset="1" stop-color="#0e1c2b"/></linearGradient>
+  <radialGradient id="glow" cx="0.85" cy="0.05" r="0.7"><stop offset="0" stop-color="#5cc8ff" stop-opacity="0.16"/><stop offset="1" stop-color="#5cc8ff" stop-opacity="0"/></radialGradient>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5cc8ff"/></marker>
+  <marker id="arrowq" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#aeb6c4"/></marker>
+</defs>
+<style>
+  text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif; fill: #f2f2f5; }
+  .h1 { font-size: 34px; font-weight: 700; }
+  .h2 { font-size: 21px; font-weight: 700; }
+  .p { font-size: 16px; fill: #aeb6c4; }
+  .s { font-size: 14px; fill: #aeb6c4; }
+  .b { font-size: 16px; font-weight: 600; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 15px; fill: #f2f2f5; }
+  .tag { font-size: 12.5px; font-weight: 700; letter-spacing: 0.06em; }
+  .card { fill: #121821; stroke: #2a3444; stroke-width: 1.5; }
+  .line { stroke: #5cc8ff; stroke-width: 2.5; fill: none; }
+  .quiet { stroke: #aeb6c4; stroke-width: 2; fill: none; stroke-dasharray: 6 6; }
+  .num { font-size: 15px; font-weight: 700; fill: #06121c; }
+</style>
+<rect width="1200" height="660" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="660" rx="22" fill="url(#glow)"/>
+<text class="h1" x="56" y="74">Going live</text>
+<text class="p" x="56" y="104">From a unit that runs to a unit a site depends on.</text>
+
+<rect class="card" x="56" y="140" width="248" height="268" rx="16"/>
+<circle cx="84" cy="172" r="13" fill="#5cc8ff"/><text class="num" x="84" y="177" text-anchor="middle">1</text>
+<text class="tag" x="108" y="177" fill="#5cc8ff">BEFORE THE DAY</text>
+<text class="b" x="78" y="216">A unit, and no demo</text>
+<text class="p" x="78" y="240">The version named.</text>
+<text class="b" x="78" y="276">The site's certificate</text>
+<text class="p" x="78" y="300">At a proxy before the unit.</text>
+<text class="b" x="78" y="336">Two administrators</text>
+<text class="p" x="78" y="360">One is the way back in.</text>
+<text class="p" x="78" y="390">Controller, network, types.</text>
+
+<path class="line" d="M304 274H328" marker-end="url(#arrow)"/>
+
+<rect x="336" y="140" width="248" height="268" rx="16" fill="#121821" stroke="#5cc8ff" stroke-width="2.5"/>
+<circle cx="364" cy="172" r="13" fill="#5cc8ff"/><text class="num" x="364" y="177" text-anchor="middle">2</text>
+<text class="tag" x="388" y="177" fill="#5cc8ff">THE CHECK</text>
+<text class="mono" x="358" y="216">scripts/go-live.sh</text>
+<text class="p" x="358" y="246">Asks the unit what an</text>
+<text class="p" x="358" y="270">administrator's browser</text>
+<text class="p" x="358" y="294">asks it.</text>
+<text class="b" x="358" y="330">One voucher</text>
+<text class="p" x="358" y="354">made on the controller,</text>
+<text class="p" x="358" y="378">found there, revoked.</text>
+
+<path class="line" d="M584 274H608" marker-end="url(#arrow)"/>
+
+<rect class="card" x="616" y="140" width="248" height="268" rx="16"/>
+<circle cx="644" cy="172" r="13" fill="#5cc8ff"/><text class="num" x="644" y="177" text-anchor="middle">3</text>
+<text class="tag" x="668" y="177" fill="#5cc8ff">ON THE DAY</text>
+<text class="b" x="638" y="216">A phone joins</text>
+<text class="p" x="638" y="240">with a voucher from the</text>
+<text class="p" x="638" y="264">counter.</text>
+<text class="b" x="638" y="300">Every screen, once</text>
+<text class="p" x="638" y="324">A press, a voucher.</text>
+<text class="b" x="638" y="360">A copy is taken</text>
+<text class="p" x="638" y="384">And kept as a secret.</text>
+
+<path class="line" d="M864 274H888" marker-end="url(#arrow)"/>
+
+<rect class="card" x="896" y="140" width="248" height="268" rx="16"/>
+<circle cx="924" cy="172" r="13" fill="#5cc8ff"/><text class="num" x="924" y="177" text-anchor="middle">4</text>
+<text class="tag" x="948" y="177" fill="#5cc8ff">AFTERWARDS</text>
+<text class="b" x="918" y="216">Whether it is up</text>
+<text class="p" x="918" y="240">Docker asks by itself.</text>
+<text class="b" x="918" y="276">The log</text>
+<text class="p" x="918" y="300">Names held after wrong</text>
+<text class="p" x="918" y="324">tries are written there.</text>
+<text class="b" x="918" y="360">The check, again</text>
+<text class="p" x="918" y="384">After every update.</text>
+
+<rect class="card" x="56" y="440" width="536" height="176" rx="16"/>
+<rect x="56" y="440" width="6" height="176" rx="3" fill="#7ee0a1"/>
+<text class="tag" x="84" y="474" fill="#7ee0a1">A NEWER VERSION</text>
+<text class="b" x="84" y="508">A copy</text><text class="p" x="250" y="508">of what the unit keeps</text>
+<text class="b" x="84" y="538">The version</text><text class="p" x="250" y="538">named, and the unit started</text>
+<text class="b" x="84" y="568">The check</text><text class="p" x="250" y="568">run again</text>
+<text class="s" x="84" y="598">What the unit keeps stays where it is. Proven on every push.</text>
+
+<rect class="card" x="608" y="440" width="536" height="176" rx="16"/>
+<rect x="608" y="440" width="6" height="176" rx="3" fill="#f5c16c"/>
+<text class="tag" x="636" y="474" fill="#f5c16c">THE WAY BACK</text>
+<text class="b" x="636" y="508">The version it ran before</text>
+<text class="p" x="636" y="538">named again, on the same volume: the unit is</text>
+<text class="p" x="636" y="562">the unit it was, with what was handed out since.</text>
+<text class="s" x="636" y="598">Proven on every push, back to the newest release.</text>
+</svg>
