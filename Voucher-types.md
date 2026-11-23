@@ -49,6 +49,8 @@ Each type in the list shows what a voucher of it gives, and has:
 | **Edit** | Opens the form filled in. Everything can be changed but the name: for another name, add a type and delete this one. |
 | **Delete** | Removes the type. Vouchers already issued as it stay as they are. |
 
+The buttons stay in view where the list is wider than the screen: the list is moved sideways under them.
+
 The list is worked with the keyboard as with a pointer: Tab goes through a row's controls, the space bar works the switch, and after a change you are still where you were.
 
 ## The default cannot simply go

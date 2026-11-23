@@ -18,6 +18,10 @@ Each line is one voucher: its code, how it stands, when it was made, how long it
 
 The line above the list counts them: "4 valid, 0 expired, on the controller." Where the controller has more than a hundred, the newest hundred are shown. **Ask again** asks the controller afresh.
 
+What can be done with a voucher stands at the end of its line, and stays in view. Where the list is wider than the screen, the list is moved sideways under the buttons, which stay at its edge; on a narrow screen they stand under one another.
+
+<p align="center"><img src="images/vouchers-narrow.png" width="320" alt="The list of the controller's vouchers on a narrow screen: the code and how the voucher stands, and at the edge the buttons Set aside and Revoke, one under the other"></p>
+
 ## Setting a voucher aside
 
 A voucher that is already on the controller, and that no guest has used, can be handed out by the usher: press **Set aside**. It is then kept on this unit for the type its note names, and the counter hands it out before it has a new one made. The page says so: "*code* is set aside, as *type*."
