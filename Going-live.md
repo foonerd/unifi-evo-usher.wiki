@@ -12,7 +12,7 @@ What is said on this page is marked with where it comes from, as the repository'
 | --- | --- | --- |
 | A unit, and no demo | A demo's vouchers open no network, and a demo never becomes a unit. | [[A-demo]], [[Quick-Start]] |
 | The version named, not `latest` | A unit that is kept runs the version it is told to, and changes when you change it. | [[In-Docker]] |
-| Version 0.3.25 or later | Earlier versions could be made to check more wrong passwords and PINs than five in a row. | [[The-least-to-set]] |
+| Version 0.3.26 or later | Earlier releases could be made to check more wrong passwords and PINs than five in a row. | [[The-least-to-set]] |
 | The site's certificate, at a proxy before the unit | So that no browser warns, on a desk or on a screen. | [[Behind-a-proxy]], [[Certificates]] |
 | Only the networks the usher is used from let through to it | Whoever reaches the unit can try names. | [[The-least-to-set]] |
 | Two administrators, each with a name of their own | One who forgot a password is helped by the other. | [[People]] |
@@ -40,7 +40,7 @@ go-live: https://usher.example.org
   note  it runs at the standard level, and its forms speak 'en'
   note  the site is called 'Market Hall'
   ok    Anna signs in, and is an administrator
-  note  it runs unifi-evo-usher 0.3.25, built from 453d775
+  note  it runs unifi-evo-usher 0.3.26, built from 2b17767
   ok    the controller at https://unifi.example.org/proxy/network/integration answers, UniFi Network 11.0.97
   note  it is believed by the one certificate it was set with
   ok    vouchers are for the wireless network 'Guests'
