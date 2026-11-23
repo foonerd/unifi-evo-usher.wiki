@@ -10,7 +10,7 @@ The right end of the bar says how the page stands with the usher.
 
 | Message | What it means |
 | --- | --- |
-| Connected | The page hears the usher. What one browser changes, the others see at once. |
+| Connected | The page hears the usher. What one browser changes, the others see at once: an administrator's page everything, the page of a person at the front desk the voucher types on offer. |
 | Connecting... | The page has just opened and has not been answered yet. |
 | Not signed in. | The form to set up or to sign in stands in front of the page. Fill it in. |
 | Signed in. | Shown for a moment, until the page hears the usher. |
@@ -114,8 +114,9 @@ The right end of the bar says how the page stands with the usher.
 | There is no such voucher type any more. | The type was deleted from another browser while this page showed it. The buttons follow by themselves. |
 | *Field*: a whole number from 1 to *most*. | Days or devices outside what the type allows. |
 | Say for how many days: from 1 up to what the voucher type allows. | The same, said by the usher itself; and likewise for devices. |
-| The controller could not be asked just now. (the controller was not reached: ...) | With no voucher set aside for the type, one has to be made, and the controller is away. Nothing was handed out. |
-| This could not be done on the controller. (*limit* must be within ...) | A limit of the type is one the controller would refuse. The usher refuses it before anything is sent; edit the type. |
+| The controller could not be reached. (the controller was not reached: ...) | With no voucher set aside for the type, one has to be made, and the controller is away. Nothing was handed out. The counter says what the controller's page would say, in the same words. |
+| The controller does not take a voucher on these terms. (*limit* must be within ...) | A limit of the type is one the controller would refuse. The usher refuses it before anything is sent; edit the type. |
+| The controller could not be asked just now. (...) / This could not be done on the controller. (...) | The controller's part of the usher did not answer the counter, or answered in a way the counter could not read. The words in brackets say which. Try again; if it stays, the unit's log says more. |
 | access.controller minted nothing to hand out: ... | The controller answered without a voucher. Try again; if it stays, the controller's own log says more. |
 
 ## A satellite
@@ -194,6 +195,10 @@ journalctl -u evo
 ```
 
 The first says whether the service runs; the second is everything it wrote. A service that does not start says why there.
+
+A unit is reached through its listener and no other way, so the usher does not start without one. A service that ends at once with "HTTPS is required and EVO_HTTPS_LISTEN_ADDR is not set" was started without the address it listens at; the service file of an installed unit and the image both name it, so look for a line that takes it away. One that ends naming the address was given one that is no address, or one that another program listens at.
+
+After an update to version 0.3.24 from an earlier one everyone is asked to sign in once more. That is meant: a session from before is not kept. Names, passwords and PINs are as they were, and the satellites come back by themselves.
 
 A unit in a container, from the folder its Compose file is in:
 

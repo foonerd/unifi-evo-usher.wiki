@@ -63,7 +63,7 @@ The same form as for anyone: the language in the list at its top, where the form
 
 On a computer the desk shares, each person signs in as themselves and presses **Sign out** when they leave it. The usher then knows who handed each voucher out.
 
-The page of a person at the front desk asks the usher again every half minute, and whenever it is looked at again. So a new voucher type, or a PIN that was replaced, shows within that time.
+The page of a person at the front desk hears the counter: when an administrator adds a voucher type, deletes one, enables or disables one, makes another the default or puts them in another order, the buttons on the counter follow at once, with nobody touching the page. Of what else happens on the unit their page hears nothing. It asks the usher again every half minute as well, and whenever it is looked at again, so a change that was not heard, or a PIN that was replaced, shows within that time.
 
 ## What the front desk cannot do
 

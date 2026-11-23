@@ -155,14 +155,14 @@ It was measured with a thousand screens and with 4096, each holding a connection
 
 | | 1000 screens | 4096 screens |
 | --- | --- | --- |
-| All signing in at once, as after a power cut | 7 s | 23 s |
-| A screen is answered within | 4 ms | 2 ms |
-| A voucher at a press comes within | 10 ms | 8 ms |
+| All signing in at once, as after a power cut | 5 s | 26 s |
+| A screen is answered within | 1 ms | 2 ms |
+| A voucher at a press comes within | 8 ms | 8 ms |
 | The processor while they all ask | all but idle | all but idle |
-| Memory the usher takes | 610 MiB | 2.4 GiB |
-| Every screen answered again after the usher is started again | 6 s | 10 s |
+| Memory the usher takes | 62 MiB | 203 MiB |
+| Every screen answered again after the usher is started again | 6 s | 7 s |
 
-Memory is what a large place sizes its machine by: about 0.6 MiB for each screen that is connected. Give a unit for a thousand screens 1 GiB, and one for 4096 screens 3 GiB. The repository's `docs/deploying.md` says how this was measured, and `scripts/measure-screens.py` measures it anew.
+A connected screen costs the usher about 50 KiB of memory, so the smallest machine it runs on carries its most screens. (Up to version 0.3.23 it was about 0.6 MiB a screen: 610 MiB for a thousand, 2.4 GiB for 4096.) The repository's `docs/deploying.md` says how this was measured, and `scripts/measure-screens.py` measures it anew.
 
 ## The limit
 
@@ -182,9 +182,13 @@ The name is the one the satellite had at that moment.
 
 ## What a satellite cannot do
 
-It asks the usher for four things: a voucher of the default type or of a type it was given, what the site is called, whether it is still a satellite, and the logo it wears. Everything else is refused it, however it is asked: every voucher type it was not given, the vouchers, the controller, the network, the people, the other satellites, its own limit, its own PIN. It is not only that its page has no way to ask. [[Who-may-ask]] has the list, and how it is held.
+It asks the usher for three things: a voucher of the default type or of a type it was given, whether it is still a satellite, which also tells it what the site is called, and the logo it wears. It hears nothing of the unit: no line is opened to it. Everything else is refused it, however it is asked: every voucher type it was not given, the vouchers, the controller, the network, the people, the other satellites, its own limit, its own PIN. It is not only that its page has no way to ask. [[Who-may-ask]] has the list, and how it is held.
 
-What the screen keeps is a secret the usher gave it when it first showed its code, and the language last picked. Both are kept by its browser, for the usher's address. The secret is good for the four things above and for nothing else, and stops being good the moment the satellite is switched off or removed. The screen's PIN is not kept on the screen at all: it is typed, sent with the one request, and judged by the usher.
+What the screen keeps is a secret the usher gave it when it first showed its code, and the language last picked. Both are kept by its browser, for the usher's address. The secret is good for the three things above and for nothing else, and stops being good the moment the satellite is switched off or removed. The screen's PIN is not kept on the screen at all: it is typed, sent with the one request, and judged by the usher.
+
+A satellite is the usher's own to enrol, on whatever machine its screen is. The framework the usher is built on keeps no list of screens on other machines and lets none in on a screen's own word: the usher keeps the satellites, an administrator adopts each, and the usher has each one's session made for it, good for the voucher that satellite gives and for nothing else. The framework's own way to let the unit's own screen in answers a program on the unit itself and nothing on another machine; it is as the framework has it, and the usher does not use it. A screen that stands on the unit's own machine is adopted as any other.
+
+After an update to version 0.3.24 from an earlier one a screen's session is not kept. The screen exchanges its secret for a new one by itself, as it does when a session's time is up, and nobody has to go to it.
 
 > **A browser that forgets.** A browser set to clear what sites keep when it closes, as a private window does and some kiosk modes do, comes back as a screen nobody adopted: it shows a code, and its row on **Satellites** says when it was last seen and no more. Set the screen's browser to keep site data for the usher's address. Then remove the old row and adopt the screen again.
 

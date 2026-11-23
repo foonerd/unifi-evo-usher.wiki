@@ -155,6 +155,8 @@ A folder of the machine can stand in the volume's place. It must then belong to 
 
 A newer version is run by naming it in `USHER_VERSION` and `docker compose up -d` again. What the unit keeps is in the volume and stays.
 
+Coming to version 0.3.24 from an earlier one, everyone signs in once more, with the name and the password or PIN they had; a satellite comes back by itself. A unit also needs its listener to start from this version on: the image names the address, `EVO_HTTPS_LISTEN_ADDR=0.0.0.0:8443`, and a container that was given an empty or a mistyped one ends at once and says so in `docker compose logs usher`.
+
 ## What there is no setting for yet
 
 - **The time zone of the unit's own log.** The site's time zone is what the pages show a time in: [[The-site]]. The unit's log is written in UTC whatever is set. The image carries no zone data, so a `TZ` variable changes nothing (**run by hand**: a unit given one wrote its log in UTC as before). The Compose files have none.

@@ -45,7 +45,7 @@ A person at the front desk has signed in, so the table above is not theirs. This
 | What a person at the front desk asks | The answer |
 | --- | --- |
 | The usher's pages, who they are, signing out | Answered. |
-| What stands on which page, and which set of pages is in use | Told. Their browser draws the counter from it. |
+| What stands on their one page | Told, by the usher: the counter, and nothing of the other pages. Their browser draws the counter from it. |
 | What the site is called, its logo, its time zone and its language | Told. Every page wears them. |
 | The voucher types on offer | Told. |
 | Handing out a voucher | Done, and written down with their name. |
@@ -56,16 +56,16 @@ A person at the front desk has signed in, so the table above is not theirs. This
 | The people, a new password, a new PIN | Refused, their own PIN among them. |
 | What travels: the settings as a file, everything as a file, a profile to apply | Refused. |
 | Every other operation of the program underneath, read or written | Refused. |
-| The line over which a page hears what happens | Refused. Their page asks again every half minute instead. |
+| The line over which a page hears what happens | Opened. On it they hear the counter say that what it offers has changed, and nothing else of the unit. Their page asks again every half minute as well. |
 
 It is held twice over, so that one mistake does not open the usher to the front desk:
 
 - **At the door.** Every request passes the usher's gate first. For a person at the front desk the gate has a short list, the rows above that are answered, and lets nothing else through. It reads what a request asks for before the program underneath does, and hands on exactly what it read, so a request cannot say one thing to the gate and another behind it.
-- **In the pass itself.** The pass a person at the front desk is given is good, to the program underneath, for asking the usher's parts and for issuing a voucher. Everything that sets a unit up or reads what it keeps asks for more than that, and the program refuses it by itself.
+- **In the pass itself.** The pass a person at the front desk is given is good, to the program underneath, for asking the usher's parts and for issuing a voucher, and for nothing else. Everything that sets a unit up or reads what it keeps asks for more than that, and so does the program's own word on what is installed and what stands on which page: the program refuses each by itself. Every request of every part of the usher names what it asks for; one that named nothing would be answered only to a pass that is good for the usher's parts as such, which no pass but an administrator's is.
 
 The usher's own routes that are an administrator's, those that look after the people and the satellites, check once more for themselves. Asked past the gate by whoever is no administrator, they refuse in the gate's own words.
 
-How this is held: a test signs in as a person at the front desk and asks every operation the program underneath lists, four ways each, every request of every part of the usher, and every route of the usher's own; all are refused but the rows that say otherwise. A second test asks each of the administrator's routes past the gate, as a person at the front desk, as a satellite, as a person of a role the usher does not know and as nobody: each refuses, and nothing is changed. A third check was made by hand: with the gate's list widened for a moment, the program underneath refused the front desk's pass on its own.
+How this is held: a test signs in as a person at the front desk and asks every operation the program underneath lists, four ways each, every request of every part of the usher, and every route of the usher's own; all are refused but the rows that say otherwise. A second test asks each of the administrator's routes past the gate, as a person at the front desk, as a satellite, as a person of a role the usher does not know and as nobody: each refuses, and nothing is changed. A third test starts the usher's program with no gate before it and asks it with a pass made as a front desk's is: the program underneath answers the four things the counter's page asks of the usher's parts, and refuses by itself everything of an administrator's, every voucher that is a satellite's, its own word on what is installed and stocked, and a request that names nothing it asks for.
 
 ## What a satellite may ask
 
@@ -76,23 +76,24 @@ A satellite is a screen with one button, which a guest presses: [[Satellites]]. 
 | The usher's pages | Served, as to anyone. |
 | The default voucher | Handed out, and written down under the satellite's name, until it has handed out as many as it may in an hour. At a protected satellite, for its PIN and not without. What the screen sends with the request is not read, but for the PIN: no type, no number of days, no name. |
 | A voucher of a type that is named | Handed out the same way, where the type is one the satellite was given and is on offer. Refused, with the words "This screen does not give that voucher type.", for any other type, and at every satellite that gives the default. |
-| What the site is called, its time zone and its language | Told. The screen wears them. |
-| Whether it is still a satellite | Told, with its name, its limit, whether it is protected, its own voucher types, and a stamp of the logo it wears. Asking is also how the usher knows when it was last seen. |
+| Whether it is still a satellite | Told, with its name, its limit, whether it is protected, its own voucher types, a stamp of the logo it wears, and what the site is called and which language it speaks, which the screen wears. Asking is also how the usher knows when it was last seen. |
 | The logo it wears, its own or the site's | Given, as a picture, by the stamp it was told. No other satellite's. |
 | The types on offer, beyond its own | Refused. |
 | How many vouchers are set aside | Refused. |
-| The controller, the Wi-Fi networks, the site's settings | Refused, read and written. |
+| The controller, the Wi-Fi networks, the site's settings | Refused, read and written. What a screen wears of the site it is told where it asks whether it is still a satellite. |
 | The controller's vouchers, the vouchers set aside, what was handed out | Refused. |
 | The people, and who it is itself to them | Refused. |
 | What travels: the settings as a file, everything as a file, a profile to apply | Refused. |
 | The satellites: the others, its own name, its own limit, its own PIN or types | Refused. |
 | What stands on which page, and every other operation of the program underneath, read or written | Refused. |
-| The line over which a page hears what happens | Refused. It asks again every half minute instead. |
+| The line over which a page hears what happens | Refused. A satellite hears nothing of the unit; it asks again every half minute instead. |
+
+A satellite is the usher's own to enrol. The framework underneath keeps no list of screens on other machines and lets none in on a screen's own word: the usher keeps the satellites, an administrator adopts each one, and the usher has each one's pass made, good for asking the usher's parts and for the voucher that satellite gives. The framework has a way of its own to let the unit's own screen in, which answers a program on the unit itself and nothing on another machine. That way is as the framework has it, and the usher does not use it: a screen on the unit's own machine is adopted as any other satellite is.
 
 It is held twice over, as the front desk is:
 
 - **At the door.** The gate's list for a satellite is the rows above that are answered. It writes the request for a voucher anew, with the satellite's name on it, the type where one is named, and nothing else, and counts it against the satellite's hour before handing it on. A type is handed on only where it is one the satellite was given.
-- **In the pass itself.** A satellite's pass is good, to the program underneath, for asking the usher's parts and for the default voucher. It is not good for what the front desk's pass issues with, so the program refuses it every other voucher type by itself, and with them everything that sets a unit up or reads what it keeps. Only a protected satellite that was given types has a pass that is good for a type that is named; when a satellite is changed so that its pass should be good for more or for less, the pass it has is ended, and the screen fetches another by itself.
+- **In the pass itself.** A satellite's pass is good, to the program underneath, for asking the usher's parts and for the default voucher, and for nothing else. It is not good for what the front desk's pass issues with, so the program refuses it every other voucher type by itself, and with them everything that sets a unit up or reads what it keeps, the program's own word on what is installed and stocked, and a request that names nothing it asks for. Only a protected satellite that was given types has a pass that is good for a type that is named; when a satellite is changed so that its pass should be good for more or for less, the pass it has is ended, and the screen fetches another by itself.
 
 **A protected satellite's PIN** is judged at the door and goes no further. The gate takes it off the request, holds it against the satellite's own, and hands on a request that carries none: the program underneath and the usher's parts never see a PIN, and none is written to a log or to the record. It is kept as a password is, as an Argon2id hash. Five wrong PINs in a row hold that screen's PIN for fifteen minutes, whoever types; a new PIN lifts the hold. A wrong PIN and a held one are refused with the answer 403 and 429, under words of their own, and count for nothing against the screen's limit. A satellite whose record does not say that it is unlocked is taken for protected: one that cannot be read as either gives nothing away.
 
@@ -100,7 +101,7 @@ It is held twice over, as the front desk is:
 
 Its secret is 256 bits made at random. The usher keeps the secret's SHA-256, in a file only its own account can read, and never the secret; a number that long is not guessed, so nothing holds a screen after wrong tries. A satellite that is switched off or removed is refused at the very next request, and its secret with it.
 
-How this is held: a test adopts a screen and asks, as that satellite, every operation the program underneath lists, four ways each, every request of every part of the usher, and every route of the usher's own; all are refused but the rows that say otherwise. A second check was made by hand: with the gate's list widened for a moment, the program underneath refused a satellite's pass every request of the usher's parts by itself but three: the default voucher and what the site is called, which are a satellite's to ask, and how many vouchers are set aside, which the gate refuses it. And a third, for the types: with the gate's check of them taken away for a moment, the program underneath refused a named type to a satellite that gives the default, by itself; to one that was given types it handed on any type that was named, so which types a satellite gives is held by the gate, and that it gives named types at all is held twice. Tests hold the rest: a protected satellite and its PIN, the types a satellite is given, one that is unlocked with types in a file changed by hand, and that no PIN reaches anything behind the gate.
+How this is held: a test adopts a screen and asks, as that satellite, every operation the program underneath lists, four ways each, every request of every part of the usher, and every route of the usher's own; all are refused but the rows that say otherwise. A second test starts the usher's program with no gate before it and asks it with a pass made as a satellite's is: the program underneath refuses that pass every request of the usher's parts by itself but the voucher the satellite gives. And a third, for the types: with the gate's check of them taken away for a moment, the program underneath refused a named type to a satellite that gives the default, by itself; to one that was given types it handed on any type that was named, so which types a satellite gives is held by the gate, and that it gives named types at all is held twice. Tests hold the rest: a protected satellite and its PIN, the types a satellite is given, one that is unlocked with types in a file changed by hand, and that no PIN reaches anything behind the gate.
 
 ## Who handed a voucher out
 
@@ -130,9 +131,11 @@ A session ends at once:
 
 "At once" means the very next request on that session is refused. A session is kept through a restart of the unit, and ends by itself when its time is up: [[Signing-in]] has the times.
 
-A unit that is updated from a version before the front desk signs everyone out once: a pass from before is not good for what the pages now ask, and is not kept.
+The usher refuses a session from the moment it ends. It tells the program underneath as well, which then refuses the pass by itself and keeps it on its list as one that was taken back.
 
-One thing outlasts a session that ended: a line an administrator's browser had open to hear what happens stays open until that browser closes it. Such a line hears, and nothing can be asked over it: it is opened on a pass of its own that is good for hearing and for nothing else.
+A unit that is updated to version 0.3.24 from an earlier one signs everyone out once: a pass from before is not good for what the pages now ask, and is not kept. People sign in as they did, and a satellite comes back by itself.
+
+One thing outlasts a session that ended: a line a person's browser had open to hear what happens stays open until that browser closes it. Such a line hears, and nothing can be asked over it: it is opened on a pass of its own that reads what the person's role may hear, lasts a minute, and is good for nothing else. An administrator hears on it what happens to the usher's parts and its pages, and what the counter says; a person at the front desk hears what the counter says, and nothing else.
 
 ## Where a caller stands earns nothing
 
@@ -143,6 +146,18 @@ The form itself is open to a caller on the network, since that is how a person t
 ## The unit's own pass
 
 The unit keeps one pass of its own, in the file `/var/lib/evo/state/https/bootstrap.token`, which only the usher's own account can read. Whoever can read the unit's files can read it, and is answered everything with it. It is how a program on the unit itself asks the usher, and no page shows it.
+
+That pass is made when a unit first starts, and kept. On a unit that first started with version 0.3.24 or later it is good for what the usher's parts ask for, and a program on the unit asks them with it as it stands. A unit that first started with an earlier version keeps the pass it was given then, which is good for nothing the usher's parts ask for. There the usher makes a pass for the asking each time such a program asks one of its parts, good for ten minutes and for what an administrator's session is, and presents that one. The program is answered the same on both, and nothing needs doing on a unit from before.
+
+A unit from before is given a pass of its own as a new unit has it by having the key its passes are signed with made anew, with the unit stopped:
+
+```sh
+sudo systemctl stop evo
+sudo /opt/evo/bin/evo-usher-steward auth rotate-token-key --state-dir /var/lib/evo/state
+sudo systemctl start evo
+```
+
+In a container, from the folder its Compose file is in: `docker compose stop usher`, `docker compose run --rm usher auth rotate-token-key`, `docker compose start usher`. Every pass from before is refused from that start on: everyone signs in once more, a satellite comes back by itself, and a program that kept the unit's own pass reads it again.
 
 ## Versions before 0.3.12
 
