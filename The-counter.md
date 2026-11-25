@@ -43,6 +43,12 @@ What to tell the guest:
 
 A site that has a logo or a name of its own shows them above the voucher, so that the guest sees whose network it is: [[The-site]].
 
+## Print
+
+Where the counter was given a printer, **Print** stands with the voucher and in what is shown to the guest. With more than one printer a choice stands beside it, and the browser remembers the choice, so that each desk prints at its own printer. The page says where the label came out, or what the printer reports: [[Printers]].
+
+<p align="center"><img src="images/counter-print.png" width="900" alt="A voucher at the counter with the button Print and the choice of a printer beside it"></p>
+
 ## Set aside, or made now
 
 A voucher can be set aside ahead, on [[Vouchers]], and is then kept on the unit for its type. A button says how many are ("1 set aside"). A voucher that was set aside is handed out before a new one is made, the oldest first, and is handed out while the controller cannot be reached.

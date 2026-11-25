@@ -36,9 +36,9 @@ Then open `https://localhost:8443/`, go on past the browser's warning about the 
 
 ## The pages of the usher
 
-The usher has eight pages, and each has a page here.
+The usher has nine pages, and each has a page here.
 
-<p align="center"><img src="images/screens.png" width="900" alt="Set up once: Controller, Network, Voucher types, and Site for what the place is called. Every day: Counter. When needed: Vouchers, Satellites and People"></p>
+<p align="center"><img src="images/screens.png" width="900" alt="Set up once: Controller, Network, Voucher types, and Site for what the place is called. Every day: Counter. When needed: Vouchers, Satellites, Printers and People"></p>
 
 | Page here | The usher's page | What it is for |
 | --- | --- | --- |
@@ -49,6 +49,7 @@ The usher has eight pages, and each has a page here.
 | [[Vouchers]] | Vouchers | Every voucher the controller has, and the ones this unit keeps ready. |
 | [[The-site]] | Site | What the place is called, its logo, the time zone it keeps and the language it speaks. |
 | [[Satellites]] | Satellites | The screens guests press for a voucher: adopting one by the code it shows, its name and its limit, switching it off, removing it. |
+| [[Printers]] | Printers | The printers a voucher is put on paper by: adding one, saying what it is, trying it, and saying which counter and which screen prints on which. |
 | [[People]] | People | Who can sign in, and as what: adding an administrator or a person for the front desk, a new password or PIN, removing one. |
 
 ## What it does today
@@ -62,6 +63,7 @@ The usher has eight pages, and each has a page here.
 - Protects a satellite with a PIN where it is to be supervised: a keypad on the screen, the PIN typed for each voucher. A protected screen can be given voucher types of its own, a button for each, for the floor that sees contractors as well as visitors.
 - Gives each satellite the site's logo or one of its own, for premises that serve more than one company, and shows it large, on a plate where the page would swallow it.
 - Takes any picture for a logo, of any size, and crops it on the page: a frame to drag, a button that trims the empty edges, and the page makes it small enough itself.
+- Puts a voucher on paper: on label and ticket printers that speak Brother QL raster, ZPL or ESC/POS, on a USB port of the unit or on the network. A site has as many printers as it needs, each with a place; the counter and every satellite print on the printers they are given, and on the next one when the first is away.
 - Writes every hand-out down: which voucher, of which type, when, and who handed it out, or at which screen.
 - Wears a site's own name and logo, in the bar, on the form people sign in by and above the guest's voucher, and shows every time in the time zone the site keeps. An administrator sets them on one page; a unit in a container can be given the name and the time zone from its first start.
 - Speaks eleven languages. Whoever stands at a screen picks one before anything else, on the form to sign in or in the bar; a screen starts in the language last picked on it, and in English, or the site's own, where none was. What it refuses, it says in that language too. [[Translating]] says how a language is added.

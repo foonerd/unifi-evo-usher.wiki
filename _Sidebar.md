@@ -25,6 +25,7 @@ Once, for a site
 - [[The-controller]]
 - [[The-network]]
 - [[Voucher-types]]
+- [[Printers]]
 - [[The-site]]
 - [[Languages]]
 - [[Settings-that-travel]]

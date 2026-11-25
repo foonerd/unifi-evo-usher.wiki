@@ -36,6 +36,7 @@ Everything a unit does, but for the controller's own side:
 - **A satellite.** Open `https://localhost:8443/satellite/` in another window, and adopt the screen on the page **Satellites** by the code it shows. Protect it with a PIN, give it a logo. [[Satellites]].
 - **The site.** A name, a logo, a time zone, a language. [[The-site]], [[Languages]].
 - **Vouchers.** The list of what the simulated controller holds, and who handed each out. [[Vouchers]].
+- **Printing.** A demo has a simulated printer, which the counter prints on: hand out a voucher, press **Print**, and look at the label on the page **Printers**. Add more of them, with places, and say who prints where. [[Printers]].
 
 ## How you know it is a demo
 

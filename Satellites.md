@@ -71,6 +71,10 @@ It is the voucher as the counter shows it to a guest: the network, the square a 
 
 The screen wears the site's name and logo, or a logo of its own, and follows them when they are changed. It starts in the language last picked on it, or the site's.
 
+A screen that was given a printer on the page **Printers** shows **Print** on the voucher. The guest presses it and is told where the label came out. A screen prints the voucher it handed out itself, and prints it once; a member of staff prints it again from the page [[Vouchers]]. Which printers a screen prints on, and which takes over when the first is away: [[Printers]].
+
+<p align="center"><img src="images/satellite-print.png" width="640" alt="A satellite's voucher with the button Print beside Done"></p>
+
 ## Unlocked or protected
 
 **Unlocked** is the screen by the door: whoever presses the button has a voucher. **Protected** is the screen somebody looks after, on a ward, at a porter's desk, in a back office: the button is pressed, a keypad stands on the screen, and the voucher comes once the screen's PIN is typed. The PIN is typed for each voucher; nothing stays unlocked behind it.

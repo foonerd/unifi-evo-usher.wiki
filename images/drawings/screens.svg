@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 692" width="1200" height="692" role="img" aria-labelledby="t d">
 <title id="t">The usher's screens</title>
-<desc id="d">Set up once: Controller, then Network, then Voucher types; and Site, for what the place is called. Every day: Counter. When needed: Vouchers, Satellites, and People.</desc>
+<desc id="d">Set up once: Controller, then Network, then Voucher types; and Site, for what the place is called. Every day: Counter. When needed: Vouchers, Satellites, Printers, and People.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0e14"/><stop offset="1" stop-color="#0e1c2b"/></linearGradient>
   <radialGradient id="glow" cx="0.85" cy="0.05" r="0.7"><stop offset="0" stop-color="#5cc8ff" stop-opacity="0.16"/><stop offset="1" stop-color="#5cc8ff" stop-opacity="0"/></radialGradient>
@@ -25,7 +25,7 @@
 <rect width="1200" height="692" rx="22" fill="url(#bg)"/>
 <rect width="1200" height="692" rx="22" fill="url(#glow)"/>
 <text class="h1" x="56" y="74">The screens</text>
-<text class="p" x="56" y="104">Eight pages in the menu. Four are set up once, one is used all day.</text>
+<text class="p" x="56" y="104">Nine pages in the menu. Four are set up once, one is used all day.</text>
 <text class="tag" x="56" y="152" fill="#aeb6c4">SET UP ONCE</text>
 <rect x="56" y="168" width="340" height="104" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
 <text class="h2" x="80" y="206">Controller</text>
@@ -57,20 +57,21 @@
 <path class="line" d="M396 468H446" marker-end="url(#arrow)"/>
 <path class="quiet" d="M396 592H446" marker-end="url(#arrowq)"/>
 <text class="tag" x="848" y="152" fill="#aeb6c4">WHEN NEEDED</text>
-<rect x="848" y="168" width="296" height="148" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
-<text class="h2" x="872" y="208">Vouchers</text>
-<text class="b" x="872" y="236" fill="#5cc8ff" style="fill:#5cc8ff">What the controller has</text>
-<text class="p" x="872" y="266">Every voucher, used or not.</text>
-<text class="p" x="872" y="290">Assign, take back, revoke.</text>
-<path class="quiet" d="M792 242H842" marker-end="url(#arrowq)" marker-start="url(#arrowq)"/>
-<rect x="848" y="332" width="296" height="148" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
-<text class="h2" x="872" y="372">Satellites</text>
-<text class="b" x="872" y="400" fill="#5cc8ff" style="fill:#5cc8ff">Screens that guests press</text>
-<text class="p" x="872" y="430">Adopt a screen by its code.</text>
-<text class="p" x="872" y="454">Its limit; switch off; remove.</text>
-<rect x="848" y="496" width="296" height="148" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
-<text class="h2" x="872" y="536">People</text>
-<text class="b" x="872" y="564" fill="#5cc8ff" style="fill:#5cc8ff">Who can sign in</text>
-<text class="p" x="872" y="594">Add a person, a new password</text>
-<text class="p" x="872" y="618">or PIN, remove one.</text>
+<rect x="848" y="168" width="296" height="104" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
+<text class="h2" x="872" y="206">Vouchers</text>
+<text class="b" x="872" y="232" fill="#5cc8ff" style="fill:#5cc8ff">What the controller has</text>
+<text class="p" x="872" y="258">Assign, take back, revoke.</text>
+<path class="quiet" d="M792 220H842" marker-end="url(#arrowq)" marker-start="url(#arrowq)"/>
+<rect x="848" y="292" width="296" height="104" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
+<text class="h2" x="872" y="330">Satellites</text>
+<text class="b" x="872" y="356" fill="#5cc8ff" style="fill:#5cc8ff">Screens that guests press</text>
+<text class="p" x="872" y="382">Adopt a screen by its code.</text>
+<rect x="848" y="416" width="296" height="104" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
+<text class="h2" x="872" y="454">Printers</text>
+<text class="b" x="872" y="480" fill="#5cc8ff" style="fill:#5cc8ff">Where a voucher is printed</text>
+<text class="p" x="872" y="506">Add one; say who prints where.</text>
+<rect x="848" y="540" width="296" height="104" rx="16" fill="#121821" stroke="#2a3444" stroke-width="1.5"/>
+<text class="h2" x="872" y="578">People</text>
+<text class="b" x="872" y="604" fill="#5cc8ff" style="fill:#5cc8ff">Who can sign in</text>
+<text class="p" x="872" y="630">Add, new password or PIN.</text>
 </svg>

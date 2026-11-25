@@ -45,6 +45,10 @@ What happens on **Set aside**:
 
 Revoking cannot be undone. A guest who is on the network with that voucher is the controller's to deal with.
 
+## Printing again
+
+A voucher that was handed out here in the last half hour has **Print** among what can be done with it, where the unit's counter has a printer. It prints the voucher's label once more, on the counter's printers: for a label that did not come out, or a guest who lost it. [[Printers]] has the printers.
+
 ## Vouchers that went bad elsewhere
 
 A voucher set aside here can be revoked, used or expire on the controller without the usher's doing. The page says so when it sees it:
