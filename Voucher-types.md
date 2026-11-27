@@ -46,7 +46,7 @@ Each type in the list shows what a voucher of it gives, and has:
 | **Enabled** | The switch for the front desk. A disabled type stays defined, with everything it says, is not offered at the counter, and is handed out to nobody: the unit refuses a request that names it all the same. Use it for a type that is only wanted at certain times. |
 | **Default**, or **Make default** | One type is the default: the type a desk with a single button gives out. So the default has nothing to choose, and is enabled. The first such type you add becomes the default; **Make default** moves the mark. |
 | **Up**, **Down** | The order. The types stand at the counter in the order of this list; a type added later stands last until you move it. |
-| **Edit** | Opens the form filled in. Everything can be changed but the name: for another name, add a type and delete this one. |
+| **Edit** | Opens the form filled in. Everything can be changed, the name too: a type that is renamed keeps its place, whether it is enabled and whether it is the default; what is set aside for it, and the satellites it was given to, go with it. Vouchers made before keep the old name as their note on the controller. |
 | **Delete** | Removes the type. Vouchers already issued as it stay as they are. |
 
 The buttons stay in view where the list is wider than the screen: the list is moved sideways under them.

@@ -75,6 +75,12 @@ A screen that was given a printer on the page **Printers** shows **Print** on th
 
 <p align="center"><img src="images/satellite-print.png" width="640" alt="A satellite's voucher with the button Print beside Done"></p>
 
+## A satellite on an address of its own
+
+A site with no screen of its own for a satellite runs the satellite as a service: the usher's own image, on an address of its own on the site's network, on ports 80 and 443. It shows its code in its log and on its page, at `http://<its address>/`, and is adopted once, as any screen. From then on any browser that opens the address is that satellite: a tablet at the door, the front desk's computer, a screen in a hall. No browser is adopted, and none is given anything that lets anyone in. Two satellites, as one for guests and one for staff, are two of them, each at its address and each with what you give it.
+
+The project for Docker, the network it stands on and the values it takes: [`docs/deploying.md`](https://github.com/foonerd/unifi-evo-usher/blob/main/docs/deploying.md), under "A satellite on an address of its own", and [[In-Docker]].
+
 ## Unlocked or protected
 
 **Unlocked** is the screen by the door: whoever presses the button has a voucher. **Protected** is the screen somebody looks after, on a ward, at a porter's desk, in a back office: the button is pressed, a keypad stands on the screen, and the voucher comes once the screen's PIN is typed. The PIN is typed for each voucher; nothing stays unlocked behind it.

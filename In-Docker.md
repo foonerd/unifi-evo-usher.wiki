@@ -145,6 +145,10 @@ docker compose cp people.json usher:/var/lib/evo/state/usher/people.json
 
 [[A-forgotten-password]] says what each does and what it leaves.
 
+## A satellite in a container
+
+The same image runs a satellite as a service, on an address of its own, which any browser that opens it is: `packaging/docker/satellite.yaml`. It needs a macvlan on the machine, the unit's authority beside the file, and the unit's address; it is adopted once by the code in its log. [[Satellites]] says what it is; [`docs/deploying.md`](https://github.com/foonerd/unifi-evo-usher/blob/main/docs/deploying.md), under "A satellite on an address of its own", has the steps.
+
 ## What it keeps
 
 Everything is in the named volume `kept`, at `/var/lib/evo`. Docker gives a new named volume to the image's account, so nothing has to be set. Whoever has that volume has the unit: treat it as a secret.
