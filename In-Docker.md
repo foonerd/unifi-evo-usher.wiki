@@ -147,7 +147,7 @@ docker compose cp people.json usher:/var/lib/evo/state/usher/people.json
 
 ## A satellite in a container
 
-The same image runs a satellite as a service, on an address of its own, which any browser that opens it is: `packaging/docker/satellite.yaml`. It needs a macvlan on the machine, the unit's authority beside the file, and the unit's address; it is adopted once by the code in its log. [[Satellites]] says what it is; [`docs/deploying.md`](https://github.com/foonerd/unifi-evo-usher/blob/main/docs/deploying.md), under "A satellite on an address of its own", has the steps.
+The same image runs a satellite as a service, on an address of its own, which any browser that opens it is: `packaging/docker/satellite.yaml`. It needs a macvlan on the machine, the unit's authority beside the file, and the unit's address; it is adopted once by the code in its log. It runs as root with the one capability to take ports 80 and 443 and no other, which holds on an old kernel such as a Synology's too, and keeps what is its own in a volume of its own. [[Satellites]] says what it is; [`docs/deploying.md`](https://github.com/foonerd/unifi-evo-usher/blob/main/docs/deploying.md), under "A satellite on an address of its own", has the steps.
 
 ## What it keeps
 
