@@ -71,6 +71,18 @@ It is the voucher as the counter shows it to a guest: the network, the square a 
 
 The screen wears the site's name and logo, or a logo of its own, and follows them when they are changed. It starts in the language last picked on it, or the site's.
 
+### On a panel that lies down
+
+A kiosk's panel lies down: it is wide and not high, a seven-inch one 1280 by 720. The screen is laid out for it, so that the voucher is whole and nothing is scrolled to: the square stands at the left, and the logo, the network, the code and **Done** at its right.
+
+<p align="center"><img src="images/satellite-panel-voucher.png" width="900" alt="A voucher on a panel of 1280 by 720: the square a phone reads at the left, and at its right the logo, the name of the network, the code on one line, what the voucher gives and the button Done"></p>
+
+The keypad of a protected screen has its keys at the right, and the voucher types stand side by side:
+
+<p align="center"><img src="images/satellite-panel-keypad.png" width="900" alt="The keypad on a panel of 1280 by 720: what is said of the PIN and the button Cancel at the left, the twelve keys at the right"></p>
+
+The same holds on every panel, standing or lying down, down to a small one of 800 by 480. A view that is still higher than its panel, for a long text or many voucher types, is drawn smaller by as much as it takes.
+
 A screen that was given a printer on the page **Printers** shows **Print** on the voucher. The guest presses it and is told where the label came out. A screen prints the voucher it handed out itself, and prints it once; a member of staff prints it again from the page [[Vouchers]]. Which printers a screen prints on, and which takes over when the first is away: [[Printers]].
 
 <p align="center"><img src="images/satellite-print.png" width="640" alt="A satellite's voucher with the button Print beside Done"></p>
