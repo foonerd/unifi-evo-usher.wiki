@@ -93,6 +93,25 @@ A site with no screen of its own for a satellite runs the satellite as a service
 
 The project for Docker, the network it stands on and the values it takes: [`docs/deploying.md`](https://github.com/foonerd/unifi-evo-usher/blob/main/docs/deploying.md), under "A satellite on an address of its own", and [[In-Docker]].
 
+## A satellite on a machine of its own
+
+A small computer with a touch panel, at a door or on a counter, that is a satellite and nothing else: it starts into the satellite's screen, turned as its panel is mounted, and comes back to it by itself.
+
+One command makes a machine that, from a release:
+
+```sh
+curl -fLO https://github.com/foonerd/unifi-evo-usher/releases/latest/download/evo-usher-satellite.sh
+sudo bash evo-usher-satellite.sh --unit https://192.0.2.10:8443 --unit-authority unit-ca.crt --turn 90
+```
+
+- **It installs** the station's package of the release, checked against the release's signed sums, and beside it the compositor cage and Chromium.
+- **The machine runs the satellite**, as a service that believes the unit by the unit's own authority, and its screen opens that. The screen shows its code; an administrator adopts it here, on the page **Satellites**, as any screen.
+- **The screen is turned** by what `--turn` says, `normal`, `90`, `180` or `270`, and the touch with it.
+- **It comes back by itself**: after a start of the machine, after the usher or the network was away, and after its browser failed. While it waits it says what it waits for, and why.
+- **Run again with nothing said**, the same command brings the machine to the latest release and keeps what it was told.
+
+Tried on a Raspberry Pi 5 with the Raspberry Pi Touch Display 2. Every setting, both ways to the unit and what is proven: [`docs/satellite-machine.md`](https://github.com/foonerd/unifi-evo-usher/blob/main/docs/satellite-machine.md).
+
 ## Unlocked or protected
 
 **Unlocked** is the screen by the door: whoever presses the button has a voucher. **Protected** is the screen somebody looks after, on a ward, at a porter's desk, in a back office: the button is pressed, a keypad stands on the screen, and the voucher comes once the screen's PIN is typed. The PIN is typed for each voucher; nothing stays unlocked behind it.
